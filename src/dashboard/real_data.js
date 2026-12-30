@@ -3,26 +3,26 @@
 
 export const APT_GROUPS = [
   {
-    "id": "Kimsuky",
-    "name": "Kimsuky",
+    "id": "APT38",
+    "name": "APT38",
     "nation": "North Korea",
-    "firstSeen": 2019,
-    "lastSeen": 2026,
-    "techniques": 124,
-    "evolutionScore": 68.9,
-    "adaptabilityIndex": 68.3,
-    "yearsActive": 7
+    "firstSeen": 2017,
+    "lastSeen": 2022,
+    "techniques": 55,
+    "evolutionScore": 66.3,
+    "adaptabilityIndex": 53.3,
+    "yearsActive": 4
   },
   {
-    "id": "FIN7",
-    "name": "FIN7",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "techniques": 65,
-    "evolutionScore": 66.9,
-    "adaptabilityIndex": 67.5,
-    "yearsActive": 8
+    "id": "APT39",
+    "name": "APT39",
+    "nation": "Iran",
+    "firstSeen": 2015,
+    "lastSeen": 2020,
+    "techniques": 52,
+    "evolutionScore": 66.3,
+    "adaptabilityIndex": 53.6,
+    "yearsActive": 4
   },
   {
     "id": "Gamaredon Group",
@@ -31,141 +31,207 @@ export const APT_GROUPS = [
     "firstSeen": 2017,
     "lastSeen": 2025,
     "techniques": 69,
-    "evolutionScore": 66.2,
-    "adaptabilityIndex": 65.6,
-    "yearsActive": 6
-  },
-  {
-    "id": "MuddyWater",
-    "name": "MuddyWater",
-    "nation": "Iran",
-    "firstSeen": 2018,
-    "lastSeen": 2026,
-    "techniques": 66,
-    "evolutionScore": 65.9,
-    "adaptabilityIndex": 64.6,
-    "yearsActive": 6
-  },
-  {
-    "id": "OilRig",
-    "name": "OilRig",
-    "nation": "Iran",
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "techniques": 74,
-    "evolutionScore": 65.7,
-    "adaptabilityIndex": 67.1,
+    "evolutionScore": 66.0,
+    "adaptabilityIndex": 66.8,
     "yearsActive": 7
+  },
+  {
+    "id": "Mustang Panda",
+    "name": "Mustang Panda",
+    "nation": "China",
+    "firstSeen": 2015,
+    "lastSeen": 2025,
+    "techniques": 81,
+    "evolutionScore": 65.7,
+    "adaptabilityIndex": 71.9,
+    "yearsActive": 9
+  },
+  {
+    "id": "Sandworm Team",
+    "name": "Sandworm Team",
+    "nation": "Russia",
+    "firstSeen": 2013,
+    "lastSeen": 2024,
+    "techniques": 74,
+    "evolutionScore": 64.9,
+    "adaptabilityIndex": 71.3,
+    "yearsActive": 10
   },
   {
     "id": "APT28",
     "name": "APT28",
     "nation": "Russia",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
+    "firstSeen": 2015,
+    "lastSeen": 2025,
     "techniques": 92,
-    "evolutionScore": 65.2,
-    "adaptabilityIndex": 73.1,
-    "yearsActive": 9
+    "evolutionScore": 64.7,
+    "adaptabilityIndex": 73.4,
+    "yearsActive": 11
+  },
+  {
+    "id": "Kimsuky",
+    "name": "Kimsuky",
+    "nation": "North Korea",
+    "firstSeen": 2013,
+    "lastSeen": 2026,
+    "techniques": 124,
+    "evolutionScore": 64.7,
+    "adaptabilityIndex": 74.2,
+    "yearsActive": 8
   },
   {
     "id": "APT29",
     "name": "APT29",
     "nation": "Russia",
-    "firstSeen": 2017,
+    "firstSeen": 2015,
     "lastSeen": 2024,
     "techniques": 62,
-    "evolutionScore": 64.4,
-    "adaptabilityIndex": 62.2,
-    "yearsActive": 7
-  },
-  {
-    "id": "APT32",
-    "name": "APT32",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2023,
-    "techniques": 76,
     "evolutionScore": 64.3,
-    "adaptabilityIndex": 59.9,
+    "adaptabilityIndex": 66.7,
     "yearsActive": 6
   },
   {
     "id": "Turla",
     "name": "Turla",
     "nation": "Russia",
-    "firstSeen": 2017,
+    "firstSeen": 2013,
     "lastSeen": 2024,
     "techniques": 64,
-    "evolutionScore": 64.2,
-    "adaptabilityIndex": 62.3,
-    "yearsActive": 7
+    "evolutionScore": 64.3,
+    "adaptabilityIndex": 69.8,
+    "yearsActive": 9
   },
   {
-    "id": "Lazarus Group",
-    "name": "Lazarus Group",
-    "nation": "North Korea",
+    "id": "FIN7",
+    "name": "FIN7",
+    "nation": "Others",
     "firstSeen": 2017,
-    "lastSeen": 2025,
-    "techniques": 91,
-    "evolutionScore": 63.9,
-    "adaptabilityIndex": 68.7,
-    "yearsActive": 7
+    "lastSeen": 2024,
+    "techniques": 65,
+    "evolutionScore": 64.2,
+    "adaptabilityIndex": 61.4,
+    "yearsActive": 6
   },
   {
-    "id": "Magic Hound",
-    "name": "Magic Hound",
+    "id": "OilRig",
+    "name": "OilRig",
     "nation": "Iran",
-    "firstSeen": 2018,
+    "firstSeen": 2016,
     "lastSeen": 2024,
     "techniques": 74,
-    "evolutionScore": 62.8,
-    "adaptabilityIndex": 61.1,
+    "evolutionScore": 63.8,
+    "adaptabilityIndex": 67.0,
+    "yearsActive": 7
+  },
+  {
+    "id": "MuddyWater",
+    "name": "MuddyWater",
+    "nation": "Iran",
+    "firstSeen": 2017,
+    "lastSeen": 2026,
+    "techniques": 66,
+    "evolutionScore": 63.4,
+    "adaptabilityIndex": 68.3,
     "yearsActive": 7
   },
   {
     "id": "Threat Group-3390",
     "name": "Threat Group-3390",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2025,
+    "firstSeen": 2015,
+    "lastSeen": 2023,
     "techniques": 56,
-    "evolutionScore": 62.7,
-    "adaptabilityIndex": 64.6,
+    "evolutionScore": 63.2,
+    "adaptabilityIndex": 63.7,
+    "yearsActive": 7
+  },
+  {
+    "id": "Lazarus Group",
+    "name": "Lazarus Group",
+    "nation": "North Korea",
+    "firstSeen": 2016,
+    "lastSeen": 2023,
+    "techniques": 91,
+    "evolutionScore": 62.6,
+    "adaptabilityIndex": 67.2,
     "yearsActive": 8
   },
   {
-    "id": "APT38",
-    "name": "APT38",
-    "nation": "North Korea",
-    "firstSeen": 2019,
-    "lastSeen": 2025,
-    "techniques": 55,
-    "evolutionScore": 61.4,
-    "adaptabilityIndex": 54.9,
-    "yearsActive": 4
+    "id": "Dragonfly",
+    "name": "Dragonfly",
+    "nation": "Russia",
+    "firstSeen": 2014,
+    "lastSeen": 2021,
+    "techniques": 54,
+    "evolutionScore": 62.4,
+    "adaptabilityIndex": 59.7,
+    "yearsActive": 5
   },
   {
-    "id": "Scattered Spider",
-    "name": "Scattered Spider",
+    "id": "Magic Hound",
+    "name": "Magic Hound",
+    "nation": "Iran",
+    "firstSeen": 2017,
+    "lastSeen": 2022,
+    "techniques": 74,
+    "evolutionScore": 61.8,
+    "adaptabilityIndex": 55.7,
+    "yearsActive": 5
+  },
+  {
+    "id": "menuPass",
+    "name": "menuPass",
+    "nation": "China",
+    "firstSeen": 2015,
+    "lastSeen": 2021,
+    "techniques": 45,
+    "evolutionScore": 61.8,
+    "adaptabilityIndex": 54.3,
+    "yearsActive": 5
+  },
+  {
+    "id": "Storm-0501",
+    "name": "Storm-0501",
     "nation": "Others",
-    "firstSeen": 2023,
+    "firstSeen": 2021,
     "lastSeen": 2025,
-    "techniques": 62,
-    "evolutionScore": 61.3,
-    "adaptabilityIndex": 45.2,
+    "techniques": 42,
+    "evolutionScore": 61.4,
+    "adaptabilityIndex": 47.6,
     "yearsActive": 3
   },
   {
-    "id": "Ke3chang",
-    "name": "Ke3chang",
-    "nation": "China",
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "techniques": 44,
+    "id": "Tropic Trooper",
+    "name": "Tropic Trooper",
+    "nation": "Others",
+    "firstSeen": 2015,
+    "lastSeen": 2020,
+    "techniques": 40,
     "evolutionScore": 61.1,
-    "adaptabilityIndex": 60.6,
-    "yearsActive": 6
+    "adaptabilityIndex": 51.9,
+    "yearsActive": 5
+  },
+  {
+    "id": "APT3",
+    "name": "APT3",
+    "nation": "Others",
+    "firstSeen": 2012,
+    "lastSeen": 2017,
+    "techniques": 43,
+    "evolutionScore": 60.6,
+    "adaptabilityIndex": 51.0,
+    "yearsActive": 5
+  },
+  {
+    "id": "Leviathan",
+    "name": "Leviathan",
+    "nation": "Others",
+    "firstSeen": 2017,
+    "lastSeen": 2024,
+    "techniques": 47,
+    "evolutionScore": 60.1,
+    "adaptabilityIndex": 57.0,
+    "yearsActive": 5
   },
   {
     "id": "APT41",
@@ -174,118 +240,195 @@ export const APT_GROUPS = [
     "firstSeen": 2019,
     "lastSeen": 2024,
     "techniques": 80,
-    "evolutionScore": 60.7,
-    "adaptabilityIndex": 56.3,
-    "yearsActive": 5
-  },
-  {
-    "id": "APT3",
-    "name": "APT3",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2024,
-    "techniques": 43,
     "evolutionScore": 60.0,
-    "adaptabilityIndex": 57.8,
-    "yearsActive": 6
-  },
-  {
-    "id": "Leviathan",
-    "name": "Leviathan",
-    "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2025,
-    "techniques": 47,
-    "evolutionScore": 59.7,
-    "adaptabilityIndex": 57.0,
+    "adaptabilityIndex": 55.7,
     "yearsActive": 5
   },
   {
-    "id": "APT-C-36",
-    "name": "APT-C-36",
+    "id": "APT5",
+    "name": "APT5",
     "nation": "Others",
-    "firstSeen": 2020,
-    "lastSeen": 2026,
-    "techniques": 33,
-    "evolutionScore": 59.2,
-    "adaptabilityIndex": 51.7,
-    "yearsActive": 2
-  },
-  {
-    "id": "Patchwork",
-    "name": "Patchwork",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "techniques": 39,
-    "evolutionScore": 59.0,
-    "adaptabilityIndex": 57.8,
-    "yearsActive": 5
-  },
-  {
-    "id": "Dragonfly",
-    "name": "Dragonfly",
-    "nation": "Russia",
-    "firstSeen": 2020,
-    "lastSeen": 2021,
-    "techniques": 54,
-    "evolutionScore": 58.5,
-    "adaptabilityIndex": 43.0,
-    "yearsActive": 2
-  },
-  {
-    "id": "Mustang Panda",
-    "name": "Mustang Panda",
-    "nation": "China",
-    "firstSeen": 2021,
-    "lastSeen": 2025,
-    "techniques": 81,
-    "evolutionScore": 58.0,
-    "adaptabilityIndex": 52.5,
+    "firstSeen": 2015,
+    "lastSeen": 2024,
+    "techniques": 29,
+    "evolutionScore": 59.9,
+    "adaptabilityIndex": 59.4,
     "yearsActive": 4
   },
   {
-    "id": "APT39",
-    "name": "APT39",
-    "nation": "Iran",
+    "id": "Wizard Spider",
+    "name": "Wizard Spider",
+    "nation": "Others",
     "firstSeen": 2019,
-    "lastSeen": 2024,
-    "techniques": 52,
-    "evolutionScore": 57.0,
-    "adaptabilityIndex": 49.8,
+    "lastSeen": 2021,
+    "techniques": 62,
+    "evolutionScore": 58.8,
+    "adaptabilityIndex": 43.4,
+    "yearsActive": 3
+  },
+  {
+    "id": "APT37",
+    "name": "APT37",
+    "nation": "North Korea",
+    "firstSeen": 2016,
+    "lastSeen": 2021,
+    "techniques": 29,
+    "evolutionScore": 58.7,
+    "adaptabilityIndex": 48.3,
     "yearsActive": 4
   },
   {
-    "id": "Aquatic Panda",
-    "name": "Aquatic Panda",
+    "id": "APT1",
+    "name": "APT1",
     "nation": "China",
-    "firstSeen": 2022,
+    "firstSeen": 2014,
+    "lastSeen": 2020,
+    "techniques": 20,
+    "evolutionScore": 58.6,
+    "adaptabilityIndex": 50.6,
+    "yearsActive": 4
+  },
+  {
+    "id": "Ke3chang",
+    "name": "Ke3chang",
+    "nation": "China",
+    "firstSeen": 2014,
     "lastSeen": 2024,
-    "techniques": 33,
-    "evolutionScore": 56.8,
-    "adaptabilityIndex": 39.1,
+    "techniques": 44,
+    "evolutionScore": 58.5,
+    "adaptabilityIndex": 59.8,
+    "yearsActive": 4
+  },
+  {
+    "id": "Axiom",
+    "name": "Axiom",
+    "nation": "Others",
+    "firstSeen": 2014,
+    "lastSeen": 2022,
+    "techniques": 16,
+    "evolutionScore": 58.2,
+    "adaptabilityIndex": 54.8,
+    "yearsActive": 4
+  },
+  {
+    "id": "Winter Vivern",
+    "name": "Winter Vivern",
+    "nation": "Others",
+    "firstSeen": 2021,
+    "lastSeen": 2023,
+    "techniques": 27,
+    "evolutionScore": 58.2,
+    "adaptabilityIndex": 39.5,
     "yearsActive": 2
+  },
+  {
+    "id": "Molerats",
+    "name": "Molerats",
+    "nation": "Others",
+    "firstSeen": 2013,
+    "lastSeen": 2020,
+    "techniques": 16,
+    "evolutionScore": 58.1,
+    "adaptabilityIndex": 52.4,
+    "yearsActive": 4
+  },
+  {
+    "id": "APT33",
+    "name": "APT33",
+    "nation": "Iran",
+    "firstSeen": 2017,
+    "lastSeen": 2020,
+    "techniques": 30,
+    "evolutionScore": 57.7,
+    "adaptabilityIndex": 43.1,
+    "yearsActive": 4
+  },
+  {
+    "id": "TA2541",
+    "name": "TA2541",
+    "nation": "Others",
+    "firstSeen": 2019,
+    "lastSeen": 2022,
+    "techniques": 26,
+    "evolutionScore": 57.7,
+    "adaptabilityIndex": 42.7,
+    "yearsActive": 3
+  },
+  {
+    "id": "ToddyCat",
+    "name": "ToddyCat",
+    "nation": "Others",
+    "firstSeen": 2022,
+    "lastSeen": 2023,
+    "techniques": 25,
+    "evolutionScore": 57.7,
+    "adaptabilityIndex": 37.8,
+    "yearsActive": 2
+  },
+  {
+    "id": "BRONZE BUTLER",
+    "name": "BRONZE BUTLER",
+    "nation": "China",
+    "firstSeen": 2016,
+    "lastSeen": 2019,
+    "techniques": 39,
+    "evolutionScore": 57.6,
+    "adaptabilityIndex": 43.4,
+    "yearsActive": 3
   },
   {
     "id": "WIRTE",
     "name": "WIRTE",
     "nation": "Others",
     "firstSeen": 2019,
-    "lastSeen": 2026,
+    "lastSeen": 2025,
     "techniques": 25,
-    "evolutionScore": 56.5,
-    "adaptabilityIndex": 52.9,
+    "evolutionScore": 57.5,
+    "adaptabilityIndex": 50.2,
+    "yearsActive": 4
+  },
+  {
+    "id": "Cobalt Group",
+    "name": "Cobalt Group",
+    "nation": "Others",
+    "firstSeen": 2016,
+    "lastSeen": 2020,
+    "techniques": 33,
+    "evolutionScore": 57.2,
+    "adaptabilityIndex": 44.8,
+    "yearsActive": 4
+  },
+  {
+    "id": "APT-C-36",
+    "name": "APT-C-36",
+    "nation": "Others",
+    "firstSeen": 2019,
+    "lastSeen": 2025,
+    "techniques": 33,
+    "evolutionScore": 57.0,
+    "adaptabilityIndex": 50.7,
     "yearsActive": 3
   },
   {
-    "id": "APT33",
-    "name": "APT33",
-    "nation": "Iran",
-    "firstSeen": 2018,
-    "lastSeen": 2020,
-    "techniques": 30,
-    "evolutionScore": 56.3,
-    "adaptabilityIndex": 40.2,
+    "id": "Aquatic Panda",
+    "name": "Aquatic Panda",
+    "nation": "China",
+    "firstSeen": 2021,
+    "lastSeen": 2023,
+    "techniques": 33,
+    "evolutionScore": 56.8,
+    "adaptabilityIndex": 39.1,
+    "yearsActive": 2
+  },
+  {
+    "id": "Contagious Interview",
+    "name": "Contagious Interview",
+    "nation": "Others",
+    "firstSeen": 2023,
+    "lastSeen": 2025,
+    "techniques": 50,
+    "evolutionScore": 56.2,
+    "adaptabilityIndex": 42.4,
     "yearsActive": 3
   },
   {
@@ -295,85 +438,437 @@ export const APT_GROUPS = [
     "firstSeen": 2020,
     "lastSeen": 2021,
     "techniques": 58,
-    "evolutionScore": 56.3,
-    "adaptabilityIndex": 41.4,
+    "evolutionScore": 56.1,
+    "adaptabilityIndex": 41.2,
     "yearsActive": 2
   },
   {
-    "id": "menuPass",
-    "name": "menuPass",
-    "nation": "China",
-    "firstSeen": 2017,
-    "lastSeen": 2021,
-    "techniques": 45,
-    "evolutionScore": 56.3,
-    "adaptabilityIndex": 48.1,
-    "yearsActive": 5
+    "id": "Cinnamon Tempest",
+    "name": "Cinnamon Tempest",
+    "nation": "Others",
+    "firstSeen": 2021,
+    "lastSeen": 2022,
+    "techniques": 18,
+    "evolutionScore": 56.1,
+    "adaptabilityIndex": 37.4,
+    "yearsActive": 2
   },
   {
-    "id": "Axiom",
-    "name": "Axiom",
+    "id": "TA505",
+    "name": "TA505",
     "nation": "Others",
     "firstSeen": 2017,
-    "lastSeen": 2022,
-    "techniques": 16,
-    "evolutionScore": 56.2,
-    "adaptabilityIndex": 46.8,
+    "lastSeen": 2020,
+    "techniques": 32,
+    "evolutionScore": 55.9,
+    "adaptabilityIndex": 43.1,
     "yearsActive": 4
   },
   {
-    "id": "Sandworm Team",
-    "name": "Sandworm Team",
-    "nation": "Russia",
+    "id": "TeamTNT",
+    "name": "TeamTNT",
+    "nation": "Others",
     "firstSeen": 2020,
-    "lastSeen": 2024,
-    "techniques": 74,
-    "evolutionScore": 56.2,
-    "adaptabilityIndex": 53.0,
+    "lastSeen": 2022,
+    "techniques": 55,
+    "evolutionScore": 55.9,
+    "adaptabilityIndex": 42.1,
+    "yearsActive": 3
+  },
+  {
+    "id": "APT32",
+    "name": "APT32",
+    "nation": "Others",
+    "firstSeen": 2017,
+    "lastSeen": 2021,
+    "techniques": 76,
+    "evolutionScore": 55.8,
+    "adaptabilityIndex": 52.4,
     "yearsActive": 5
+  },
+  {
+    "id": "Patchwork",
+    "name": "Patchwork",
+    "nation": "Others",
+    "firstSeen": 2016,
+    "lastSeen": 2020,
+    "techniques": 39,
+    "evolutionScore": 55.7,
+    "adaptabilityIndex": 45.9,
+    "yearsActive": 4
+  },
+  {
+    "id": "Indrik Spider",
+    "name": "Indrik Spider",
+    "nation": "Russia",
+    "firstSeen": 2018,
+    "lastSeen": 2022,
+    "techniques": 32,
+    "evolutionScore": 55.0,
+    "adaptabilityIndex": 45.0,
+    "yearsActive": 3
+  },
+  {
+    "id": "UNC3886",
+    "name": "UNC3886",
+    "nation": "Others",
+    "firstSeen": 2022,
+    "lastSeen": 2024,
+    "techniques": 46,
+    "evolutionScore": 55.0,
+    "adaptabilityIndex": 40.6,
+    "yearsActive": 3
+  },
+  {
+    "id": "Medusa Group",
+    "name": "Medusa Group",
+    "nation": "Others",
+    "firstSeen": 2024,
+    "lastSeen": 2025,
+    "techniques": 56,
+    "evolutionScore": 54.8,
+    "adaptabilityIndex": 39.6,
+    "yearsActive": 2
+  },
+  {
+    "id": "Ember Bear",
+    "name": "Ember Bear",
+    "nation": "Others",
+    "firstSeen": 2023,
+    "lastSeen": 2024,
+    "techniques": 45,
+    "evolutionScore": 54.7,
+    "adaptabilityIndex": 37.8,
+    "yearsActive": 2
+  },
+  {
+    "id": "Scattered Spider",
+    "name": "Scattered Spider",
+    "nation": "Others",
+    "firstSeen": 2023,
+    "lastSeen": 2025,
+    "techniques": 62,
+    "evolutionScore": 54.5,
+    "adaptabilityIndex": 41.1,
+    "yearsActive": 2
+  },
+  {
+    "id": "Volt Typhoon",
+    "name": "Volt Typhoon",
+    "nation": "China",
+    "firstSeen": 2023,
+    "lastSeen": 2024,
+    "techniques": 79,
+    "evolutionScore": 54.2,
+    "adaptabilityIndex": 42.4,
+    "yearsActive": 2
+  },
+  {
+    "id": "Agrius",
+    "name": "Agrius",
+    "nation": "Others",
+    "firstSeen": 2021,
+    "lastSeen": 2023,
+    "techniques": 22,
+    "evolutionScore": 53.8,
+    "adaptabilityIndex": 38.2,
+    "yearsActive": 2
   },
   {
     "id": "FIN6",
     "name": "FIN6",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
+    "firstSeen": 2016,
+    "lastSeen": 2019,
     "techniques": 39,
-    "evolutionScore": 55.3,
-    "adaptabilityIndex": 43.0,
+    "evolutionScore": 53.7,
+    "adaptabilityIndex": 42.9,
+    "yearsActive": 3
+  },
+  {
+    "id": "CURIUM",
+    "name": "CURIUM",
+    "nation": "Russia",
+    "firstSeen": 2019,
+    "lastSeen": 2023,
+    "techniques": 19,
+    "evolutionScore": 53.6,
+    "adaptabilityIndex": 44.3,
+    "yearsActive": 3
+  },
+  {
+    "id": "HEXANE",
+    "name": "HEXANE",
+    "nation": "Others",
+    "firstSeen": 2019,
+    "lastSeen": 2022,
+    "techniques": 34,
+    "evolutionScore": 53.6,
+    "adaptabilityIndex": 40.6,
+    "yearsActive": 3
+  },
+  {
+    "id": "Naikon",
+    "name": "Naikon",
+    "nation": "Others",
+    "firstSeen": 2015,
+    "lastSeen": 2021,
+    "techniques": 14,
+    "evolutionScore": 53.4,
+    "adaptabilityIndex": 49.2,
+    "yearsActive": 3
+  },
+  {
+    "id": "RedCurl",
+    "name": "RedCurl",
+    "nation": "Others",
+    "firstSeen": 2020,
+    "lastSeen": 2024,
+    "techniques": 40,
+    "evolutionScore": 53.4,
+    "adaptabilityIndex": 46.5,
+    "yearsActive": 4
+  },
+  {
+    "id": "MirrorFace",
+    "name": "MirrorFace",
+    "nation": "Others",
+    "firstSeen": 2022,
+    "lastSeen": 2025,
+    "techniques": 41,
+    "evolutionScore": 53.2,
+    "adaptabilityIndex": 41.9,
+    "yearsActive": 3
+  },
+  {
+    "id": "APT18",
+    "name": "APT18",
+    "nation": "China",
+    "firstSeen": 2014,
+    "lastSeen": 2017,
+    "techniques": 12,
+    "evolutionScore": 53.1,
+    "adaptabilityIndex": 40.1,
+    "yearsActive": 4
+  },
+  {
+    "id": "Lotus Blossom",
+    "name": "Lotus Blossom",
+    "nation": "Others",
+    "firstSeen": 2022,
+    "lastSeen": 2025,
+    "techniques": 20,
+    "evolutionScore": 53.0,
+    "adaptabilityIndex": 41.3,
+    "yearsActive": 2
+  },
+  {
+    "id": "BlackTech",
+    "name": "BlackTech",
+    "nation": "China",
+    "firstSeen": 2017,
+    "lastSeen": 2021,
+    "techniques": 13,
+    "evolutionScore": 52.7,
+    "adaptabilityIndex": 43.4,
+    "yearsActive": 5
+  },
+  {
+    "id": "Rocke",
+    "name": "Rocke",
+    "nation": "Others",
+    "firstSeen": 2018,
+    "lastSeen": 2019,
+    "techniques": 36,
+    "evolutionScore": 52.4,
+    "adaptabilityIndex": 35.7,
+    "yearsActive": 2
+  },
+  {
+    "id": "Confucius",
+    "name": "Confucius",
+    "nation": "Others",
+    "firstSeen": 2018,
+    "lastSeen": 2021,
+    "techniques": 19,
+    "evolutionScore": 52.2,
+    "adaptabilityIndex": 41.1,
+    "yearsActive": 2
+  },
+  {
+    "id": "Sea Turtle",
+    "name": "Sea Turtle",
+    "nation": "Others",
+    "firstSeen": 2019,
+    "lastSeen": 2024,
+    "techniques": 25,
+    "evolutionScore": 52.2,
+    "adaptabilityIndex": 46.5,
+    "yearsActive": 3
+  },
+  {
+    "id": "Silence",
+    "name": "Silence",
+    "nation": "Others",
+    "firstSeen": 2017,
+    "lastSeen": 2019,
+    "techniques": 27,
+    "evolutionScore": 51.4,
+    "adaptabilityIndex": 37.9,
+    "yearsActive": 3
+  },
+  {
+    "id": "Darkhotel",
+    "name": "Darkhotel",
+    "nation": "Others",
+    "firstSeen": 2014,
+    "lastSeen": 2016,
+    "techniques": 24,
+    "evolutionScore": 51.3,
+    "adaptabilityIndex": 37.7,
+    "yearsActive": 3
+  },
+  {
+    "id": "CopyKittens",
+    "name": "CopyKittens",
+    "nation": "Others",
+    "firstSeen": 2015,
+    "lastSeen": 2022,
+    "techniques": 7,
+    "evolutionScore": 50.7,
+    "adaptabilityIndex": 49.2,
     "yearsActive": 3
   },
   {
     "id": "FIN8",
     "name": "FIN8",
     "nation": "Others",
-    "firstSeen": 2018,
+    "firstSeen": 2016,
     "lastSeen": 2023,
     "techniques": 35,
-    "evolutionScore": 54.9,
-    "adaptabilityIndex": 48.7,
-    "yearsActive": 4
+    "evolutionScore": 50.1,
+    "adaptabilityIndex": 51.1,
+    "yearsActive": 3
   },
   {
-    "id": "TA505",
-    "name": "TA505",
+    "id": "Machete",
+    "name": "Machete",
     "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2023,
-    "techniques": 32,
-    "evolutionScore": 54.6,
-    "adaptabilityIndex": 45.9,
-    "yearsActive": 5
+    "firstSeen": 2014,
+    "lastSeen": 2020,
+    "techniques": 11,
+    "evolutionScore": 50.1,
+    "adaptabilityIndex": 47.3,
+    "yearsActive": 3
   },
   {
-    "id": "Darkhotel",
-    "name": "Darkhotel",
-    "nation": "Others",
+    "id": "Andariel",
+    "name": "Andariel",
+    "nation": "North Korea",
     "firstSeen": 2017,
     "lastSeen": 2021,
-    "techniques": 24,
-    "evolutionScore": 53.8,
-    "adaptabilityIndex": 44.2,
+    "techniques": 11,
+    "evolutionScore": 49.8,
+    "adaptabilityIndex": 41.9,
+    "yearsActive": 3
+  },
+  {
+    "id": "Windshift",
+    "name": "Windshift",
+    "nation": "Others",
+    "firstSeen": 2018,
+    "lastSeen": 2020,
+    "techniques": 19,
+    "evolutionScore": 49.8,
+    "adaptabilityIndex": 36.7,
+    "yearsActive": 2
+  },
+  {
+    "id": "Akira",
+    "name": "Akira",
+    "nation": "Others",
+    "firstSeen": 2023,
+    "lastSeen": 2024,
+    "techniques": 17,
+    "evolutionScore": 48.6,
+    "adaptabilityIndex": 34.3,
+    "yearsActive": 2
+  },
+  {
+    "id": "Carbanak",
+    "name": "Carbanak",
+    "nation": "Others",
+    "firstSeen": 2014,
+    "lastSeen": 2017,
+    "techniques": 8,
+    "evolutionScore": 48.3,
+    "adaptabilityIndex": 37.7,
+    "yearsActive": 3
+  },
+  {
+    "id": "Inception",
+    "name": "Inception",
+    "nation": "Others",
+    "firstSeen": 2014,
+    "lastSeen": 2019,
+    "techniques": 21,
+    "evolutionScore": 48.2,
+    "adaptabilityIndex": 43.9,
+    "yearsActive": 3
+  },
+  {
+    "id": "APT42",
+    "name": "APT42",
+    "nation": "Others",
+    "firstSeen": 2024,
+    "lastSeen": 2026,
+    "techniques": 31,
+    "evolutionScore": 48.0,
+    "adaptabilityIndex": 36.6,
+    "yearsActive": 3
+  },
+  {
+    "id": "BITTER",
+    "name": "BITTER",
+    "nation": "Others",
+    "firstSeen": 2016,
+    "lastSeen": 2022,
+    "techniques": 15,
+    "evolutionScore": 47.9,
+    "adaptabilityIndex": 46.8,
+    "yearsActive": 3
+  },
+  {
+    "id": "BlackByte",
+    "name": "BlackByte",
+    "nation": "Others",
+    "firstSeen": 2022,
+    "lastSeen": 2024,
+    "techniques": 47,
+    "evolutionScore": 47.4,
+    "adaptabilityIndex": 38.1,
+    "yearsActive": 3
+  },
+  {
+    "id": "TA551",
+    "name": "TA551",
+    "nation": "Others",
+    "firstSeen": 2020,
+    "lastSeen": 2021,
+    "techniques": 14,
+    "evolutionScore": 47.1,
+    "adaptabilityIndex": 33.8,
+    "yearsActive": 2
+  },
+  {
+    "id": "Star Blizzard",
+    "name": "Star Blizzard",
+    "nation": "Russia",
+    "firstSeen": 2022,
+    "lastSeen": 2024,
+    "techniques": 17,
+    "evolutionScore": 46.9,
+    "adaptabilityIndex": 34.9,
     "yearsActive": 3
   },
   {
@@ -383,41 +878,228 @@ export const APT_GROUPS = [
     "firstSeen": 2021,
     "lastSeen": 2025,
     "techniques": 43,
-    "evolutionScore": 53.6,
-    "adaptabilityIndex": 45.7,
+    "evolutionScore": 46.3,
+    "adaptabilityIndex": 42.9,
+    "yearsActive": 2
+  },
+  {
+    "id": "Transparent Tribe",
+    "name": "Transparent Tribe",
+    "nation": "Others",
+    "firstSeen": 2016,
+    "lastSeen": 2021,
+    "techniques": 13,
+    "evolutionScore": 46.3,
+    "adaptabilityIndex": 43.0,
     "yearsActive": 3
   },
   {
-    "id": "TeamTNT",
-    "name": "TeamTNT",
+    "id": "FIN5",
+    "name": "FIN5",
     "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2025,
-    "techniques": 55,
-    "evolutionScore": 53.6,
-    "adaptabilityIndex": 47.5,
-    "yearsActive": 4
+    "firstSeen": 2015,
+    "lastSeen": 2016,
+    "techniques": 10,
+    "evolutionScore": 46.1,
+    "adaptabilityIndex": 33.8,
+    "yearsActive": 2
   },
   {
-    "id": "Tropic Trooper",
-    "name": "Tropic Trooper",
+    "id": "Sidewinder",
+    "name": "Sidewinder",
     "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2025,
-    "techniques": 40,
-    "evolutionScore": 53.3,
-    "adaptabilityIndex": 49.6,
+    "firstSeen": 2020,
+    "lastSeen": 2021,
+    "techniques": 28,
+    "evolutionScore": 46.1,
+    "adaptabilityIndex": 32.0,
+    "yearsActive": 2
+  },
+  {
+    "id": "ZIRCONIUM",
+    "name": "ZIRCONIUM",
+    "nation": "Others",
+    "firstSeen": 2020,
+    "lastSeen": 2024,
+    "techniques": 28,
+    "evolutionScore": 45.7,
+    "adaptabilityIndex": 41.5,
     "yearsActive": 3
   },
   {
-    "id": "CURIUM",
-    "name": "CURIUM",
-    "nation": "Russia",
+    "id": "Ajax Security Team",
+    "name": "Ajax Security Team",
+    "nation": "Others",
+    "firstSeen": 2013,
+    "lastSeen": 2015,
+    "techniques": 6,
+    "evolutionScore": 45.4,
+    "adaptabilityIndex": 35.6,
+    "yearsActive": 2
+  },
+  {
+    "id": "Windigo",
+    "name": "Windigo",
+    "nation": "Others",
+    "firstSeen": 2014,
+    "lastSeen": 2018,
+    "techniques": 7,
+    "evolutionScore": 45.4,
+    "adaptabilityIndex": 41.8,
+    "yearsActive": 2
+  },
+  {
+    "id": "APT19",
+    "name": "APT19",
+    "nation": "China",
+    "firstSeen": 2016,
+    "lastSeen": 2017,
+    "techniques": 20,
+    "evolutionScore": 45.1,
+    "adaptabilityIndex": 32.8,
+    "yearsActive": 2
+  },
+  {
+    "id": "Daggerfly",
+    "name": "Daggerfly",
+    "nation": "Others",
     "firstSeen": 2023,
     "lastSeen": 2024,
-    "techniques": 19,
-    "evolutionScore": 53.0,
-    "adaptabilityIndex": 36.0,
+    "techniques": 17,
+    "evolutionScore": 44.6,
+    "adaptabilityIndex": 32.5,
+    "yearsActive": 2
+  },
+  {
+    "id": "RTM",
+    "name": "RTM",
+    "nation": "Others",
+    "firstSeen": 2017,
+    "lastSeen": 2019,
+    "techniques": 7,
+    "evolutionScore": 44.5,
+    "adaptabilityIndex": 34.8,
+    "yearsActive": 2
+  },
+  {
+    "id": "Equation",
+    "name": "Equation",
+    "nation": "Others",
+    "firstSeen": 2012,
+    "lastSeen": 2015,
+    "techniques": 4,
+    "evolutionScore": 44.0,
+    "adaptabilityIndex": 38.9,
+    "yearsActive": 2
+  },
+  {
+    "id": "PLATINUM",
+    "name": "PLATINUM",
+    "nation": "Others",
+    "firstSeen": 2016,
+    "lastSeen": 2018,
+    "techniques": 11,
+    "evolutionScore": 43.5,
+    "adaptabilityIndex": 33.6,
+    "yearsActive": 3
+  },
+  {
+    "id": "INC Ransom",
+    "name": "INC Ransom",
+    "nation": "Others",
+    "firstSeen": 2023,
+    "lastSeen": 2024,
+    "techniques": 24,
+    "evolutionScore": 43.2,
+    "adaptabilityIndex": 32.2,
+    "yearsActive": 2
+  },
+  {
+    "id": "Volatile Cedar",
+    "name": "Volatile Cedar",
+    "nation": "Others",
+    "firstSeen": 2015,
+    "lastSeen": 2021,
+    "techniques": 5,
+    "evolutionScore": 42.1,
+    "adaptabilityIndex": 43.9,
+    "yearsActive": 2
+  },
+  {
+    "id": "AppleJeus",
+    "name": "AppleJeus",
+    "nation": "North Korea",
+    "firstSeen": 2023,
+    "lastSeen": 2025,
+    "techniques": 2,
+    "evolutionScore": 41.5,
+    "adaptabilityIndex": 33.4,
+    "yearsActive": 2
+  },
+  {
+    "id": "GOLD SOUTHFIELD",
+    "name": "GOLD SOUTHFIELD",
+    "nation": "Others",
+    "firstSeen": 2019,
+    "lastSeen": 2020,
+    "techniques": 9,
+    "evolutionScore": 41.3,
+    "adaptabilityIndex": 31.1,
+    "yearsActive": 2
+  },
+  {
+    "id": "DarkHydrus",
+    "name": "DarkHydrus",
+    "nation": "Others",
+    "firstSeen": 2017,
+    "lastSeen": 2018,
+    "techniques": 6,
+    "evolutionScore": 41.1,
+    "adaptabilityIndex": 31.2,
+    "yearsActive": 2
+  },
+  {
+    "id": "Tonto Team",
+    "name": "Tonto Team",
+    "nation": "Others",
+    "firstSeen": 2020,
+    "lastSeen": 2021,
+    "techniques": 15,
+    "evolutionScore": 39.5,
+    "adaptabilityIndex": 30.2,
+    "yearsActive": 2
+  },
+  {
+    "id": "APT12",
+    "name": "APT12",
+    "nation": "Others",
+    "firstSeen": 2012,
+    "lastSeen": 2013,
+    "techniques": 5,
+    "evolutionScore": 39.4,
+    "adaptabilityIndex": 30.0,
+    "yearsActive": 2
+  },
+  {
+    "id": "Cleaver",
+    "name": "Cleaver",
+    "nation": "Others",
+    "firstSeen": 2014,
+    "lastSeen": 2015,
+    "techniques": 3,
+    "evolutionScore": 38.0,
+    "adaptabilityIndex": 29.1,
+    "yearsActive": 2
+  },
+  {
+    "id": "Malteiro",
+    "name": "Malteiro",
+    "nation": "Others",
+    "firstSeen": 2021,
+    "lastSeen": 2023,
+    "techniques": 12,
+    "evolutionScore": 37.3,
+    "adaptabilityIndex": 30.7,
     "yearsActive": 2
   },
   {
@@ -425,623 +1107,51 @@ export const APT_GROUPS = [
     "name": "Rancor",
     "nation": "Others",
     "firstSeen": 2018,
-    "lastSeen": 2024,
+    "lastSeen": 2019,
     "techniques": 9,
-    "evolutionScore": 52.5,
-    "adaptabilityIndex": 46.8,
-    "yearsActive": 4
-  },
-  {
-    "id": "Molerats",
-    "name": "Molerats",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 16,
-    "evolutionScore": 52.2,
-    "adaptabilityIndex": 41.4,
-    "yearsActive": 2
-  },
-  {
-    "id": "Naikon",
-    "name": "Naikon",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2021,
-    "techniques": 14,
-    "evolutionScore": 52.2,
-    "adaptabilityIndex": 43.6,
-    "yearsActive": 3
-  },
-  {
-    "id": "ZIRCONIUM",
-    "name": "ZIRCONIUM",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2025,
-    "techniques": 28,
-    "evolutionScore": 51.6,
-    "adaptabilityIndex": 43.4,
-    "yearsActive": 4
-  },
-  {
-    "id": "APT37",
-    "name": "APT37",
-    "nation": "North Korea",
-    "firstSeen": 2018,
-    "lastSeen": 2021,
-    "techniques": 29,
-    "evolutionScore": 51.4,
-    "adaptabilityIndex": 41.4,
-    "yearsActive": 4
-  },
-  {
-    "id": "Indrik Spider",
-    "name": "Indrik Spider",
-    "nation": "Russia",
-    "firstSeen": 2021,
-    "lastSeen": 2024,
-    "techniques": 32,
-    "evolutionScore": 51.4,
-    "adaptabilityIndex": 41.7,
-    "yearsActive": 3
-  },
-  {
-    "id": "Silence",
-    "name": "Silence",
-    "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2020,
-    "techniques": 27,
-    "evolutionScore": 50.7,
-    "adaptabilityIndex": 34.9,
-    "yearsActive": 2
-  },
-  {
-    "id": "APT1",
-    "name": "APT1",
-    "nation": "China",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 20,
-    "evolutionScore": 50.5,
-    "adaptabilityIndex": 39.5,
-    "yearsActive": 3
-  },
-  {
-    "id": "Volt Typhoon",
-    "name": "Volt Typhoon",
-    "nation": "China",
-    "firstSeen": 2023,
-    "lastSeen": 2025,
-    "techniques": 79,
-    "evolutionScore": 50.4,
-    "adaptabilityIndex": 44.0,
-    "yearsActive": 3
-  },
-  {
-    "id": "Wizard Spider",
-    "name": "Wizard Spider",
-    "nation": "Others",
-    "firstSeen": 2020,
-    "lastSeen": 2023,
-    "techniques": 62,
-    "evolutionScore": 50.2,
-    "adaptabilityIndex": 42.6,
-    "yearsActive": 2
-  },
-  {
-    "id": "APT18",
-    "name": "APT18",
-    "nation": "China",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 12,
-    "evolutionScore": 48.4,
-    "adaptabilityIndex": 37.7,
-    "yearsActive": 3
-  },
-  {
-    "id": "Windshift",
-    "name": "Windshift",
-    "nation": "Others",
-    "firstSeen": 2020,
-    "lastSeen": 2021,
-    "techniques": 19,
-    "evolutionScore": 47.9,
-    "adaptabilityIndex": 33.9,
-    "yearsActive": 2
-  },
-  {
-    "id": "Equation",
-    "name": "Equation",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 4,
-    "evolutionScore": 47.8,
-    "adaptabilityIndex": 37.7,
-    "yearsActive": 3
-  },
-  {
-    "id": "RTM",
-    "name": "RTM",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 7,
-    "evolutionScore": 47.4,
-    "adaptabilityIndex": 40.5,
-    "yearsActive": 2
-  },
-  {
-    "id": "SilverTerrier",
-    "name": "SilverTerrier",
-    "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2023,
-    "techniques": 4,
-    "evolutionScore": 47.1,
-    "adaptabilityIndex": 40.5,
-    "yearsActive": 3
-  },
-  {
-    "id": "Cobalt Group",
-    "name": "Cobalt Group",
-    "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2020,
-    "techniques": 33,
-    "evolutionScore": 47.0,
-    "adaptabilityIndex": 38.1,
-    "yearsActive": 3
-  },
-  {
-    "id": "BRONZE BUTLER",
-    "name": "BRONZE BUTLER",
-    "nation": "China",
-    "firstSeen": 2018,
-    "lastSeen": 2020,
-    "techniques": 39,
-    "evolutionScore": 46.8,
-    "adaptabilityIndex": 36.7,
-    "yearsActive": 2
-  },
-  {
-    "id": "BlackTech",
-    "name": "BlackTech",
-    "nation": "China",
-    "firstSeen": 2020,
-    "lastSeen": 2022,
-    "techniques": 13,
-    "evolutionScore": 46.8,
-    "adaptabilityIndex": 36.0,
-    "yearsActive": 3
-  },
-  {
-    "id": "Machete",
-    "name": "Machete",
-    "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2021,
-    "techniques": 11,
-    "evolutionScore": 46.1,
-    "adaptabilityIndex": 34.7,
-    "yearsActive": 3
-  },
-  {
-    "id": "Carbanak",
-    "name": "Carbanak",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 8,
-    "evolutionScore": 45.6,
-    "adaptabilityIndex": 36.5,
-    "yearsActive": 3
-  },
-  {
-    "id": "CopyKittens",
-    "name": "CopyKittens",
-    "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2022,
-    "techniques": 7,
-    "evolutionScore": 45.1,
-    "adaptabilityIndex": 39.2,
-    "yearsActive": 3
-  },
-  {
-    "id": "Mustard Tempest",
-    "name": "Mustard Tempest",
-    "nation": "Others",
-    "firstSeen": 2023,
-    "lastSeen": 2024,
-    "techniques": 12,
-    "evolutionScore": 45.0,
-    "adaptabilityIndex": 32.9,
-    "yearsActive": 2
-  },
-  {
-    "id": "APT19",
-    "name": "APT19",
-    "nation": "China",
-    "firstSeen": 2018,
-    "lastSeen": 2023,
-    "techniques": 20,
-    "evolutionScore": 44.9,
-    "adaptabilityIndex": 43.4,
-    "yearsActive": 3
-  },
-  {
-    "id": "Fox Kitten",
-    "name": "Fox Kitten",
-    "nation": "Iran",
-    "firstSeen": 2020,
-    "lastSeen": 2023,
-    "techniques": 40,
-    "evolutionScore": 44.8,
-    "adaptabilityIndex": 39.7,
-    "yearsActive": 3
-  },
-  {
-    "id": "Leafminer",
-    "name": "Leafminer",
-    "nation": "Iran",
-    "firstSeen": 2018,
-    "lastSeen": 2020,
-    "techniques": 16,
-    "evolutionScore": 44.0,
-    "adaptabilityIndex": 34.2,
+    "evolutionScore": 35.7,
+    "adaptabilityIndex": 27.7,
     "yearsActive": 2
   },
   {
     "id": "Deep Panda",
     "name": "Deep Panda",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2019,
+    "firstSeen": 2014,
+    "lastSeen": 2015,
     "techniques": 10,
-    "evolutionScore": 43.6,
-    "adaptabilityIndex": 33.9,
-    "yearsActive": 3
-  },
-  {
-    "id": "Winnti Group",
-    "name": "Winnti Group",
-    "nation": "China",
-    "firstSeen": 2017,
-    "lastSeen": 2022,
-    "techniques": 6,
-    "evolutionScore": 42.6,
-    "adaptabilityIndex": 42.3,
-    "yearsActive": 2
-  },
-  {
-    "id": "Cleaver",
-    "name": "Cleaver",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 3,
-    "evolutionScore": 42.5,
-    "adaptabilityIndex": 38.0,
-    "yearsActive": 2
-  },
-  {
-    "id": "LazyScripter",
-    "name": "LazyScripter",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2022,
-    "techniques": 19,
-    "evolutionScore": 41.5,
-    "adaptabilityIndex": 31.3,
-    "yearsActive": 2
-  },
-  {
-    "id": "admin@338",
-    "name": "admin@338",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2019,
-    "techniques": 12,
-    "evolutionScore": 40.5,
-    "adaptabilityIndex": 32.4,
-    "yearsActive": 2
-  },
-  {
-    "id": "GCMAN",
-    "name": "GCMAN",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 2,
-    "evolutionScore": 40.0,
-    "adaptabilityIndex": 36.1,
-    "yearsActive": 2
-  },
-  {
-    "id": "LAPSUS$",
-    "name": "LAPSUS$",
-    "nation": "Others",
-    "firstSeen": 2022,
-    "lastSeen": 2023,
-    "techniques": 40,
-    "evolutionScore": 39.9,
-    "adaptabilityIndex": 32.8,
-    "yearsActive": 2
-  },
-  {
-    "id": "Confucius",
-    "name": "Confucius",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2022,
-    "techniques": 19,
-    "evolutionScore": 39.0,
-    "adaptabilityIndex": 30.2,
-    "yearsActive": 2
-  },
-  {
-    "id": "GALLIUM",
-    "name": "GALLIUM",
-    "nation": "China",
-    "firstSeen": 2019,
-    "lastSeen": 2021,
-    "techniques": 30,
-    "evolutionScore": 39.0,
-    "adaptabilityIndex": 33.6,
-    "yearsActive": 2
-  },
-  {
-    "id": "Strider",
-    "name": "Strider",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 3,
-    "evolutionScore": 38.4,
-    "adaptabilityIndex": 34.6,
-    "yearsActive": 2
-  },
-  {
-    "id": "Mofang",
-    "name": "Mofang",
-    "nation": "Others",
-    "firstSeen": 2020,
-    "lastSeen": 2025,
-    "techniques": 6,
-    "evolutionScore": 37.8,
-    "adaptabilityIndex": 39.0,
-    "yearsActive": 2
-  },
-  {
-    "id": "Elderwood",
-    "name": "Elderwood",
-    "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2020,
-    "techniques": 9,
-    "evolutionScore": 37.6,
-    "adaptabilityIndex": 30.5,
-    "yearsActive": 2
-  },
-  {
-    "id": "Star Blizzard",
-    "name": "Star Blizzard",
-    "nation": "Russia",
-    "firstSeen": 2024,
-    "lastSeen": 2026,
-    "techniques": 17,
-    "evolutionScore": 37.1,
-    "adaptabilityIndex": 31.2,
-    "yearsActive": 2
-  },
-  {
-    "id": "Stealth Falcon",
-    "name": "Stealth Falcon",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 16,
-    "evolutionScore": 37.0,
-    "adaptabilityIndex": 34.5,
-    "yearsActive": 2
-  },
-  {
-    "id": "Sidewinder",
-    "name": "Sidewinder",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2023,
-    "techniques": 28,
-    "evolutionScore": 36.9,
-    "adaptabilityIndex": 32.6,
-    "yearsActive": 2
-  },
-  {
-    "id": "TA2541",
-    "name": "TA2541",
-    "nation": "Others",
-    "firstSeen": 2023,
-    "lastSeen": 2025,
-    "techniques": 26,
-    "evolutionScore": 36.9,
-    "adaptabilityIndex": 32.3,
-    "yearsActive": 2
-  },
-  {
-    "id": "HEXANE",
-    "name": "HEXANE",
-    "nation": "Others",
-    "firstSeen": 2022,
-    "lastSeen": 2024,
-    "techniques": 34,
-    "evolutionScore": 36.8,
-    "adaptabilityIndex": 33.4,
-    "yearsActive": 2
-  },
-  {
-    "id": "Higaisa",
-    "name": "Higaisa",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2025,
-    "techniques": 28,
-    "evolutionScore": 36.7,
-    "adaptabilityIndex": 38.5,
-    "yearsActive": 2
-  },
-  {
-    "id": "APT12",
-    "name": "APT12",
-    "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2020,
-    "techniques": 5,
-    "evolutionScore": 36.6,
-    "adaptabilityIndex": 28.0,
-    "yearsActive": 2
-  },
-  {
-    "id": "Volatile Cedar",
-    "name": "Volatile Cedar",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2022,
-    "techniques": 5,
-    "evolutionScore": 36.6,
-    "adaptabilityIndex": 28.0,
-    "yearsActive": 2
-  },
-  {
-    "id": "Cinnamon Tempest",
-    "name": "Cinnamon Tempest",
-    "nation": "Others",
-    "firstSeen": 2023,
-    "lastSeen": 2024,
-    "techniques": 18,
-    "evolutionScore": 36.5,
-    "adaptabilityIndex": 29.1,
-    "yearsActive": 2
-  },
-  {
-    "id": "DarkHydrus",
-    "name": "DarkHydrus",
-    "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2019,
-    "techniques": 6,
-    "evolutionScore": 36.3,
+    "evolutionScore": 35.6,
     "adaptabilityIndex": 27.8,
     "yearsActive": 2
   },
   {
-    "id": "Poseidon Group",
-    "name": "Poseidon Group",
+    "id": "Silent Librarian",
+    "name": "Silent Librarian",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 8,
-    "evolutionScore": 36.3,
-    "adaptabilityIndex": 33.3,
-    "yearsActive": 2
-  },
-  {
-    "id": "Sea Turtle",
-    "name": "Sea Turtle",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2025,
-    "techniques": 25,
-    "evolutionScore": 36.1,
-    "adaptabilityIndex": 29.0,
-    "yearsActive": 2
-  },
-  {
-    "id": "FIN10",
-    "name": "FIN10",
-    "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2020,
-    "techniques": 10,
-    "evolutionScore": 36.0,
-    "adaptabilityIndex": 33.3,
-    "yearsActive": 2
-  },
-  {
-    "id": "FIN4",
-    "name": "FIN4",
-    "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2020,
+    "firstSeen": 2018,
+    "lastSeen": 2019,
     "techniques": 12,
     "evolutionScore": 35.5,
     "adaptabilityIndex": 27.9,
     "yearsActive": 2
   },
   {
-    "id": "PLATINUM",
-    "name": "PLATINUM",
+    "id": "Saint Bear",
+    "name": "Saint Bear",
     "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2019,
-    "techniques": 11,
-    "evolutionScore": 35.5,
-    "adaptabilityIndex": 27.8,
-    "yearsActive": 2
-  },
-  {
-    "id": "Earth Lusca",
-    "name": "Earth Lusca",
-    "nation": "China",
     "firstSeen": 2022,
-    "lastSeen": 2025,
-    "techniques": 40,
-    "evolutionScore": 35.3,
-    "adaptabilityIndex": 37.1,
-    "yearsActive": 2
-  },
-  {
-    "id": "Gorgon Group",
-    "name": "Gorgon Group",
-    "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2019,
-    "techniques": 15,
-    "evolutionScore": 35.3,
-    "adaptabilityIndex": 28.2,
-    "yearsActive": 2
-  },
-  {
-    "id": "APT5",
-    "name": "APT5",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2025,
-    "techniques": 29,
-    "evolutionScore": 35.0,
-    "adaptabilityIndex": 30.0,
-    "yearsActive": 2
-  },
-  {
-    "id": "APT42",
-    "name": "APT42",
-    "nation": "Others",
-    "firstSeen": 2025,
-    "lastSeen": 2026,
-    "techniques": 31,
-    "evolutionScore": 34.9,
-    "adaptabilityIndex": 30.3,
+    "lastSeen": 2023,
+    "techniques": 18,
+    "evolutionScore": 35.2,
+    "adaptabilityIndex": 28.5,
     "yearsActive": 2
   },
   {
     "id": "APT16",
     "name": "APT16",
     "nation": "Others",
-    "firstSeen": 2020,
-    "lastSeen": 2020,
+    "firstSeen": 2015,
+    "lastSeen": 2015,
     "techniques": 1,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1051,8 +1161,8 @@ export const APT_GROUPS = [
     "id": "APT17",
     "name": "APT17",
     "nation": "China",
-    "firstSeen": 2020,
-    "lastSeen": 2020,
+    "firstSeen": 2015,
+    "lastSeen": 2015,
     "techniques": 2,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1062,53 +1172,9 @@ export const APT_GROUPS = [
     "id": "APT30",
     "name": "APT30",
     "nation": "China",
-    "firstSeen": 2020,
-    "lastSeen": 2020,
+    "firstSeen": 2015,
+    "lastSeen": 2015,
     "techniques": 2,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Agrius",
-    "name": "Agrius",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 22,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Ajax Security Team",
-    "name": "Ajax Security Team",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2021,
-    "techniques": 6,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Akira",
-    "name": "Akira",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 17,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Andariel",
-    "name": "Andariel",
-    "nation": "North Korea",
-    "firstSeen": 2021,
-    "lastSeen": 2021,
-    "techniques": 11,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1125,28 +1191,6 @@ export const APT_GROUPS = [
     "yearsActive": 1
   },
   {
-    "id": "AppleJeus",
-    "name": "AppleJeus",
-    "nation": "North Korea",
-    "firstSeen": 2025,
-    "lastSeen": 2025,
-    "techniques": 2,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "BITTER",
-    "name": "BITTER",
-    "nation": "Others",
-    "firstSeen": 2022,
-    "lastSeen": 2022,
-    "techniques": 15,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
     "id": "BackdoorDiplomacy",
     "name": "BackdoorDiplomacy",
     "nation": "Others",
@@ -1158,22 +1202,11 @@ export const APT_GROUPS = [
     "yearsActive": 1
   },
   {
-    "id": "BlackByte",
-    "name": "BlackByte",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 47,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
     "id": "BlackOasis",
     "name": "BlackOasis",
     "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2018,
+    "firstSeen": 2017,
+    "lastSeen": 2017,
     "techniques": 1,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1186,28 +1219,6 @@ export const APT_GROUPS = [
     "firstSeen": 2020,
     "lastSeen": 2020,
     "techniques": 21,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Contagious Interview",
-    "name": "Contagious Interview",
-    "nation": "Others",
-    "firstSeen": 2025,
-    "lastSeen": 2025,
-    "techniques": 50,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Daggerfly",
-    "name": "Daggerfly",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 17,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1227,8 +1238,8 @@ export const APT_GROUPS = [
     "id": "DarkVishnya",
     "name": "DarkVishnya",
     "nation": "Others",
-    "firstSeen": 2020,
-    "lastSeen": 2020,
+    "firstSeen": 2018,
+    "lastSeen": 2018,
     "techniques": 9,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1246,12 +1257,23 @@ export const APT_GROUPS = [
     "yearsActive": 1
   },
   {
-    "id": "Ember Bear",
-    "name": "Ember Bear",
+    "id": "Earth Lusca",
+    "name": "Earth Lusca",
+    "nation": "China",
+    "firstSeen": 2022,
+    "lastSeen": 2022,
+    "techniques": 40,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "Elderwood",
+    "name": "Elderwood",
     "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 45,
+    "firstSeen": 2012,
+    "lastSeen": 2012,
+    "techniques": 9,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1260,9 +1282,20 @@ export const APT_GROUPS = [
     "id": "Evilnum",
     "name": "Evilnum",
     "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2021,
+    "firstSeen": 2020,
+    "lastSeen": 2020,
     "techniques": 11,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "FIN10",
+    "name": "FIN10",
+    "nation": "Others",
+    "firstSeen": 2017,
+    "lastSeen": 2017,
+    "techniques": 10,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1271,20 +1304,20 @@ export const APT_GROUPS = [
     "id": "FIN13",
     "name": "FIN13",
     "nation": "Others",
-    "firstSeen": 2023,
-    "lastSeen": 2023,
+    "firstSeen": 2022,
+    "lastSeen": 2022,
     "techniques": 51,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
   },
   {
-    "id": "FIN5",
-    "name": "FIN5",
+    "id": "FIN4",
+    "name": "FIN4",
     "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2018,
-    "techniques": 10,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
+    "techniques": 12,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1301,12 +1334,34 @@ export const APT_GROUPS = [
     "yearsActive": 1
   },
   {
-    "id": "GOLD SOUTHFIELD",
-    "name": "GOLD SOUTHFIELD",
-    "nation": "Others",
+    "id": "Fox Kitten",
+    "name": "Fox Kitten",
+    "nation": "Iran",
     "firstSeen": 2020,
     "lastSeen": 2020,
-    "techniques": 9,
+    "techniques": 40,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "GALLIUM",
+    "name": "GALLIUM",
+    "nation": "China",
+    "firstSeen": 2019,
+    "lastSeen": 2019,
+    "techniques": 30,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "GCMAN",
+    "name": "GCMAN",
+    "nation": "Others",
+    "firstSeen": 2016,
+    "lastSeen": 2016,
+    "techniques": 2,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1315,9 +1370,20 @@ export const APT_GROUPS = [
     "id": "Gallmaker",
     "name": "Gallmaker",
     "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2019,
+    "firstSeen": 2018,
+    "lastSeen": 2018,
     "techniques": 6,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "Gorgon Group",
+    "name": "Gorgon Group",
+    "nation": "Others",
+    "firstSeen": 2018,
+    "lastSeen": 2018,
+    "techniques": 15,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1326,31 +1392,20 @@ export const APT_GROUPS = [
     "id": "Group5",
     "name": "Group5",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2017,
+    "firstSeen": 2016,
+    "lastSeen": 2016,
     "techniques": 4,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
   },
   {
-    "id": "INC Ransom",
-    "name": "INC Ransom",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 24,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Inception",
-    "name": "Inception",
+    "id": "Higaisa",
+    "name": "Higaisa",
     "nation": "Others",
     "firstSeen": 2020,
     "lastSeen": 2020,
-    "techniques": 21,
+    "techniques": 28,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1367,12 +1422,34 @@ export const APT_GROUPS = [
     "yearsActive": 1
   },
   {
-    "id": "Lotus Blossom",
-    "name": "Lotus Blossom",
+    "id": "LAPSUS$",
+    "name": "LAPSUS$",
     "nation": "Others",
-    "firstSeen": 2025,
-    "lastSeen": 2025,
-    "techniques": 20,
+    "firstSeen": 2022,
+    "lastSeen": 2022,
+    "techniques": 40,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "LazyScripter",
+    "name": "LazyScripter",
+    "nation": "Others",
+    "firstSeen": 2021,
+    "lastSeen": 2021,
+    "techniques": 19,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "Leafminer",
+    "name": "Leafminer",
+    "nation": "Iran",
+    "firstSeen": 2018,
+    "lastSeen": 2018,
+    "techniques": 16,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1381,31 +1458,9 @@ export const APT_GROUPS = [
     "id": "LuminousMoth",
     "name": "LuminousMoth",
     "nation": "Others",
-    "firstSeen": 2023,
-    "lastSeen": 2023,
+    "firstSeen": 2021,
+    "lastSeen": 2021,
     "techniques": 25,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Malteiro",
-    "name": "Malteiro",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 12,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Medusa Group",
-    "name": "Medusa Group",
-    "nation": "Others",
-    "firstSeen": 2025,
-    "lastSeen": 2025,
-    "techniques": 56,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1414,20 +1469,9 @@ export const APT_GROUPS = [
     "id": "Metador",
     "name": "Metador",
     "nation": "Others",
-    "firstSeen": 2023,
-    "lastSeen": 2023,
+    "firstSeen": 2022,
+    "lastSeen": 2022,
     "techniques": 7,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "MirrorFace",
-    "name": "MirrorFace",
-    "nation": "Others",
-    "firstSeen": 2026,
-    "lastSeen": 2026,
-    "techniques": 41,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1436,9 +1480,20 @@ export const APT_GROUPS = [
     "id": "Moafee",
     "name": "Moafee",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2017,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
     "techniques": 1,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "Mofang",
+    "name": "Mofang",
+    "nation": "Others",
+    "firstSeen": 2016,
+    "lastSeen": 2016,
+    "techniques": 6,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1458,8 +1513,8 @@ export const APT_GROUPS = [
     "id": "Moses Staff",
     "name": "Moses Staff",
     "nation": "Others",
-    "firstSeen": 2022,
-    "lastSeen": 2022,
+    "firstSeen": 2021,
+    "lastSeen": 2021,
     "techniques": 10,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1477,11 +1532,22 @@ export const APT_GROUPS = [
     "yearsActive": 1
   },
   {
+    "id": "Mustard Tempest",
+    "name": "Mustard Tempest",
+    "nation": "Others",
+    "firstSeen": 2022,
+    "lastSeen": 2022,
+    "techniques": 12,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
     "id": "Nomadic Octopus",
     "name": "Nomadic Octopus",
     "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2021,
+    "firstSeen": 2018,
+    "lastSeen": 2018,
     "techniques": 7,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1524,8 +1590,8 @@ export const APT_GROUPS = [
     "id": "PittyTiger",
     "name": "PittyTiger",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2017,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
     "techniques": 1,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1535,9 +1601,20 @@ export const APT_GROUPS = [
     "id": "Play",
     "name": "Play",
     "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
+    "firstSeen": 2023,
+    "lastSeen": 2023,
     "techniques": 24,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "Poseidon Group",
+    "name": "Poseidon Group",
+    "nation": "Others",
+    "firstSeen": 2016,
+    "lastSeen": 2016,
+    "techniques": 8,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1546,20 +1623,9 @@ export const APT_GROUPS = [
     "id": "Putter Panda",
     "name": "Putter Panda",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2017,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
     "techniques": 4,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "RedCurl",
-    "name": "RedCurl",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 40,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1568,31 +1634,9 @@ export const APT_GROUPS = [
     "id": "RedEcho",
     "name": "RedEcho",
     "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
+    "firstSeen": 2021,
+    "lastSeen": 2021,
     "techniques": 5,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Rocke",
-    "name": "Rocke",
-    "nation": "Others",
-    "firstSeen": 2020,
-    "lastSeen": 2020,
-    "techniques": 36,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Saint Bear",
-    "name": "Saint Bear",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 18,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1612,8 +1656,8 @@ export const APT_GROUPS = [
     "id": "Scarlet Mimic",
     "name": "Scarlet Mimic",
     "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2019,
+    "firstSeen": 2016,
+    "lastSeen": 2016,
     "techniques": 1,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1623,20 +1667,20 @@ export const APT_GROUPS = [
     "id": "SideCopy",
     "name": "SideCopy",
     "nation": "Others",
-    "firstSeen": 2022,
-    "lastSeen": 2022,
+    "firstSeen": 2021,
+    "lastSeen": 2021,
     "techniques": 15,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
   },
   {
-    "id": "Silent Librarian",
-    "name": "Silent Librarian",
+    "id": "SilverTerrier",
+    "name": "SilverTerrier",
     "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2021,
-    "techniques": 12,
+    "firstSeen": 2016,
+    "lastSeen": 2016,
+    "techniques": 4,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1645,20 +1689,20 @@ export const APT_GROUPS = [
     "id": "Sowbug",
     "name": "Sowbug",
     "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2018,
+    "firstSeen": 2017,
+    "lastSeen": 2017,
     "techniques": 9,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
   },
   {
-    "id": "Storm-0501",
-    "name": "Storm-0501",
+    "id": "Stealth Falcon",
+    "name": "Stealth Falcon",
     "nation": "Others",
-    "firstSeen": 2025,
-    "lastSeen": 2025,
-    "techniques": 42,
+    "firstSeen": 2016,
+    "lastSeen": 2016,
+    "techniques": 16,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1667,9 +1711,20 @@ export const APT_GROUPS = [
     "id": "Storm-1811",
     "name": "Storm-1811",
     "nation": "Others",
-    "firstSeen": 2025,
-    "lastSeen": 2025,
+    "firstSeen": 2024,
+    "lastSeen": 2024,
     "techniques": 30,
+    "evolutionScore": 0.0,
+    "adaptabilityIndex": 0.0,
+    "yearsActive": 1
+  },
+  {
+    "id": "Strider",
+    "name": "Strider",
+    "nation": "Others",
+    "firstSeen": 2016,
+    "lastSeen": 2016,
+    "techniques": 3,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1678,8 +1733,8 @@ export const APT_GROUPS = [
     "id": "Suckfly",
     "name": "Suckfly",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2017,
+    "firstSeen": 2016,
+    "lastSeen": 2016,
     "techniques": 5,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1689,20 +1744,9 @@ export const APT_GROUPS = [
     "id": "TA459",
     "name": "TA459",
     "nation": "Others",
-    "firstSeen": 2018,
-    "lastSeen": 2018,
+    "firstSeen": 2017,
+    "lastSeen": 2017,
     "techniques": 5,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "TA551",
-    "name": "TA551",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2021,
-    "techniques": 14,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1733,8 +1777,8 @@ export const APT_GROUPS = [
     "id": "The White Company",
     "name": "The White Company",
     "nation": "Others",
-    "firstSeen": 2019,
-    "lastSeen": 2019,
+    "firstSeen": 2018,
+    "lastSeen": 2018,
     "techniques": 7,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1744,8 +1788,8 @@ export const APT_GROUPS = [
     "id": "Threat Group-1314",
     "name": "Threat Group-1314",
     "nation": "Others",
-    "firstSeen": 2017,
-    "lastSeen": 2017,
+    "firstSeen": 2015,
+    "lastSeen": 2015,
     "techniques": 4,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1758,50 +1802,6 @@ export const APT_GROUPS = [
     "firstSeen": 2018,
     "lastSeen": 2018,
     "techniques": 3,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "ToddyCat",
-    "name": "ToddyCat",
-    "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 25,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Tonto Team",
-    "name": "Tonto Team",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2021,
-    "techniques": 15,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "Transparent Tribe",
-    "name": "Transparent Tribe",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2021,
-    "techniques": 13,
-    "evolutionScore": 0.0,
-    "adaptabilityIndex": 0.0,
-    "yearsActive": 1
-  },
-  {
-    "id": "UNC3886",
-    "name": "UNC3886",
-    "nation": "Others",
-    "firstSeen": 2025,
-    "lastSeen": 2025,
-    "techniques": 46,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1821,8 +1821,8 @@ export const APT_GROUPS = [
     "id": "Velvet Ant",
     "name": "Velvet Ant",
     "nation": "Others",
-    "firstSeen": 2025,
-    "lastSeen": 2025,
+    "firstSeen": 2024,
+    "lastSeen": 2024,
     "techniques": 22,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1832,8 +1832,8 @@ export const APT_GROUPS = [
     "id": "Water Galura",
     "name": "Water Galura",
     "nation": "Others",
-    "firstSeen": 2025,
-    "lastSeen": 2025,
+    "firstSeen": 2024,
+    "lastSeen": 2024,
     "techniques": 3,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
@@ -1843,31 +1843,31 @@ export const APT_GROUPS = [
     "id": "Whitefly",
     "name": "Whitefly",
     "nation": "Others",
-    "firstSeen": 2020,
-    "lastSeen": 2020,
+    "firstSeen": 2019,
+    "lastSeen": 2019,
     "techniques": 8,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
   },
   {
-    "id": "Windigo",
-    "name": "Windigo",
-    "nation": "Others",
-    "firstSeen": 2021,
-    "lastSeen": 2021,
-    "techniques": 7,
+    "id": "Winnti Group",
+    "name": "Winnti Group",
+    "nation": "China",
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "techniques": 6,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
   },
   {
-    "id": "Winter Vivern",
-    "name": "Winter Vivern",
+    "id": "admin@338",
+    "name": "admin@338",
     "nation": "Others",
-    "firstSeen": 2024,
-    "lastSeen": 2024,
-    "techniques": 27,
+    "firstSeen": 2015,
+    "lastSeen": 2015,
+    "techniques": 12,
     "evolutionScore": 0.0,
     "adaptabilityIndex": 0.0,
     "yearsActive": 1
@@ -1919,503 +1919,334 @@ export const TTP_TIMELINE = [
 
 export const EMERGING_THREATS = [
   {
-    "id": "T-Impers",
-    "name": "Impersonation",
-    "growth": 700,
-    "groups": 8,
-    "firstSeen": 2023,
-    "lastSeen": 2026,
-    "risk": "Critical",
-    "velocity": 100,
-    "growthRate": 7.0,
-    "peakYear": 2026,
-    "acceleration": 3
-  },
-  {
-    "id": "T-Disabl",
-    "name": "Disable or Modify System Firewall",
-    "growth": 400,
-    "groups": 5,
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "risk": "Critical",
-    "velocity": 80,
-    "growthRate": 4.0,
-    "peakYear": 2025,
-    "acceleration": 2
-  },
-  {
-    "id": "T-Creden",
-    "name": "Credentials In Files",
-    "growth": 300,
-    "groups": 4,
-    "firstSeen": 2018,
-    "lastSeen": 2024,
-    "risk": "High",
-    "velocity": 60,
-    "growthRate": 3.0,
-    "peakYear": 2024,
-    "acceleration": 1
-  },
-  {
-    "id": "T-Latera",
-    "name": "Lateral Tool Transfer",
-    "growth": 300,
-    "groups": 4,
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 60,
-    "growthRate": 3.0,
-    "peakYear": 2024,
-    "acceleration": -3
-  },
-  {
-    "id": "T-Asymme",
-    "name": "Asymmetric Cryptography",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2018,
-    "acceleration": -1
-  },
-  {
-    "id": "T-Compre",
-    "name": "Compression",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2020,
-    "lastSeen": 2026,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2025,
-    "acceleration": -8
-  },
-  {
     "id": "T-DLL",
     "name": "DLL",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2021,
-    "acceleration": -3
-  },
-  {
-    "id": "T-Dataf",
-    "name": "Data from Cloud Storage",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2020,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2025,
-    "acceleration": 2
-  },
-  {
-    "id": "T-Domain",
-    "name": "Domain Groups",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2020,
-    "acceleration": -1
-  },
-  {
-    "id": "T-Email",
-    "name": "Email Addresses",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2020,
+    "growth": 300,
+    "groups": 4,
+    "firstSeen": 2014,
     "lastSeen": 2024,
     "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2021,
-    "acceleration": -6
-  },
-  {
-    "id": "T-Exfilt",
-    "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2018,
-    "acceleration": -2
-  },
-  {
-    "id": "T-Local",
-    "name": "Local Storage Discovery",
-    "growth": 200,
-    "groups": 6,
-    "firstSeen": 2021,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2025,
-    "acceleration": 6
-  },
-  {
-    "id": "T-Multi-",
-    "name": "Multi-hop Proxy",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2018,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2024,
-    "acceleration": 0
-  },
-  {
-    "id": "T-Networ",
-    "name": "Network Sniffing",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2018,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2020,
-    "acceleration": 0
-  },
-  {
-    "id": "T-Non-Ap",
-    "name": "Non-Application Layer Protocol",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2025,
-    "acceleration": 1
-  },
-  {
-    "id": "T-Passwo",
-    "name": "Password Managers",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2020,
-    "lastSeen": 2025,
-    "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
-    "peakYear": 2025,
+    "velocity": 60,
+    "growthRate": 3.0,
+    "peakYear": 2019,
     "acceleration": 2
+  },
+  {
+    "id": "T-Proces",
+    "name": "Process Discovery",
+    "growth": 300,
+    "groups": 4,
+    "firstSeen": 2013,
+    "lastSeen": 2024,
+    "risk": "High",
+    "velocity": 60,
+    "growthRate": 3.0,
+    "peakYear": 2021,
+    "acceleration": -3
   },
   {
     "id": "T-Servic",
     "name": "Service Execution",
-    "growth": 200,
-    "groups": 3,
-    "firstSeen": 2018,
-    "lastSeen": 2025,
+    "growth": 300,
+    "groups": 4,
+    "firstSeen": 2017,
+    "lastSeen": 2024,
     "risk": "High",
-    "velocity": 40,
-    "growthRate": 2.0,
+    "velocity": 60,
+    "growthRate": 3.0,
     "peakYear": 2020,
-    "acceleration": -2
+    "acceleration": 2
   },
   {
-    "id": "T-Steal",
-    "name": "Steal Web Session Cookie",
+    "id": "T-DNSSe",
+    "name": "DNS Server",
     "growth": 200,
     "groups": 3,
-    "firstSeen": 2021,
-    "lastSeen": 2025,
+    "firstSeen": 2019,
+    "lastSeen": 2022,
     "risk": "High",
     "velocity": 40,
     "growthRate": 2.0,
-    "peakYear": 2024,
+    "peakYear": 2022,
     "acceleration": 0
   },
   {
-    "id": "T-Digita",
-    "name": "Digital Certificates",
-    "growth": 100,
-    "groups": 4,
-    "firstSeen": 2020,
+    "id": "T-Local",
+    "name": "Local Account",
+    "growth": 200,
+    "groups": 3,
+    "firstSeen": 2012,
     "lastSeen": 2025,
-    "risk": "Medium",
-    "velocity": 20,
-    "growthRate": 1.0,
-    "peakYear": 2025,
-    "acceleration": 3
+    "risk": "High",
+    "velocity": 40,
+    "growthRate": 2.0,
+    "peakYear": 2021,
+    "acceleration": 2
   },
   {
-    "id": "T-SSH",
-    "name": "SSH",
-    "growth": 100,
-    "groups": 4,
-    "firstSeen": 2017,
+    "id": "T-Search",
+    "name": "Search Open Websites/Domains",
+    "growth": 200,
+    "groups": 3,
+    "firstSeen": 2020,
     "lastSeen": 2025,
-    "risk": "Medium",
-    "velocity": 20,
-    "growthRate": 1.0,
+    "risk": "High",
+    "velocity": 40,
+    "growthRate": 2.0,
     "peakYear": 2025,
     "acceleration": 2
   },
   {
-    "id": "T-Securi",
-    "name": "Security Software Discovery",
-    "growth": 100,
-    "groups": 4,
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "risk": "Medium",
-    "velocity": 20,
-    "growthRate": 1.0,
-    "peakYear": 2019,
+    "id": "T-Spearp",
+    "name": "Spearphishing via Service",
+    "growth": 200,
+    "groups": 3,
+    "firstSeen": 2013,
+    "lastSeen": 2024,
+    "risk": "High",
+    "velocity": 40,
+    "growthRate": 2.0,
+    "peakYear": 2021,
     "acceleration": 1
   },
   {
-    "id": "T-UnixS",
-    "name": "Unix Shell",
+    "id": "T-Mshta",
+    "name": "Mshta",
+    "growth": 150,
+    "groups": 5,
+    "firstSeen": 2017,
+    "lastSeen": 2022,
+    "risk": "High",
+    "velocity": 30,
+    "growthRate": 1.5,
+    "peakYear": 2022,
+    "acceleration": 1
+  },
+  {
+    "id": "T-System",
+    "name": "System Network Configuration Discovery",
     "growth": 100,
     "groups": 4,
-    "firstSeen": 2020,
+    "firstSeen": 2014,
     "lastSeen": 2025,
     "risk": "Medium",
     "velocity": 20,
     "growthRate": 1.0,
-    "peakYear": 2025,
-    "acceleration": 2
+    "peakYear": 2021,
+    "acceleration": 0
   }
 ];
 
 export const CONVERGENCE_DATA = [
   {
-    "year": 2018,
-    "technique": "Malicious File",
-    "adoptions": 50,
-    "period": "2018-2020",
-    "groups": "TA505, APT-C-36, Mofang, APT19, Molerats, APT29, PROMETHIUM, Elderwood, FIN7, Gorgon Group, Inceptio"
-  },
-  {
-    "year": 2018,
-    "technique": "Spearphishing Attachment",
-    "adoptions": 49,
-    "period": "2018-2020",
-    "groups": "FIN4, Silence, Darkhotel, DarkHydrus, Lazarus Group, Patchwork, RTM, Tropic Trooper, Kimsuky, Molera"
-  },
-  {
-    "year": 2019,
-    "technique": "Malicious File",
-    "adoptions": 45,
-    "period": "2019-2021",
-    "groups": "TA505, APT-C-36, Mofang, Molerats, Magic Hound, PROMETHIUM, Sidewinder, APT38, Inception, RTM, Feroc"
-  },
-  {
-    "year": 2019,
-    "technique": "Spearphishing Attachment",
-    "adoptions": 44,
-    "period": "2019-2021",
-    "groups": "FIN4, Silence, Darkhotel, Andariel, RTM, Tropic Trooper, Kimsuky, Molerats, APT12, APT30, Dragonfly,"
-  },
-  {
-    "year": 2020,
-    "technique": "Malicious File",
-    "adoptions": 43,
-    "period": "2020-2022",
-    "groups": "APT-C-36, Mofang, Molerats, Magic Hound, PROMETHIUM, Sidewinder, EXOTIC LILY, APT38, Inception, RTM,"
-  },
-  {
-    "year": 2020,
-    "technique": "Ingress Tool Transfer",
-    "adoptions": 40,
-    "period": "2020-2022",
-    "groups": "APT41, Evilnum, HEXANE, Andariel, Nomadic Octopus, Dragonfly, Fox Kitten, Windshift, Winnti Group, A"
+    "year": 2017,
+    "technique": "PowerShell",
+    "adoptions": 36,
+    "period": "2017-2019",
+    "groups": "WIRTE, APT39, Magic Hound, APT19, APT28, APT41, Sandworm Team, CopyKittens, Thrip, Gorgon Group, FIN"
   },
   {
     "year": 2019,
     "technique": "Ingress Tool Transfer",
-    "adoptions": 39,
+    "adoptions": 34,
     "period": "2019-2021",
-    "groups": "APT41, Evilnum, APT33, APT38, Andariel, Nomadic Octopus, GALLIUM, Dragonfly, Fox Kitten, Windshift, "
-  },
-  {
-    "year": 2021,
-    "technique": "Ingress Tool Transfer",
-    "adoptions": 35,
-    "period": "2021-2023",
-    "groups": "Evilnum, HEXANE, Metador, TA2541, Andariel, Nomadic Octopus, Cinnamon Tempest, Dragonfly, Wizard Spi"
-  },
-  {
-    "year": 2020,
-    "technique": "Spearphishing Attachment",
-    "adoptions": 35,
-    "period": "2020-2022",
-    "groups": "Andariel, WIRTE, RTM, Molerats, APT30, Dragonfly, Mofang, Sidewinder, BITTER, Inception, Tonto Team,"
+    "groups": "Fox Kitten, HAFNIUM, Tropic Trooper, Ke3chang, Whitefly, SideCopy, TA2541, Kimsuky, Molerats, Sidewi"
   },
   {
     "year": 2017,
-    "technique": "PowerShell",
+    "technique": "Malicious File",
     "adoptions": 34,
     "period": "2017-2019",
-    "groups": "APT32, APT19, Leviathan, BRONZE BUTLER, FIN10, Cobalt Group, DarkHydrus, Patchwork, CopyKittens, APT"
+    "groups": "Kimsuky, RTM, APT-C-36, Gallmaker, Dark Caracal, DarkHydrus, menuPass, HEXANE, APT37, TA505, APT39, "
+  },
+  {
+    "year": 2016,
+    "technique": "Malicious File",
+    "adoptions": 33,
+    "period": "2016-2018",
+    "groups": "Transparent Tribe, Gallmaker, Dark Caracal, DarkHydrus, PLATINUM, menuPass, FIN8, BITTER, APT37, TA5"
   },
   {
     "year": 2018,
-    "technique": "Ingress Tool Transfer",
+    "technique": "Malicious File",
     "adoptions": 33,
     "period": "2018-2020",
-    "groups": "APT41, OilRig, APT33, Leviathan, APT32, APT38, GALLIUM, Fox Kitten, Turla, APT3, BRONZE BUTLER, APT3"
+    "groups": "Kimsuky, RTM, APT-C-36, Gallmaker, Tropic Trooper, Dark Caracal, RedCurl, HEXANE, Threat Group-3390,"
+  },
+  {
+    "year": 2016,
+    "technique": "PowerShell",
+    "adoptions": 33,
+    "period": "2016-2018",
+    "groups": "APT39, Magic Hound, APT19, APT28, Sandworm Team, CopyKittens, Thrip, Gorgon Group, FIN7, OilRig, APT"
   },
   {
     "year": 2020,
-    "technique": "Malicious Link",
-    "adoptions": 33,
+    "technique": "Ingress Tool Transfer",
+    "adoptions": 32,
     "period": "2020-2022",
-    "groups": "FIN7, Windshift, LazyScripter, OilRig, Kimsuky, Machete, Sidewinder, TA505, APT3, Mustang Panda, San"
+    "groups": "Fox Kitten, HAFNIUM, Cinnamon Tempest, Tropic Trooper, Ke3chang, SideCopy, TA2541, Kimsuky, Sidewind"
   },
   {
-    "year": 2018,
-    "technique": "PowerShell",
-    "adoptions": 33,
-    "period": "2018-2020",
-    "groups": "Silence, APT19, Leviathan, BRONZE BUTLER, DarkVishnya, Cobalt Group, DarkHydrus, Sandworm Team, Copy"
+    "year": 2019,
+    "technique": "Malicious File",
+    "adoptions": 32,
+    "period": "2019-2021",
+    "groups": "Malteiro, Kimsuky, Dragonfly, WIRTE, RTM, APT-C-36, CURIUM, Tropic Trooper, RedCurl, TA551, HEXANE, "
   },
   {
     "year": 2020,
     "technique": "Match Legitimate Resource Name or Location",
+    "adoptions": 32,
+    "period": "2020-2022",
+    "groups": "TeamTNT, Gamaredon Group, TA2541, FIN7, Mustard Tempest, WIRTE, Transparent Tribe, Earth Lusca, Back"
+  },
+  {
+    "year": 2016,
+    "technique": "Spearphishing Attachment",
+    "adoptions": 32,
+    "period": "2016-2018",
+    "groups": "Cobalt Group, Lazarus Group, APT28, Windshift, BRONZE BUTLER, MuddyWater, menuPass, APT32, BITTER, P"
+  },
+  {
+    "year": 2016,
+    "technique": "Ingress Tool Transfer",
     "adoptions": 31,
-    "period": "2020-2022",
-    "groups": "Gamaredon Group, Sandworm Team, PROMETHIUM, APT29, WIRTE, Kimsuky, TeamTNT, Darkhotel, Lazarus Group"
+    "period": "2016-2018",
+    "groups": "BITTER, Cobalt Group, Lazarus Group, PLATINUM, APT37, Turla, Gamaredon Group, Leviathan, menuPass, R"
   },
   {
     "year": 2018,
-    "technique": "Web Protocols",
+    "technique": "Ingress Tool Transfer",
     "adoptions": 30,
     "period": "2018-2020",
-    "groups": "APT39, Ke3chang, Tropic Trooper, TA505, APT33, Rancor, SilverTerrier, APT37, APT41, Cobalt Group, Tu"
-  },
-  {
-    "year": 2018,
-    "technique": "Windows Command Shell",
-    "adoptions": 30,
-    "period": "2018-2020",
-    "groups": "FIN6, BRONZE BUTLER, Gorgon Group, Tropic Trooper, APT37, Fox Kitten, APT41, Wizard Spider, FIN8, AP"
-  },
-  {
-    "year": 2019,
-    "technique": "Windows Command Shell",
-    "adoptions": 30,
-    "period": "2019-2021",
-    "groups": "FIN6, Tropic Trooper, Fox Kitten, APT41, Higaisa, Wizard Spider, ZIRCONIUM, Chimera, LazyScripter, M"
-  },
-  {
-    "year": 2019,
-    "technique": "PowerShell",
-    "adoptions": 29,
-    "period": "2019-2021",
-    "groups": "Silence, Indrik Spider, DarkVishnya, Confucius, Mustang Panda, HAFNIUM, Sandworm Team, APT33, Dragon"
-  },
-  {
-    "year": 2019,
-    "technique": "Visual Basic",
-    "adoptions": 29,
-    "period": "2019-2021",
-    "groups": "MuddyWater, APT37, WIRTE, Silence, Sandworm Team, FIN4, Turla, BRONZE BUTLER, Rancor, Machete, Patch"
-  },
-  {
-    "year": 2020,
-    "technique": "Visual Basic",
-    "adoptions": 29,
-    "period": "2020-2022",
-    "groups": "MuddyWater, APT37, Lazarus Group, Confucius, Sandworm Team, BRONZE BUTLER, Rancor, Earth Lusca, Mach"
+    "groups": "Fox Kitten, Tropic Trooper, Whitefly, APT37, Kimsuky, Turla, Molerats, Rocke, Sidewinder, APT38, Gor"
   },
   {
     "year": 2017,
-    "technique": "Windows Command Shell",
-    "adoptions": 29,
+    "technique": "Spearphishing Attachment",
+    "adoptions": 30,
     "period": "2017-2019",
-    "groups": "BRONZE BUTLER, Gorgon Group, APT37, APT41, Threat Group-3390, FIN8, Threat Group-1314, Patchwork, AP"
+    "groups": "Lazarus Group, FIN6, APT28, Windshift, MuddyWater, menuPass, APT32, Molerats, RTM, APT41, Dragonfly,"
   },
   {
     "year": 2017,
     "technique": "Ingress Tool Transfer",
-    "adoptions": 28,
+    "adoptions": 29,
     "period": "2017-2019",
-    "groups": "OilRig, APT33, Leviathan, Gamaredon Group, APT32, APT38, menuPass, GALLIUM, Turla, Threat Group-3390"
-  },
-  {
-    "year": 2018,
-    "technique": "Registry Run Keys / Startup Folder",
-    "adoptions": 28,
-    "period": "2018-2020",
-    "groups": "Gamaredon Group, Kimsuky, Magic Hound, BRONZE BUTLER, Gorgon Group, APT41, Wizard Spider, APT33, Thr"
+    "groups": "PLATINUM, Whitefly, APT37, Turla, Gamaredon Group, Leviathan, menuPass, Molerats, Rocke, Magic Hound"
   },
   {
     "year": 2020,
-    "technique": "Domains",
-    "adoptions": 27,
+    "technique": "Malicious File",
+    "adoptions": 29,
     "period": "2020-2022",
-    "groups": "TA505, Gamaredon Group, Magic Hound, Silent Librarian, APT32, Leviathan, Transparent Tribe, menuPass"
+    "groups": "Malteiro, Dragonfly, WIRTE, Aoqin Dragon, CURIUM, Tropic Trooper, RedCurl, TA551, Threat Group-3390,"
+  },
+  {
+    "year": 2018,
+    "technique": "Spearphishing Attachment",
+    "adoptions": 29,
+    "period": "2018-2020",
+    "groups": "Lazarus Group, FIN6, Windshift, Threat Group-3390, Gamaredon Group, APT33, Molerats, TA551, RTM, Red"
+  },
+  {
+    "year": 2017,
+    "technique": "Windows Command Shell",
+    "adoptions": 29,
+    "period": "2017-2019",
+    "groups": "GALLIUM, Magic Hound, Dark Caracal, OilRig, Threat Group-3390, Nomadic Octopus, APT38, MuddyWater, A"
+  },
+  {
+    "year": 2019,
+    "technique": "Spearphishing Attachment",
+    "adoptions": 28,
+    "period": "2019-2021",
+    "groups": "FIN6, WIRTE, Threat Group-3390, Gamaredon Group, Dragonfly, APT33, Molerats, TA551, RTM, RedCurl, AP"
+  },
+  {
+    "year": 2019,
+    "technique": "Match Legitimate Resource Name or Location",
+    "adoptions": 27,
+    "period": "2019-2021",
+    "groups": "APT41, FIN7, WIRTE, Transparent Tribe, BackdoorDiplomacy, Ferocious Kitten, RedCurl, APT29, APT28, N"
+  },
+  {
+    "year": 2018,
+    "technique": "PowerShell",
+    "adoptions": 27,
+    "period": "2018-2020",
+    "groups": "WIRTE, Blue Mockingbird, APT39, APT28, APT41, Sandworm Team, Thrip, Gorgon Group, RedCurl, Chimera, "
+  },
+  {
+    "year": 2015,
+    "technique": "Spearphishing Attachment",
+    "adoptions": 27,
+    "period": "2015-2017",
+    "groups": "Cobalt Group, Tropic Trooper, APT28, admin@338, BRONZE BUTLER, MuddyWater, menuPass, APT32, Darkhote"
+  },
+  {
+    "year": 2016,
+    "technique": "Windows Command Shell",
+    "adoptions": 27,
+    "period": "2016-2018",
+    "groups": "Lazarus Group, Suckfly, Magic Hound, Dark Caracal, OilRig, Threat Group-3390, Nomadic Octopus, APT38"
+  },
+  {
+    "year": 2015,
+    "technique": "Malicious File",
+    "adoptions": 26,
+    "period": "2015-2017",
+    "groups": "Transparent Tribe, DarkHydrus, PLATINUM, menuPass, FIN8, BITTER, TA505, OilRig, Sandworm Team, Patch"
+  },
+  {
+    "year": 2019,
+    "technique": "Scheduled Task",
+    "adoptions": 26,
+    "period": "2019-2021",
+    "groups": "Silence, Chimera, GALLIUM, HEXANE, Mustang Panda, Magic Hound, Blue Mockingbird, Molerats, APT39, Wi"
+  },
+  {
+    "year": 2020,
+    "technique": "Spearphishing Attachment",
+    "adoptions": 26,
+    "period": "2020-2022",
+    "groups": "Saint Bear, WIRTE, Threat Group-3390, Gamaredon Group, EXOTIC LILY, Dragonfly, APT33, TA551, RedCurl"
   },
   {
     "year": 2021,
-    "technique": "Malicious File",
-    "adoptions": 27,
+    "technique": "Ingress Tool Transfer",
+    "adoptions": 25,
     "period": "2021-2023",
-    "groups": "Magic Hound, CURIUM, Sidewinder, EXOTIC LILY, APT38, Ferocious Kitten, LazyScripter, Higaisa, Mustan"
+    "groups": "HAFNIUM, Cinnamon Tempest, BlackByte, Ke3chang, SideCopy, TA2541, Aquatic Panda, LuminousMoth, FIN13"
+  },
+  {
+    "year": 2019,
+    "technique": "PowerShell",
+    "adoptions": 25,
+    "period": "2019-2021",
+    "groups": "WIRTE, APT5, Blue Mockingbird, APT41, RedCurl, TeamTNT, Lazarus Group, Chimera, Wizard Spider, GALLI"
+  },
+  {
+    "year": 2018,
+    "technique": "Windows Command Shell",
+    "adoptions": 25,
+    "period": "2018-2020",
+    "groups": "GALLIUM, ZIRCONIUM, Dark Caracal, Wizard Spider, Nomadic Octopus, Machete, APT38, MuddyWater, RedCur"
+  },
+  {
+    "year": 2021,
+    "technique": "Match Legitimate Resource Name or Location",
+    "adoptions": 24,
+    "period": "2021-2023",
+    "groups": "TeamTNT, Gamaredon Group, Volt Typhoon, TA2541, FIN7, Mustard Tempest, WIRTE, Earth Lusca, BackdoorD"
   },
   {
     "year": 2020,
     "technique": "PowerShell",
-    "adoptions": 27,
+    "adoptions": 24,
     "period": "2020-2022",
-    "groups": "Silence, Indrik Spider, DarkVishnya, Confucius, Mustang Panda, HAFNIUM, Sandworm Team, Dragonfly, Si"
-  },
-  {
-    "year": 2017,
-    "technique": "Registry Run Keys / Startup Folder",
-    "adoptions": 27,
-    "period": "2017-2019",
-    "groups": "Patchwork, Kimsuky, Magic Hound, Lazarus Group, BRONZE BUTLER, Gorgon Group, APT41, APT33, FIN6, FIN"
-  },
-  {
-    "year": 2019,
-    "technique": "Registry Run Keys / Startup Folder",
-    "adoptions": 26,
-    "period": "2019-2021",
-    "groups": "Gamaredon Group, Kimsuky, Confucius, APT41, Wizard Spider, APT33, Dragonfly, Windshift, TeamTNT, Mol"
-  },
-  {
-    "year": 2019,
-    "technique": "Spearphishing Link",
-    "adoptions": 26,
-    "period": "2019-2021",
-    "groups": "APT32, Sandworm Team, Confucius, Mofang, Evilnum, Wizard Spider, Windshift, BlackTech, Machete, Tran"
-  },
-  {
-    "year": 2020,
-    "technique": "Spearphishing Link",
-    "adoptions": 26,
-    "period": "2020-2022",
-    "groups": "APT32, Sandworm Team, Confucius, Mofang, Evilnum, Wizard Spider, Windshift, Earth Lusca, BlackTech, "
+    "groups": "APT5, Blue Mockingbird, FIN13, RedCurl, TeamTNT, Lazarus Group, Chimera, Saint Bear, Earth Lusca, TA"
   }
 ];
 
@@ -2424,19 +2255,19 @@ export const NATION_DATA = [
     "nation": "Russia",
     "groups": 9,
     "avgTechniques": 234,
-    "records": 485,
+    "records": 487,
     "topTechniques": "Malicious File | PowerShell | Data from Local System | Ingress Tool Transfer | Spearphishing Attachment",
-    "mostActiveYear": 2021,
-    "avgEvolutionScore": 0.574
+    "mostActiveYear": 2020,
+    "avgEvolutionScore": 0.602
   },
   {
     "nation": "China",
     "groups": 17,
     "avgTechniques": 220,
-    "records": 607,
+    "records": 606,
     "topTechniques": "Archive via Utility | Ingress Tool Transfer | Windows Command Shell | DLL | Match Legitimate Resource Name or Location",
-    "mostActiveYear": 2021,
-    "avgEvolutionScore": 0.443
+    "mostActiveYear": 2019,
+    "avgEvolutionScore": 0.4
   },
   {
     "nation": "North Korea",
@@ -2444,6002 +2275,6162 @@ export const NATION_DATA = [
     "avgTechniques": 191,
     "records": 315,
     "topTechniques": "Data from Local System | Ingress Tool Transfer | Malicious File | Process Discovery | Spearphishing Attachment",
-    "mostActiveYear": 2022,
-    "avgEvolutionScore": 0.409
+    "mostActiveYear": 2018,
+    "avgEvolutionScore": 0.573
   },
   {
     "nation": "Iran",
     "groups": 8,
     "avgTechniques": 171,
-    "records": 359,
+    "records": 360,
     "topTechniques": "LSASS Memory | Ingress Tool Transfer | PowerShell | Scheduled Task | Archive via Utility",
     "mostActiveYear": 2020,
-    "avgEvolutionScore": 0.496
+    "avgEvolutionScore": 0.391
   },
   {
     "nation": "Others",
     "groups": 130,
     "avgTechniques": 393,
-    "records": 2624,
+    "records": 2626,
     "topTechniques": "Malicious File | PowerShell | Ingress Tool Transfer | Spearphishing Attachment | Windows Command Shell",
-    "mostActiveYear": 2024,
-    "avgEvolutionScore": 0.21
+    "mostActiveYear": 2021,
+    "avgEvolutionScore": 0.28
   }
 ];
 
 export const MITIGATIONS = [
   {
-    "technique": "Impersonation",
-    "mitigation": "Threat Intelligence Program | User Training",
-    "priority": "CRITICAL",
-    "score": 7.0,
-    "source": "EMERGING",
-    "controls": 2
-  },
-  {
-    "technique": "Disable or Modify System Firewall",
-    "mitigation": "Audit | Restrict File and Directory Permissions | Restrict Registry Permissions | User Account Management",
-    "priority": "CRITICAL",
-    "score": 4.0,
-    "source": "EMERGING",
-    "controls": 4
-  },
-  {
-    "technique": "Credentials In Files",
-    "mitigation": "Audit | Password Policies | Restrict File and Directory Permissions | User Training",
-    "priority": "CRITICAL",
-    "score": 3.0,
-    "source": "EMERGING",
-    "controls": 4
-  },
-  {
-    "technique": "Lateral Tool Transfer",
-    "mitigation": "Filter Network Traffic | Network Intrusion Prevention",
-    "priority": "CRITICAL",
-    "score": 3.0,
-    "source": "EMERGING",
-    "controls": 2
-  },
-  {
-    "technique": "Asymmetric Cryptography",
-    "mitigation": "Network Intrusion Prevention | SSL/TLS Inspection",
-    "priority": "HIGH",
-    "score": 2.0,
-    "source": "EMERGING",
-    "controls": 2
-  },
-  {
-    "technique": "Compression",
-    "mitigation": "Antivirus/Antimalware",
-    "priority": "HIGH",
-    "score": 2.0,
-    "source": "EMERGING",
-    "controls": 1
-  },
-  {
     "technique": "DLL",
     "mitigation": "Application Developer Guidance | Audit | Execution Prevention | Restrict Library Loading | Update Software",
-    "priority": "HIGH",
-    "score": 2.0,
+    "priority": "CRITICAL",
+    "score": 3.0,
     "source": "EMERGING",
     "controls": 5
   },
   {
-    "technique": "Data from Cloud Storage",
-    "mitigation": "Audit | Encrypt Sensitive Information | Filter Network Traffic | Multi-factor Authentication | Restrict File and Directory Permissions | User Account Management",
+    "technique": "Process Discovery",
+    "mitigation": "No MITRE-published mitigation for this technique | Apply principle of least privilege | Prioritise detection/monitoring controls instead",
+    "priority": "CRITICAL",
+    "score": 3.0,
+    "source": "EMERGING",
+    "controls": 3
+  },
+  {
+    "technique": "Service Execution",
+    "mitigation": "Behavior Prevention on Endpoint | Privileged Account Management | Restrict File and Directory Permissions",
+    "priority": "CRITICAL",
+    "score": 3.0,
+    "source": "EMERGING",
+    "controls": 3
+  },
+  {
+    "technique": "DNS Server",
+    "mitigation": "Pre-compromise",
     "priority": "HIGH",
     "score": 2.0,
     "source": "EMERGING",
-    "controls": 6
+    "controls": 1
   },
   {
-    "technique": "Domain Groups",
-    "mitigation": "No MITRE-published mitigation for this technique | Apply principle of least privilege | Prioritise detection/monitoring controls instead",
+    "technique": "Local Account",
+    "mitigation": "Multi-factor Authentication | Operating System Configuration | Privileged Account Management",
     "priority": "HIGH",
     "score": 2.0,
     "source": "EMERGING",
     "controls": 3
   },
   {
-    "technique": "Email Addresses",
-    "mitigation": "Pre-compromise",
+    "technique": "Search Open Websites/Domains",
+    "mitigation": "Application Developer Guidance | Audit",
     "priority": "HIGH",
     "score": 2.0,
     "source": "EMERGING",
-    "controls": 1
-  },
-  {
-    "technique": "Hidden Window",
-    "mitigation": "Execution Prevention | Limit Software Installation",
-    "priority": "CRITICAL",
-    "score": 1.463,
-    "source": "PREDICTED",
     "controls": 2
   },
   {
-    "technique": "PowerShell",
-    "mitigation": "Antivirus/Antimalware | Code Signing | Disable or Remove Feature or Program | Execution Prevention | Privileged Account Management",
-    "priority": "CRITICAL",
-    "score": 0.78,
-    "source": "PREDICTED",
+    "technique": "Spearphishing via Service",
+    "mitigation": "Antivirus/Antimalware | Audit | Restrict Web-Based Content | User Account Management | User Training",
+    "priority": "HIGH",
+    "score": 2.0,
+    "source": "EMERGING",
     "controls": 5
   },
   {
-    "technique": "Remote System Discovery",
+    "technique": "Mshta",
+    "mitigation": "Disable or Remove Feature or Program | Execution Prevention",
+    "priority": "MEDIUM",
+    "score": 1.5,
+    "source": "EMERGING",
+    "controls": 2
+  },
+  {
+    "technique": "System Network Configuration Discovery",
     "mitigation": "No MITRE-published mitigation for this technique | Apply principle of least privilege | Prioritise detection/monitoring controls instead",
-    "priority": "CRITICAL",
-    "score": 0.78,
-    "source": "PREDICTED",
+    "priority": "MEDIUM",
+    "score": 1.0,
+    "source": "EMERGING",
     "controls": 3
-  },
-  {
-    "technique": "Hidden Window",
-    "mitigation": "Execution Prevention | Limit Software Installation",
-    "priority": "CRITICAL",
-    "score": 0.702,
-    "source": "PREDICTED",
-    "controls": 2
-  },
-  {
-    "technique": "Query Public AI Services",
-    "mitigation": "Pre-compromise",
-    "priority": "CRITICAL",
-    "score": 0.674,
-    "source": "PREDICTED",
-    "controls": 1
-  },
-  {
-    "technique": "Process Injection",
-    "mitigation": "Behavior Prevention on Endpoint | Privileged Account Management",
-    "priority": "CRITICAL",
-    "score": 0.664,
-    "source": "PREDICTED",
-    "controls": 2
-  },
-  {
-    "technique": "Email Accounts",
-    "mitigation": "Pre-compromise",
-    "priority": "CRITICAL",
-    "score": 0.651,
-    "source": "PREDICTED",
-    "controls": 1
   },
   {
     "technique": "Exfiltration to Cloud Storage",
     "mitigation": "Restrict Web-Based Content",
     "priority": "CRITICAL",
-    "score": 0.651,
+    "score": 0.992,
     "source": "PREDICTED",
     "controls": 1
   },
   {
-    "technique": "LSASS Memory",
-    "mitigation": "Behavior Prevention on Endpoint | Credential Access Protection | Operating System Configuration | Password Policies | Privileged Account Management | Privileged Process Integrity | User Training",
+    "technique": "Non-Standard Port",
+    "mitigation": "Network Intrusion Prevention | Network Segmentation",
     "priority": "CRITICAL",
-    "score": 0.651,
+    "score": 0.992,
     "source": "PREDICTED",
-    "controls": 7
+    "controls": 2
   },
   {
-    "technique": "Local Account",
-    "mitigation": "Multi-factor Authentication | Operating System Configuration | Privileged Account Management",
+    "technique": "Cloud Accounts",
+    "mitigation": "Account Use Policies | Active Directory Configuration | Multi-factor Authentication | Password Policies | Pre-compromise | Privileged Account Management | User Account Management | User Training",
     "priority": "CRITICAL",
-    "score": 0.651,
+    "score": 0.971,
+    "source": "PREDICTED",
+    "controls": 8
+  },
+  {
+    "technique": "Impersonation",
+    "mitigation": "Threat Intelligence Program | User Training",
+    "priority": "CRITICAL",
+    "score": 0.971,
+    "source": "PREDICTED",
+    "controls": 2
+  },
+  {
+    "technique": "System Information Discovery",
+    "mitigation": "No MITRE-published mitigation for this technique | Apply principle of least privilege | Prioritise detection/monitoring controls instead",
+    "priority": "CRITICAL",
+    "score": 0.971,
     "source": "PREDICTED",
     "controls": 3
+  },
+  {
+    "technique": "Internal Spearphishing",
+    "mitigation": "No MITRE-published mitigation for this technique | Apply principle of least privilege | Prioritise detection/monitoring controls instead",
+    "priority": "HIGH",
+    "score": 0.969,
+    "source": "PREDICTED",
+    "controls": 3
+  },
+  {
+    "technique": "Network Topology",
+    "mitigation": "Pre-compromise",
+    "priority": "HIGH",
+    "score": 0.969,
+    "source": "PREDICTED",
+    "controls": 1
+  },
+  {
+    "technique": "Proxy",
+    "mitigation": "Filter Network Traffic | Network Intrusion Prevention | SSL/TLS Inspection",
+    "priority": "HIGH",
+    "score": 0.969,
+    "source": "PREDICTED",
+    "controls": 3
+  },
+  {
+    "technique": "Compression",
+    "mitigation": "Antivirus/Antimalware",
+    "priority": "HIGH",
+    "score": 0.962,
+    "source": "PREDICTED",
+    "controls": 1
+  },
+  {
+    "technique": "Domains",
+    "mitigation": "Pre-compromise",
+    "priority": "HIGH",
+    "score": 0.962,
+    "source": "PREDICTED",
+    "controls": 1
   }
 ];
 
 export const PREDICTIONS = [
   {
-    "technique": "Upload Malware",
-    "aptGroup": "APT28",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "APT28",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "APT28",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Disable or Modify Tools",
-    "aptGroup": "APT28",
-    "confidence": 13.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Proxy",
-    "aptGroup": "APT28",
-    "confidence": 13.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "TA2541",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "TA2541",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "TA2541",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "TA2541",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "TA2541",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Embedded Payloads",
-    "aptGroup": "Kimsuky",
-    "confidence": 23.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Remote Data Staging",
-    "aptGroup": "Kimsuky",
-    "confidence": 22.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploitation for Client Execution",
-    "aptGroup": "Kimsuky",
-    "confidence": 21.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "Kimsuky",
-    "confidence": 16.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Inhibit System Recovery",
-    "aptGroup": "Kimsuky",
-    "confidence": 15.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Fox Kitten",
-    "confidence": 16.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Fox Kitten",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Fox Kitten",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Fox Kitten",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Fox Kitten",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Turla",
-    "confidence": 16.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Turla",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Turla",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Turla",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Turla",
-    "confidence": 14.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Wizard Spider",
-    "confidence": 24.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Wizard Spider",
-    "confidence": 21.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Wizard Spider",
-    "confidence": 20.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Wizard Spider",
-    "confidence": 19.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Wizard Spider",
-    "confidence": 19.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Volt Typhoon",
-    "confidence": 16.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Volt Typhoon",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Volt Typhoon",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Volt Typhoon",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Volt Typhoon",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Tropic Trooper",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Tropic Trooper",
-    "confidence": 14.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Tropic Trooper",
-    "confidence": 14.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Tropic Trooper",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Tropic Trooper",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "MuddyWater",
-    "confidence": 18.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "MuddyWater",
-    "confidence": 16.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "MuddyWater",
-    "confidence": 15.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "MuddyWater",
-    "confidence": 15.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Social Media Accounts",
-    "aptGroup": "MuddyWater",
-    "confidence": 15.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "Storm-1811",
-    "confidence": 45.8,
-    "method": "similarity",
+    "technique": "System Information Discovery",
+    "aptGroup": "APT-C-36",
+    "confidence": 77.3,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Compression",
-    "aptGroup": "Storm-1811",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Storm-1811",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "APT-C-36",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
     "technique": "Exfiltration Over C2 Channel",
-    "aptGroup": "Storm-1811",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Email Collection",
-    "aptGroup": "Storm-1811",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Gamaredon Group",
-    "confidence": 19.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Gamaredon Group",
-    "confidence": 19.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Gamaredon Group",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Storage Discovery",
-    "aptGroup": "Gamaredon Group",
-    "confidence": 15.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Gamaredon Group",
-    "confidence": 15.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Gorgon Group",
-    "confidence": 16.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Gorgon Group",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Gorgon Group",
-    "confidence": 15.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Gorgon Group",
-    "confidence": 15.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Gorgon Group",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Password Managers",
-    "aptGroup": "HAFNIUM",
-    "confidence": 27.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "HAFNIUM",
-    "confidence": 27.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "HAFNIUM",
-    "confidence": 25.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "HAFNIUM",
-    "confidence": 25.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data Encrypted for Impact",
-    "aptGroup": "HAFNIUM",
-    "confidence": 24.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "TA505",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "TA505",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "TA505",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "TA505",
-    "confidence": 14.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "TA505",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "FIN8",
-    "confidence": 16.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "FIN8",
-    "confidence": 15.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "FIN8",
-    "confidence": 15.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "FIN8",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "FIN8",
-    "confidence": 14.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT39",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT39",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT39",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "APT39",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "APT39",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "FIN4",
-    "confidence": 16.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "FIN4",
-    "confidence": 15.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "FIN4",
-    "confidence": 15.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "FIN4",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "FIN4",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Storage Discovery",
-    "aptGroup": "Rocke",
-    "confidence": 50.7,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Container CLI/API",
-    "aptGroup": "Rocke",
-    "confidence": 33.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Code Repositories",
-    "aptGroup": "Rocke",
-    "confidence": 18.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Credentials from Password Stores",
-    "aptGroup": "Rocke",
-    "confidence": 18.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Credentials from Web Browsers",
-    "aptGroup": "Rocke",
-    "confidence": 18.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "menuPass",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "menuPass",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "menuPass",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "menuPass",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "menuPass",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Masquerade Account Name",
-    "aptGroup": "VOID MANTICORE",
-    "confidence": 25.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Acquire Infrastructure",
-    "aptGroup": "VOID MANTICORE",
-    "confidence": 24.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Databases",
-    "aptGroup": "VOID MANTICORE",
-    "confidence": 24.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Masquerading",
-    "aptGroup": "VOID MANTICORE",
-    "confidence": 24.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Native API",
-    "aptGroup": "VOID MANTICORE",
-    "confidence": 24.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "APT32",
-    "confidence": 15.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "APT32",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT32",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "APT32",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "APT32",
-    "confidence": 14.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT29",
-    "confidence": 17.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT29",
-    "confidence": 16.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "APT29",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "APT29",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "APT29",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Earth Lusca",
-    "confidence": 14.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Earth Lusca",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Earth Lusca",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Earth Lusca",
-    "confidence": 13.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "Earth Lusca",
-    "confidence": 12.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Sandworm Team",
-    "confidence": 17.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "Sandworm Team",
-    "confidence": 16.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Sandworm Team",
-    "confidence": 15.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Sandworm Team",
-    "confidence": 15.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Sandworm Team",
-    "confidence": 15.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Threat Group-3390",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Threat Group-3390",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Threat Group-3390",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Threat Group-3390",
-    "confidence": 13.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Threat Group-3390",
-    "confidence": 13.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
     "aptGroup": "APT-C-36",
-    "confidence": 45.7,
-    "method": "markov",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Deobfuscate/Decode Files or Information",
+    "technique": "Remote Desktop Protocol",
     "aptGroup": "APT-C-36",
-    "confidence": 42.6,
-    "method": "markov",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Compression",
+    "technique": "Valid Accounts",
     "aptGroup": "APT-C-36",
-    "confidence": 42.2,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Web Shell",
-    "aptGroup": "APT-C-36",
-    "confidence": 30.2,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Reflective Code Loading",
-    "aptGroup": "APT-C-36",
-    "confidence": 29.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Mofang",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Mofang",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Mofang",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Mofang",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Mofang",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "Transparent Tribe",
-    "confidence": 35.7,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Naikon",
-    "confidence": 20.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Naikon",
-    "confidence": 18.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Account",
-    "aptGroup": "Naikon",
-    "confidence": 17.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Naikon",
-    "confidence": 17.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Naikon",
-    "confidence": 17.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Patchwork",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Patchwork",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Patchwork",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Patchwork",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Patchwork",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "APT41",
-    "confidence": 49.1,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT41",
-    "confidence": 27.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Hidden Window",
-    "aptGroup": "APT41",
-    "confidence": 19.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Mark-of-the-Web Bypass",
-    "aptGroup": "APT41",
-    "confidence": 19.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT41",
-    "confidence": 18.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Magic Hound",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Magic Hound",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Magic Hound",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Magic Hound",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Magic Hound",
-    "confidence": 13.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "ZIRCONIUM",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "ZIRCONIUM",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "ZIRCONIUM",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "ZIRCONIUM",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "ZIRCONIUM",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domain Accounts",
-    "aptGroup": "Orangeworm",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Orangeworm",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Software Deployment Tools",
-    "aptGroup": "Orangeworm",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Windows Command Shell",
-    "aptGroup": "Orangeworm",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Asymmetric Cryptography",
-    "aptGroup": "Orangeworm",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "TeamTNT",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "TeamTNT",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "TeamTNT",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "TeamTNT",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "TeamTNT",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT37",
-    "confidence": 16.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "APT37",
-    "confidence": 15.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT37",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT37",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "APT37",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Masquerade Task or Service",
-    "aptGroup": "POLONIUM",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Establish Accounts",
-    "aptGroup": "POLONIUM",
-    "confidence": 14.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Query Public AI Services",
-    "aptGroup": "Scattered Spider",
-    "confidence": 67.4,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Scattered Spider",
-    "confidence": 55.4,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Hidden Window",
-    "aptGroup": "Scattered Spider",
-    "confidence": 34.1,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Web Service",
-    "aptGroup": "Scattered Spider",
-    "confidence": 33.2,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "Scattered Spider",
-    "confidence": 32.8,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "File and Directory Discovery",
-    "aptGroup": "Aquatic Panda",
-    "confidence": 29.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Aquatic Panda",
-    "confidence": 29.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Data Staging",
-    "aptGroup": "Aquatic Panda",
-    "confidence": 24.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Account",
-    "aptGroup": "Aquatic Panda",
-    "confidence": 24.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Aquatic Panda",
-    "confidence": 22.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "Saint Bear",
-    "confidence": 31.6,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Saint Bear",
-    "confidence": 27.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Ingress Tool Transfer",
-    "aptGroup": "Saint Bear",
-    "confidence": 27.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "CopyKittens",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "CopyKittens",
-    "confidence": 15.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "CopyKittens",
-    "confidence": 14.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "CopyKittens",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "CopyKittens",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "Mustard Tempest",
-    "confidence": 20.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Mustard Tempest",
-    "confidence": 19.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Reflective Code Loading",
-    "aptGroup": "Mustard Tempest",
-    "confidence": 18.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Mustard Tempest",
-    "confidence": 18.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Mustard Tempest",
-    "confidence": 17.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT19",
-    "confidence": 16.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "APT19",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT19",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "APT19",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT19",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Windshift",
-    "confidence": 23.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Windshift",
-    "confidence": 22.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "Windshift",
-    "confidence": 20.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Windshift",
-    "confidence": 19.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "File and Directory Discovery",
-    "aptGroup": "Windshift",
-    "confidence": 19.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Silence",
-    "confidence": 25.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Silence",
-    "confidence": 24.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Silence",
-    "confidence": 23.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DLL",
-    "aptGroup": "Silence",
-    "confidence": 22.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Silence",
-    "confidence": 22.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Process Discovery",
-    "aptGroup": "Moonstone Sleet",
-    "confidence": 26.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Security Software Discovery",
-    "aptGroup": "Moonstone Sleet",
-    "confidence": 26.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Software Discovery",
-    "aptGroup": "Moonstone Sleet",
-    "confidence": 26.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Visual Basic",
-    "aptGroup": "Moonstone Sleet",
-    "confidence": 26.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Windows Management Instrumentation",
-    "aptGroup": "Moonstone Sleet",
-    "confidence": 26.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Hidden Window",
-    "aptGroup": "FIN6",
-    "confidence": 70.2,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "FIN6",
-    "confidence": 25.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "FIN6",
-    "confidence": 24.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "FIN6",
-    "confidence": 23.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "FIN6",
-    "confidence": 23.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "LAPSUS$",
-    "confidence": 29.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Remote Data Staging",
-    "aptGroup": "LAPSUS$",
-    "confidence": 28.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Windows Management Instrumentation Event Subscription",
-    "aptGroup": "LAPSUS$",
-    "confidence": 28.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Social Media Accounts",
-    "aptGroup": "LAPSUS$",
-    "confidence": 27.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploitation for Client Execution",
-    "aptGroup": "LAPSUS$",
-    "confidence": 25.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "System Owner/User Discovery",
-    "aptGroup": "Play",
-    "confidence": 57.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Data from Local System",
-    "aptGroup": "Play",
-    "confidence": 55.2,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "Play",
-    "confidence": 55.2,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Windows Management Instrumentation",
-    "aptGroup": "Play",
-    "confidence": 55.2,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Account Discovery",
-    "aptGroup": "Play",
-    "confidence": 29.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "BlackTech",
-    "confidence": 17.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "BlackTech",
-    "confidence": 16.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "BlackTech",
-    "confidence": 16.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "BlackTech",
-    "confidence": 16.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "BlackTech",
-    "confidence": 16.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "FIN7",
-    "confidence": 19.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Storage Discovery",
-    "aptGroup": "FIN7",
-    "confidence": 19.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "FIN7",
-    "confidence": 17.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Acquire Infrastructure",
-    "aptGroup": "FIN7",
-    "confidence": 15.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Masquerading",
-    "aptGroup": "FIN7",
-    "confidence": 15.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "OilRig",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "OilRig",
-    "confidence": 14.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "OilRig",
-    "confidence": 14.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "OilRig",
-    "confidence": 14.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "OilRig",
-    "confidence": 13.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "PowerShell",
-    "aptGroup": "INC Ransom",
-    "confidence": 78.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Remote System Discovery",
-    "aptGroup": "INC Ransom",
-    "confidence": 78.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Disable or Modify System Firewall",
-    "aptGroup": "INC Ransom",
-    "confidence": 53.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Inhibit System Recovery",
-    "aptGroup": "INC Ransom",
-    "confidence": 53.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Modify Registry",
-    "aptGroup": "INC Ransom",
-    "confidence": 53.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "File Deletion",
-    "aptGroup": "Aoqin Dragon",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Security Software Discovery",
-    "aptGroup": "Aoqin Dragon",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing Attachment",
-    "aptGroup": "Aoqin Dragon",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "System Time Discovery",
-    "aptGroup": "Aoqin Dragon",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "Aoqin Dragon",
-    "confidence": 23.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Clear Command History",
-    "aptGroup": "MirrorFace",
-    "confidence": 28.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Code Signing Certificates",
-    "aptGroup": "MirrorFace",
-    "confidence": 26.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data Encrypted for Impact",
-    "aptGroup": "MirrorFace",
-    "confidence": 26.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "MirrorFace",
-    "confidence": 26.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Boot or Logon Initialization Scripts",
-    "aptGroup": "MirrorFace",
-    "confidence": 26.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Molerats",
-    "confidence": 25.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Molerats",
-    "confidence": 22.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Molerats",
-    "confidence": 22.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "Molerats",
-    "confidence": 22.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Molerats",
-    "confidence": 21.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "Chimera",
-    "confidence": 41.2,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Chimera",
-    "confidence": 39.9,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Chimera",
-    "confidence": 39.1,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Chimera",
-    "confidence": 34.8,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Chimera",
-    "confidence": 33.1,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Data Transfer Size Limits",
-    "aptGroup": "UNC3886",
-    "confidence": 32.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Remote System Discovery",
-    "aptGroup": "UNC3886",
-    "confidence": 32.3,
-    "method": "similarity",
+    "confidence": 74.3,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
     "technique": "System Information Discovery",
-    "aptGroup": "UNC3886",
-    "confidence": 32.3,
-    "method": "similarity",
+    "aptGroup": "APT1",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
-  },
-  {
-    "technique": "Botnet",
-    "aptGroup": "UNC3886",
-    "confidence": 21.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Clear Windows Event Logs",
-    "aptGroup": "UNC3886",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "HEXANE",
-    "confidence": 15.0,
-    "method": "markov",
-    "trend": "emerging"
   },
   {
     "technique": "Web Services",
-    "aptGroup": "HEXANE",
-    "confidence": 14.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "HEXANE",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data Encrypted for Impact",
-    "aptGroup": "HEXANE",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "HEXANE",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploitation for Client Execution",
-    "aptGroup": "Sowbug",
-    "confidence": 41.4,
-    "method": "similarity",
+    "aptGroup": "APT1",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
-  },
-  {
-    "technique": "Malicious File",
-    "aptGroup": "Sowbug",
-    "confidence": 23.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing Attachment",
-    "aptGroup": "Sowbug",
-    "confidence": 23.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Ingress Tool Transfer",
-    "aptGroup": "Sowbug",
-    "confidence": 17.9,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Symmetric Cryptography",
-    "aptGroup": "Sowbug",
-    "confidence": 17.9,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Storage Discovery",
-    "aptGroup": "Mustang Panda",
-    "confidence": 36.5,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Embedded Payloads",
-    "aptGroup": "Mustang Panda",
-    "confidence": 29.9,
-    "method": "markov",
-    "trend": "emerging"
   },
   {
     "technique": "Impersonation",
-    "aptGroup": "Mustang Panda",
-    "confidence": 25.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "Mustang Panda",
-    "confidence": 22.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Botnet",
-    "aptGroup": "Mustang Panda",
-    "confidence": 21.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Account",
-    "aptGroup": "WIRTE",
-    "confidence": 24.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Hidden Window",
-    "aptGroup": "WIRTE",
-    "confidence": 20.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Remote Desktop Protocol",
-    "aptGroup": "WIRTE",
-    "confidence": 20.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "System Service Discovery",
-    "aptGroup": "WIRTE",
-    "confidence": 20.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Modify Registry",
-    "aptGroup": "WIRTE",
-    "confidence": 20.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Process Injection",
-    "aptGroup": "Medusa Group",
-    "confidence": 66.4,
-    "method": "similarity",
+    "aptGroup": "APT1",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Archive Collected Data",
-    "aptGroup": "Medusa Group",
-    "confidence": 33.8,
-    "method": "similarity",
+    "technique": "Cloud Accounts",
+    "aptGroup": "APT1",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Medusa Group",
-    "confidence": 33.8,
-    "method": "similarity",
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "APT1",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
-  },
-  {
-    "technique": "Domain Accounts",
-    "aptGroup": "Medusa Group",
-    "confidence": 33.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Domain Trust Discovery",
-    "aptGroup": "Medusa Group",
-    "confidence": 33.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Wordlist Scanning",
-    "aptGroup": "Moses Staff",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Code Signing Certificates",
-    "aptGroup": "Moses Staff",
-    "confidence": 17.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compromise Software Supply Chain",
-    "aptGroup": "Moses Staff",
-    "confidence": 17.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DLL",
-    "aptGroup": "Moses Staff",
-    "confidence": 17.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Drive-by Compromise",
-    "aptGroup": "Moses Staff",
-    "confidence": 17.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "LazyScripter",
-    "confidence": 18.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "LazyScripter",
-    "confidence": 18.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "LazyScripter",
-    "confidence": 17.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "LazyScripter",
-    "confidence": 17.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "LazyScripter",
-    "confidence": 17.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "BRONZE BUTLER",
-    "confidence": 26.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Account",
-    "aptGroup": "BRONZE BUTLER",
-    "confidence": 25.7,
-    "method": "markov",
-    "trend": "emerging"
   },
   {
     "technique": "Domains",
-    "aptGroup": "BRONZE BUTLER",
-    "confidence": 22.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "BRONZE BUTLER",
-    "confidence": 22.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Security Account Manager",
-    "aptGroup": "BRONZE BUTLER",
-    "confidence": 22.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Remote Data Staging",
-    "aptGroup": "GOLD SOUTHFIELD",
-    "confidence": 26.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Archive via Utility",
-    "aptGroup": "GOLD SOUTHFIELD",
-    "confidence": 13.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Clear Windows Event Logs",
-    "aptGroup": "GOLD SOUTHFIELD",
-    "confidence": 13.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data Transfer Size Limits",
-    "aptGroup": "GOLD SOUTHFIELD",
-    "confidence": 13.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Disable or Modify Tools",
-    "aptGroup": "GOLD SOUTHFIELD",
-    "confidence": 13.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Network Service Discovery",
-    "aptGroup": "Salt Typhoon",
-    "confidence": 17.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Application Layer Protocol",
-    "aptGroup": "Salt Typhoon",
-    "confidence": 9.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Boot or Logon Initialization Scripts",
-    "aptGroup": "Salt Typhoon",
-    "confidence": 9.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compile After Delivery",
-    "aptGroup": "Salt Typhoon",
-    "confidence": 9.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compute Hijacking",
-    "aptGroup": "Salt Typhoon",
-    "confidence": 9.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Protocols",
-    "aptGroup": "Group5",
-    "confidence": 36.5,
-    "method": "similarity",
+    "aptGroup": "APT12",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Windows Command Shell",
-    "aptGroup": "Group5",
-    "confidence": 36.5,
-    "method": "similarity",
+    "technique": "System Information Discovery",
+    "aptGroup": "APT12",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "APT12",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT12",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "APT12",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "APT16",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "APT16",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT16",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "APT16",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT16",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "APT17",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "APT17",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT17",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "APT17",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT17",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT18",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT18",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "APT18",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "APT18",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "APT18",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT19",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
     "technique": "Ingress Tool Transfer",
-    "aptGroup": "Group5",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
+    "aptGroup": "APT19",
+    "confidence": 75.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
-    "technique": "Non-Application Layer Protocol",
-    "aptGroup": "Group5",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Windows Management Instrumentation Event Subscription",
-    "aptGroup": "Group5",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT38",
-    "confidence": 20.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "APT38",
-    "confidence": 17.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT38",
-    "confidence": 16.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Lateral Tool Transfer",
-    "aptGroup": "APT38",
-    "confidence": 15.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Code Signing",
-    "aptGroup": "APT38",
-    "confidence": 15.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Lazarus Group",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Lazarus Group",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "APT19",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
     "technique": "Impersonation",
-    "aptGroup": "Lazarus Group",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Lazarus Group",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Lazarus Group",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "admin@338",
-    "confidence": 18.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "admin@338",
-    "confidence": 16.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "admin@338",
-    "confidence": 16.4,
-    "method": "markov",
-    "trend": "emerging"
+    "aptGroup": "APT19",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
     "technique": "Web Services",
-    "aptGroup": "admin@338",
-    "confidence": 16.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "admin@338",
-    "confidence": 16.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Visual Basic",
-    "aptGroup": "Darkhotel",
-    "confidence": 28.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Non-Standard Port",
-    "aptGroup": "Darkhotel",
-    "confidence": 26.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "JavaScript",
-    "aptGroup": "Darkhotel",
-    "confidence": 25.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Darkhotel",
-    "confidence": 19.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Darkhotel",
-    "confidence": 18.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DLL",
-    "aptGroup": "RedCurl",
-    "confidence": 31.7,
-    "method": "similarity",
+    "aptGroup": "APT19",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Disable or Modify Tools",
-    "aptGroup": "RedCurl",
-    "confidence": 31.7,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Masquerading",
-    "aptGroup": "RedCurl",
-    "confidence": 31.7,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Right-to-Left Override",
-    "aptGroup": "RedCurl",
-    "confidence": 31.7,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Software Discovery",
-    "aptGroup": "RedCurl",
-    "confidence": 31.7,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT3",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "APT3",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT3",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT3",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "APT3",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Cobalt Group",
-    "confidence": 23.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Cobalt Group",
-    "confidence": 21.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Cobalt Group",
-    "confidence": 19.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Cobalt Group",
-    "confidence": 17.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Cobalt Group",
-    "confidence": 17.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Peripheral Device Discovery",
-    "aptGroup": "Stealth Falcon",
-    "confidence": 16.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Stealth Falcon",
-    "confidence": 16.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Stealth Falcon",
-    "confidence": 16.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Stealth Falcon",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Lateral Tool Transfer",
-    "aptGroup": "Stealth Falcon",
-    "confidence": 15.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Code Signing",
-    "aptGroup": "Agrius",
-    "confidence": 26.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Server",
-    "aptGroup": "Agrius",
-    "confidence": 26.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Botnet",
-    "aptGroup": "Agrius",
-    "confidence": 24.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Archive Collected Data",
-    "aptGroup": "Agrius",
-    "confidence": 24.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Credentials In Files",
-    "aptGroup": "Agrius",
-    "confidence": 24.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Indrik Spider",
-    "confidence": 30.4,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Social Media Accounts",
-    "aptGroup": "Indrik Spider",
-    "confidence": 30.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Establish Accounts",
-    "aptGroup": "Indrik Spider",
-    "confidence": 27.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Code Signing Certificates",
-    "aptGroup": "Indrik Spider",
-    "confidence": 26.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Service",
-    "aptGroup": "Indrik Spider",
-    "confidence": 26.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Akira",
-    "confidence": 44.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "File Deletion",
-    "aptGroup": "Akira",
-    "confidence": 44.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Ingress Tool Transfer",
-    "aptGroup": "Akira",
-    "confidence": 44.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Windows Command Shell",
-    "aptGroup": "Akira",
-    "confidence": 44.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Application Layer Protocol",
-    "aptGroup": "Akira",
-    "confidence": 24.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Confucius",
-    "confidence": 19.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Confucius",
-    "confidence": 19.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Confucius",
-    "confidence": 17.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "Confucius",
-    "confidence": 15.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Confucius",
-    "confidence": 15.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domain Account",
-    "aptGroup": "Velvet Ant",
-    "confidence": 45.9,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Archive via Utility",
-    "aptGroup": "Velvet Ant",
-    "confidence": 32.6,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Domain Groups",
-    "aptGroup": "Velvet Ant",
-    "confidence": 32.6,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Velvet Ant",
-    "confidence": 32.6,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Windows Command Shell",
-    "aptGroup": "Velvet Ant",
-    "confidence": 32.6,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Windows Management Instrumentation Event Subscription",
-    "aptGroup": "Sea Turtle",
-    "confidence": 28.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Sea Turtle",
-    "confidence": 17.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Sea Turtle",
-    "confidence": 17.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Sea Turtle",
-    "confidence": 16.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "Sea Turtle",
-    "confidence": 15.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "BITTER",
-    "confidence": 53.6,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Drive-by Compromise",
-    "aptGroup": "BITTER",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Drive-by Target",
-    "aptGroup": "BITTER",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Hidden Files and Directories",
-    "aptGroup": "BITTER",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "BITTER",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data Encrypted for Impact",
-    "aptGroup": "AppleJeus",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Social Media Accounts",
-    "aptGroup": "AppleJeus",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "AppleJeus",
-    "confidence": 10.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compromise Software Supply Chain",
-    "aptGroup": "AppleJeus",
-    "confidence": 10.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "AppleJeus",
-    "confidence": 10.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Carbanak",
-    "confidence": 17.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Carbanak",
-    "confidence": 15.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Carbanak",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Carbanak",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Carbanak",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "APT33",
-    "confidence": 28.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT33",
-    "confidence": 24.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT33",
-    "confidence": 23.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT33",
-    "confidence": 22.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "JavaScript",
-    "aptGroup": "APT33",
-    "confidence": 21.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "BlackByte",
-    "confidence": 65.1,
-    "method": "similarity",
+    "technique": "System Information Discovery",
+    "aptGroup": "APT28",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
     "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "BlackByte",
-    "confidence": 65.1,
-    "method": "similarity",
+    "aptGroup": "APT28",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "LSASS Memory",
-    "aptGroup": "BlackByte",
-    "confidence": 65.1,
-    "method": "similarity",
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "APT28",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
-  },
-  {
-    "technique": "Local Account",
-    "aptGroup": "BlackByte",
-    "confidence": 65.1,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "BlackByte",
-    "confidence": 60.6,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Clear Command History",
-    "aptGroup": "FIN13",
-    "confidence": 31.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Code Signing",
-    "aptGroup": "FIN13",
-    "confidence": 31.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Boot or Logon Initialization Scripts",
-    "aptGroup": "FIN13",
-    "confidence": 31.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Code Repositories",
-    "aptGroup": "FIN13",
-    "confidence": 31.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Credentials from Password Stores",
-    "aptGroup": "FIN13",
-    "confidence": 31.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Clear Windows Event Logs",
-    "aptGroup": "ToddyCat",
-    "confidence": 51.4,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "File Deletion",
-    "aptGroup": "ToddyCat",
-    "confidence": 51.4,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "System Network Configuration Discovery",
-    "aptGroup": "ToddyCat",
-    "confidence": 51.4,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Automated Collection",
-    "aptGroup": "ToddyCat",
-    "confidence": 25.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Browser Information Discovery",
-    "aptGroup": "ToddyCat",
-    "confidence": 25.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Hidden Window",
-    "aptGroup": "Dragonfly",
-    "confidence": 146.3,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Dragonfly",
-    "confidence": 46.5,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "Dragonfly",
-    "confidence": 42.5,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Dragonfly",
-    "confidence": 40.2,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Web Protocols",
-    "aptGroup": "Dragonfly",
-    "confidence": 39.6,
-    "method": "markov",
-    "trend": "rising"
-  },
-  {
-    "technique": "Archive via Utility",
-    "aptGroup": "Suckfly",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data from Network Shared Drive",
-    "aptGroup": "Suckfly",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "File and Directory Discovery",
-    "aptGroup": "Suckfly",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Keylogging",
-    "aptGroup": "Suckfly",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "Suckfly",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Remote Data Staging",
-    "aptGroup": "Axiom",
-    "confidence": 20.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Windows Management Instrumentation Event Subscription",
-    "aptGroup": "Axiom",
-    "confidence": 18.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data Encrypted for Impact",
-    "aptGroup": "Axiom",
-    "confidence": 17.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Axiom",
-    "confidence": 17.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "Axiom",
-    "confidence": 16.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Mshta",
-    "aptGroup": "LuminousMoth",
-    "confidence": 25.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Visual Basic",
-    "aptGroup": "LuminousMoth",
-    "confidence": 25.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "LuminousMoth",
-    "confidence": 25.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Storage Discovery",
-    "aptGroup": "LuminousMoth",
-    "confidence": 25.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "LuminousMoth",
-    "confidence": 20.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Evilnum",
-    "confidence": 21.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Embedded Payloads",
-    "aptGroup": "Evilnum",
-    "confidence": 21.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Windows Command Shell",
-    "aptGroup": "Evilnum",
-    "confidence": 21.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "Evilnum",
-    "confidence": 17.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Evilnum",
-    "confidence": 17.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "GALLIUM",
-    "confidence": 16.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "GALLIUM",
-    "confidence": 16.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "GALLIUM",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "GALLIUM",
-    "confidence": 15.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "GALLIUM",
-    "confidence": 15.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Mshta",
-    "aptGroup": "Malteiro",
-    "confidence": 44.9,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Software Discovery",
-    "aptGroup": "Malteiro",
-    "confidence": 44.9,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Ingress Tool Transfer",
-    "aptGroup": "Malteiro",
-    "confidence": 44.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "PowerShell",
-    "aptGroup": "Malteiro",
-    "confidence": 44.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Registry Run Keys / Startup Folder",
-    "aptGroup": "Malteiro",
-    "confidence": 44.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Malicious File",
-    "aptGroup": "Silent Librarian",
-    "confidence": 35.2,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Spearphishing Attachment",
-    "aptGroup": "Silent Librarian",
-    "confidence": 35.2,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Exploitation for Client Execution",
-    "aptGroup": "Silent Librarian",
-    "confidence": 22.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "Silent Librarian",
-    "confidence": 22.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Search Closed Sources",
-    "aptGroup": "Silent Librarian",
-    "confidence": 22.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Leviathan",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "Leviathan",
-    "confidence": 14.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Leviathan",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Leviathan",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Leviathan",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Winter Vivern",
-    "confidence": 27.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Mshta",
-    "aptGroup": "Winter Vivern",
-    "confidence": 27.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Visual Basic",
-    "aptGroup": "Winter Vivern",
-    "confidence": 27.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "Winter Vivern",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Hide Infrastructure",
-    "aptGroup": "Winter Vivern",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Archive via Utility",
-    "aptGroup": "BlackOasis",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Dynamic Data Exchange",
-    "aptGroup": "BlackOasis",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious File",
-    "aptGroup": "BlackOasis",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "PowerShell",
-    "aptGroup": "BlackOasis",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing Attachment",
-    "aptGroup": "BlackOasis",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "CURIUM",
-    "confidence": 22.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "CURIUM",
-    "confidence": 22.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internet Connection Discovery",
-    "aptGroup": "CURIUM",
-    "confidence": 21.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "CURIUM",
-    "confidence": 21.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "CURIUM",
-    "confidence": 20.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "System Owner/User Discovery",
-    "aptGroup": "Blue Mockingbird",
-    "confidence": 47.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Account Discovery",
-    "aptGroup": "Blue Mockingbird",
-    "confidence": 25.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Clear Command History",
-    "aptGroup": "Blue Mockingbird",
-    "confidence": 25.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Clear Windows Event Logs",
-    "aptGroup": "Blue Mockingbird",
-    "confidence": 25.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data from Local System",
-    "aptGroup": "Blue Mockingbird",
-    "confidence": 25.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Wordlist Scanning",
-    "aptGroup": "BackdoorDiplomacy",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Code Signing",
-    "aptGroup": "BackdoorDiplomacy",
-    "confidence": 19.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Lateral Tool Transfer",
-    "aptGroup": "BackdoorDiplomacy",
-    "confidence": 19.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Server",
-    "aptGroup": "BackdoorDiplomacy",
-    "confidence": 19.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domain Accounts",
-    "aptGroup": "BackdoorDiplomacy",
-    "confidence": 17.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Cinnamon Tempest",
-    "confidence": 16.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Cinnamon Tempest",
-    "confidence": 15.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Cinnamon Tempest",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Cinnamon Tempest",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Cinnamon Tempest",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data Encrypted for Impact",
-    "aptGroup": "Ke3chang",
-    "confidence": 17.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "Ke3chang",
-    "confidence": 16.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Ke3chang",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Software Deployment Tools",
-    "aptGroup": "Ke3chang",
-    "confidence": 15.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Ke3chang",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "APT42",
-    "confidence": 14.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Dynamic Resolution",
-    "aptGroup": "APT42",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "APT42",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "APT42",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "APT42",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Machete",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Machete",
-    "confidence": 14.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Machete",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Machete",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Machete",
-    "confidence": 14.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Leafminer",
-    "confidence": 19.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Disable or Modify Tools",
-    "aptGroup": "Leafminer",
-    "confidence": 19.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "Leafminer",
-    "confidence": 18.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Peripheral Device Discovery",
-    "aptGroup": "Leafminer",
-    "confidence": 18.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domain Account",
-    "aptGroup": "Leafminer",
-    "confidence": 18.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Visual Basic",
-    "aptGroup": "Tonto Team",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Masquerading",
-    "aptGroup": "Tonto Team",
-    "confidence": 23.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Credentials from Web Browsers",
-    "aptGroup": "Tonto Team",
-    "confidence": 23.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing via Service",
-    "aptGroup": "Tonto Team",
-    "confidence": 23.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "Andariel",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Command and Scripting Interpreter",
-    "aptGroup": "Andariel",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Python",
-    "aptGroup": "Andariel",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Scheduled Task",
-    "aptGroup": "Andariel",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DNS Calculation",
-    "aptGroup": "Andariel",
-    "confidence": 23.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DLL",
-    "aptGroup": "PROMETHIUM",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Remote Desktop Software",
-    "aptGroup": "PROMETHIUM",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing Attachment",
-    "aptGroup": "PROMETHIUM",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domain Accounts",
-    "aptGroup": "PROMETHIUM",
-    "confidence": 19.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Network Service Discovery",
-    "aptGroup": "PROMETHIUM",
-    "confidence": 19.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data Encrypted for Impact",
-    "aptGroup": "APT5",
-    "confidence": 23.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "APT5",
-    "confidence": 22.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "APT5",
-    "confidence": 22.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "NTDS",
-    "aptGroup": "APT5",
-    "confidence": 22.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Software Deployment Tools",
-    "aptGroup": "APT5",
-    "confidence": 21.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "PLATINUM",
-    "confidence": 19.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "PLATINUM",
-    "confidence": 16.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "PLATINUM",
-    "confidence": 16.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "PLATINUM",
-    "confidence": 15.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "PLATINUM",
-    "confidence": 15.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Data Staging",
-    "aptGroup": "Ember Bear",
-    "confidence": 44.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Remote Desktop Protocol",
-    "aptGroup": "Ember Bear",
-    "confidence": 44.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Windows Command Shell",
-    "aptGroup": "Ember Bear",
-    "confidence": 44.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Archive via Utility",
-    "aptGroup": "Ember Bear",
-    "confidence": 24.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "aptGroup": "Ember Bear",
-    "confidence": 24.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Sidewinder",
-    "confidence": 16.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Sidewinder",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Sidewinder",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Sidewinder",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Sidewinder",
-    "confidence": 14.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "DarkHydrus",
-    "confidence": 16.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "DarkHydrus",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "DarkHydrus",
-    "confidence": 15.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "DarkHydrus",
-    "confidence": 15.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "DarkHydrus",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "TA551",
-    "confidence": 32.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "TA551",
-    "confidence": 32.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "TA551",
-    "confidence": 32.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "TA551",
-    "confidence": 32.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Hidden Window",
-    "aptGroup": "TA551",
-    "confidence": 31.2,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Windows Command Shell",
-    "aptGroup": "TA578",
-    "confidence": 40.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "TA578",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Embedded Payloads",
-    "aptGroup": "TA578",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing Link",
-    "aptGroup": "TA578",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Establish Accounts",
-    "aptGroup": "TA578",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DNS",
-    "aptGroup": "Metador",
-    "confidence": 35.7,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Metador",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Dynamic Data Exchange",
-    "aptGroup": "Metador",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Dynamic Resolution",
-    "aptGroup": "Metador",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Encrypted Channel",
-    "aptGroup": "Metador",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "EXOTIC LILY",
-    "confidence": 28.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Drive-by Compromise",
-    "aptGroup": "EXOTIC LILY",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Drive-by Target",
-    "aptGroup": "EXOTIC LILY",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Dynamic Resolution",
-    "aptGroup": "EXOTIC LILY",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Encrypted/Encoded File",
-    "aptGroup": "EXOTIC LILY",
-    "confidence": 27.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Higaisa",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Higaisa",
-    "confidence": 14.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Higaisa",
-    "confidence": 14.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Higaisa",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Higaisa",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "APT1",
-    "confidence": 18.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT1",
-    "confidence": 18.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "APT1",
-    "confidence": 17.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "APT1",
-    "confidence": 16.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "APT1",
-    "confidence": 16.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Daggerfly",
-    "confidence": 20.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Drive-by Target",
-    "aptGroup": "Daggerfly",
-    "confidence": 20.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "Daggerfly",
-    "confidence": 20.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing Link",
-    "aptGroup": "Daggerfly",
-    "confidence": 20.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Daggerfly",
-    "confidence": 20.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Volatile Cedar",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Volatile Cedar",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Volatile Cedar",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Volatile Cedar",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Impersonation",
-    "aptGroup": "Volatile Cedar",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Elderwood",
-    "confidence": 16.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Elderwood",
-    "confidence": 15.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Elderwood",
-    "confidence": 15.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Elderwood",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Elderwood",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DNS",
-    "aptGroup": "Dark Caracal",
-    "confidence": 26.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "Dark Caracal",
-    "confidence": 23.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Credentials from Web Browsers",
-    "aptGroup": "Dark Caracal",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domain Groups",
-    "aptGroup": "Dark Caracal",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploitation for Client Execution",
-    "aptGroup": "Dark Caracal",
-    "confidence": 22.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Windows Management Instrumentation Event Subscription",
-    "aptGroup": "Nomadic Octopus",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "MoustachedBouncer",
-    "confidence": 13.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compromise Software Supply Chain",
-    "aptGroup": "MoustachedBouncer",
-    "confidence": 13.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "MoustachedBouncer",
-    "confidence": 13.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "External Remote Services",
-    "aptGroup": "MoustachedBouncer",
-    "confidence": 13.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Phishing",
-    "aptGroup": "MoustachedBouncer",
-    "confidence": 13.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "SideCopy",
-    "confidence": 63.4,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Compression",
-    "aptGroup": "SideCopy",
-    "confidence": 61.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "SideCopy",
-    "confidence": 29.0,
-    "method": "similarity",
-    "trend": "emerging"
   },
   {
     "technique": "Exfiltration Over C2 Channel",
-    "aptGroup": "SideCopy",
-    "confidence": 29.0,
-    "method": "similarity",
-    "trend": "emerging"
+    "aptGroup": "APT28",
+    "confidence": 73.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "APT28",
+    "confidence": 73.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT29",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "APT29",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
     "technique": "Impersonation",
-    "aptGroup": "SideCopy",
-    "confidence": 29.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "Inception",
-    "confidence": 36.1,
-    "method": "similarity",
+    "aptGroup": "APT29",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
     "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Inception",
-    "confidence": 33.3,
-    "method": "similarity",
+    "aptGroup": "APT29",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "APT29",
+    "confidence": 73.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT3",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT3",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
     "technique": "Web Services",
-    "aptGroup": "Inception",
-    "confidence": 33.3,
-    "method": "similarity",
+    "aptGroup": "APT3",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "APT3",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "APT3",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "APT30",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "APT30",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT30",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
     "trend": "rising"
   },
   {
     "technique": "Compression",
-    "aptGroup": "Inception",
-    "confidence": 25.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Local Storage Discovery",
-    "aptGroup": "Inception",
-    "confidence": 25.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Internal Spearphishing",
-    "aptGroup": "Contagious Interview",
-    "confidence": 42.4,
-    "method": "similarity",
+    "aptGroup": "APT30",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
     "trend": "rising"
   },
   {
-    "technique": "Network Topology",
-    "aptGroup": "Contagious Interview",
-    "confidence": 22.1,
-    "method": "similarity",
-    "trend": "emerging"
+    "technique": "Domains",
+    "aptGroup": "APT30",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
   },
   {
-    "technique": "Phishing",
-    "aptGroup": "Contagious Interview",
-    "confidence": 22.1,
-    "method": "similarity",
-    "trend": "emerging"
+    "technique": "Impersonation",
+    "aptGroup": "APT32",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
-    "technique": "Botnet",
+    "technique": "Email Accounts",
+    "aptGroup": "APT32",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "APT32",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "APT32",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Valid Accounts",
+    "aptGroup": "APT32",
+    "confidence": 73.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT33",
+    "confidence": 75.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "APT33",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "APT33",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT33",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "APT33",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT37",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT37",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "APT37",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "APT37",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "APT37",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "APT38",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT38",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "APT38",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "APT38",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "APT38",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT39",
+    "confidence": 77.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "APT39",
+    "confidence": 76.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "APT39",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "APT39",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "APT39",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT41",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "APT41",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "APT41",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "APT41",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "APT41",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "APT42",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "APT42",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "APT42",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "APT42",
+    "confidence": 74.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "APT42",
+    "confidence": 73.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "APT5",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "APT5",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "APT5",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "APT5",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "APT5",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Agrius",
+    "confidence": 77.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "Agrius",
+    "confidence": 77.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Agrius",
+    "confidence": 77.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Agrius",
+    "confidence": 76.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Agrius",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Ajax Security Team",
+    "confidence": 75.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Ajax Security Team",
+    "confidence": 75.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "PowerShell",
+    "aptGroup": "Ajax Security Team",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Ajax Security Team",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Ajax Security Team",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Akira",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "Akira",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Akira",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Akira",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Akira",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Andariel",
+    "confidence": 75.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Andariel",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Andariel",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Andariel",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Andariel",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Aoqin Dragon",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Aoqin Dragon",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Aoqin Dragon",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Aoqin Dragon",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Aoqin Dragon",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "AppleJeus",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "AppleJeus",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "AppleJeus",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "AppleJeus",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "AppleJeus",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Aquatic Panda",
+    "confidence": 76.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Aquatic Panda",
+    "confidence": 76.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Aquatic Panda",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Aquatic Panda",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Valid Accounts",
+    "aptGroup": "Aquatic Panda",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Axiom",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Axiom",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Axiom",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Axiom",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Axiom",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "BITTER",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "BITTER",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "BITTER",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "BITTER",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "BITTER",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "BRONZE BUTLER",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "BRONZE BUTLER",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "BRONZE BUTLER",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "BRONZE BUTLER",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "BRONZE BUTLER",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "BackdoorDiplomacy",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "BackdoorDiplomacy",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "BackdoorDiplomacy",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "BackdoorDiplomacy",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "BackdoorDiplomacy",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "BlackByte",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "BlackByte",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "BlackByte",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "BlackByte",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "BlackByte",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "BlackOasis",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "BlackOasis",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "BlackOasis",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "BlackOasis",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "BlackOasis",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "BlackTech",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "BlackTech",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "BlackTech",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "BlackTech",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "BlackTech",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Blue Mockingbird",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Blue Mockingbird",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Blue Mockingbird",
+    "confidence": 95.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Blue Mockingbird",
+    "confidence": 95.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Blue Mockingbird",
+    "confidence": 95.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "CURIUM",
+    "confidence": 75.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "CURIUM",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "CURIUM",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Match Legitimate Resource Name or Location",
+    "aptGroup": "CURIUM",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "CURIUM",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Carbanak",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Carbanak",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Carbanak",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Carbanak",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Carbanak",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Chimera",
+    "confidence": 82.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Chimera",
+    "confidence": 80.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Chimera",
+    "confidence": 80.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exploit Public-Facing Application",
+    "aptGroup": "Chimera",
+    "confidence": 78.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Chimera",
+    "confidence": 78.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Cinnamon Tempest",
+    "confidence": 78.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Cinnamon Tempest",
+    "confidence": 77.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "Cinnamon Tempest",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Cinnamon Tempest",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Cinnamon Tempest",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Cleaver",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Cleaver",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Cleaver",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Cleaver",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Cleaver",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Cobalt Group",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Cobalt Group",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Cobalt Group",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Cobalt Group",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Cobalt Group",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Confucius",
+    "confidence": 77.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Confucius",
+    "confidence": 77.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Confucius",
+    "confidence": 76.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Confucius",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Match Legitimate Resource Name or Location",
+    "aptGroup": "Confucius",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
     "aptGroup": "Contagious Interview",
-    "confidence": 20.3,
-    "method": "similarity",
-    "trend": "emerging"
+    "confidence": 80.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Match Legitimate Resource Name or Location",
+    "aptGroup": "Contagious Interview",
+    "confidence": 78.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Contagious Interview",
+    "confidence": 77.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "PowerShell",
+    "aptGroup": "Contagious Interview",
+    "confidence": 76.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
     "technique": "Cloud Accounts",
     "aptGroup": "Contagious Interview",
-    "confidence": 20.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "FIN10",
-    "confidence": 16.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "FIN10",
-    "confidence": 15.0,
-    "method": "markov",
-    "trend": "emerging"
+    "confidence": 76.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
     "technique": "Domains",
-    "aptGroup": "FIN10",
-    "confidence": 14.9,
-    "method": "markov",
-    "trend": "emerging"
+    "aptGroup": "CopyKittens",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
-    "technique": "Email Accounts",
-    "aptGroup": "FIN10",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
+    "technique": "System Information Discovery",
+    "aptGroup": "CopyKittens",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "CopyKittens",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "CopyKittens",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "CopyKittens",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Daggerfly",
+    "confidence": 75.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
     "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Daggerfly",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Daggerfly",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Daggerfly",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Daggerfly",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Dark Caracal",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Dark Caracal",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Dark Caracal",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Dark Caracal",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Dark Caracal",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "DarkHydrus",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "DarkHydrus",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "DarkHydrus",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "DarkHydrus",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "DarkHydrus",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "DarkVishnya",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "DarkVishnya",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "DarkVishnya",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "DarkVishnya",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "DarkVishnya",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Darkhotel",
+    "confidence": 75.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Darkhotel",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Darkhotel",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Darkhotel",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "PowerShell",
+    "aptGroup": "Darkhotel",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Deep Panda",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Deep Panda",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "Deep Panda",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Deep Panda",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Deep Panda",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Dragonfly",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Dragonfly",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Dragonfly",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Dragonfly",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Dragonfly",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "EXOTIC LILY",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "EXOTIC LILY",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "EXOTIC LILY",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "EXOTIC LILY",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "EXOTIC LILY",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Earth Lusca",
+    "confidence": 96.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Earth Lusca",
+    "confidence": 96.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Earth Lusca",
+    "confidence": 96.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Earth Lusca",
+    "confidence": 95.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Earth Lusca",
+    "confidence": 95.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Elderwood",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Elderwood",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Elderwood",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Elderwood",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Elderwood",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "Ember Bear",
+    "confidence": 80.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Ember Bear",
+    "confidence": 78.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Ember Bear",
+    "confidence": 78.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Valid Accounts",
+    "aptGroup": "Ember Bear",
+    "confidence": 78.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Ember Bear",
+    "confidence": 77.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Equation",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Equation",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Equation",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Equation",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Equation",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Evilnum",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Evilnum",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Evilnum",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Evilnum",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Evilnum",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
     "aptGroup": "FIN10",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
   },
   {
-    "technique": "Upload Malware",
-    "aptGroup": "Poseidon Group",
-    "confidence": 16.3,
-    "method": "markov",
-    "trend": "emerging"
+    "technique": "Cloud Accounts",
+    "aptGroup": "FIN10",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
   },
   {
-    "technique": "Exploit Public-Facing Application",
+    "technique": "Impersonation",
+    "aptGroup": "FIN10",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "FIN10",
+    "confidence": 95.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "FIN10",
+    "confidence": 95.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "FIN13",
+    "confidence": 97.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "FIN13",
+    "confidence": 97.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "FIN13",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "FIN13",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "FIN13",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "FIN4",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "FIN4",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "FIN4",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "FIN4",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "FIN4",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "FIN5",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "FIN5",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "FIN5",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "FIN5",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "FIN5",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "FIN6",
+    "confidence": 78.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "FIN6",
+    "confidence": 78.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "FIN6",
+    "confidence": 77.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "FIN6",
+    "confidence": 77.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "FIN6",
+    "confidence": 76.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "FIN7",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "FIN7",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "FIN7",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "FIN7",
+    "confidence": 73.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Inhibit System Recovery",
+    "aptGroup": "FIN7",
+    "confidence": 73.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "FIN8",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "FIN8",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "FIN8",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "FIN8",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "FIN8",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Ferocious Kitten",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Ferocious Kitten",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Ferocious Kitten",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Ferocious Kitten",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Ferocious Kitten",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Fox Kitten",
+    "confidence": 97.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Fox Kitten",
+    "confidence": 96.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Fox Kitten",
+    "confidence": 96.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Fox Kitten",
+    "confidence": 95.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Fox Kitten",
+    "confidence": 95.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "GALLIUM",
+    "confidence": 96.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "GALLIUM",
+    "confidence": 96.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "GALLIUM",
+    "confidence": 96.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "GALLIUM",
+    "confidence": 95.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "GALLIUM",
+    "confidence": 95.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "GCMAN",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "GCMAN",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "GCMAN",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "GCMAN",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "GCMAN",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "GOLD SOUTHFIELD",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "GOLD SOUTHFIELD",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "GOLD SOUTHFIELD",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "GOLD SOUTHFIELD",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "GOLD SOUTHFIELD",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Gallmaker",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Gallmaker",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Gallmaker",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Gallmaker",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Gallmaker",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Gamaredon Group",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Gamaredon Group",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Gamaredon Group",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Gamaredon Group",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "Gamaredon Group",
+    "confidence": 74.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Gorgon Group",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Gorgon Group",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Gorgon Group",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Gorgon Group",
+    "confidence": 95.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Gorgon Group",
+    "confidence": 95.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Group5",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Group5",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Group5",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Group5",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Group5",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "HAFNIUM",
+    "confidence": 77.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "HAFNIUM",
+    "confidence": 77.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Valid Accounts",
+    "aptGroup": "HAFNIUM",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "HAFNIUM",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "HAFNIUM",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "HEXANE",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "HEXANE",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "HEXANE",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "HEXANE",
+    "confidence": 74.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "HEXANE",
+    "confidence": 73.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Higaisa",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Higaisa",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Higaisa",
+    "confidence": 95.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Higaisa",
+    "confidence": 95.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Higaisa",
+    "confidence": 95.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "INC Ransom",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "INC Ransom",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "INC Ransom",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "INC Ransom",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "INC Ransom",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Inception",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Inception",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Inception",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Inception",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "Inception",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "IndigoZebra",
+    "confidence": 96.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "IndigoZebra",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "IndigoZebra",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "IndigoZebra",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "IndigoZebra",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Indrik Spider",
+    "confidence": 76.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Indrik Spider",
+    "confidence": 76.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Indrik Spider",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Indrik Spider",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Indrik Spider",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Ke3chang",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Ke3chang",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Ke3chang",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Ke3chang",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Ke3chang",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Kimsuky",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Kimsuky",
+    "confidence": 74.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Valid Accounts",
+    "aptGroup": "Kimsuky",
+    "confidence": 73.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Inhibit System Recovery",
+    "aptGroup": "Kimsuky",
+    "confidence": 73.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Non-Standard Port",
+    "aptGroup": "Kimsuky",
+    "confidence": 73.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "LAPSUS$",
+    "confidence": 96.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "LAPSUS$",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "LAPSUS$",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "LAPSUS$",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "LAPSUS$",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Lazarus Group",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Lazarus Group",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Lazarus Group",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Inhibit System Recovery",
+    "aptGroup": "Lazarus Group",
+    "confidence": 73.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Phishing",
+    "aptGroup": "Lazarus Group",
+    "confidence": 73.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "LazyScripter",
+    "confidence": 96.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "LazyScripter",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "LazyScripter",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "LazyScripter",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "LazyScripter",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Leafminer",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Leafminer",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Leafminer",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Leafminer",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Leafminer",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Leviathan",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Leviathan",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Leviathan",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Leviathan",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Phishing",
+    "aptGroup": "Leviathan",
+    "confidence": 73.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Lotus Blossom",
+    "confidence": 77.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Lotus Blossom",
+    "confidence": 77.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "Lotus Blossom",
+    "confidence": 76.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "PowerShell",
+    "aptGroup": "Lotus Blossom",
+    "confidence": 76.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "Lotus Blossom",
+    "confidence": 76.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "LuminousMoth",
+    "confidence": 96.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "LuminousMoth",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "LuminousMoth",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "LuminousMoth",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "LuminousMoth",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Machete",
+    "confidence": 76.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Machete",
+    "confidence": 75.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Machete",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Machete",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Machete",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Magic Hound",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Magic Hound",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Magic Hound",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "Magic Hound",
+    "confidence": 73.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Valid Accounts",
+    "aptGroup": "Magic Hound",
+    "confidence": 73.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Malteiro",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Malteiro",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Malteiro",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Malteiro",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Malteiro",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Medusa Group",
+    "confidence": 78.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Match Legitimate Resource Name or Location",
+    "aptGroup": "Medusa Group",
+    "confidence": 76.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "Medusa Group",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Medusa Group",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Medusa Group",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Metador",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Metador",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Metador",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Metador",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Metador",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "MirrorFace",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "MirrorFace",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "MirrorFace",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "MirrorFace",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "MirrorFace",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Moafee",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Moafee",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Moafee",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Moafee",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Moafee",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Mofang",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Mofang",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Mofang",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Mofang",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Mofang",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Molerats",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Molerats",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Molerats",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Molerats",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Molerats",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Moonstone Sleet",
+    "confidence": 96.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Moonstone Sleet",
+    "confidence": 96.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Moonstone Sleet",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "Moonstone Sleet",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Moonstone Sleet",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Moses Staff",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Moses Staff",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Moses Staff",
+    "confidence": 95.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Moses Staff",
+    "confidence": 95.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Moses Staff",
+    "confidence": 95.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "MoustachedBouncer",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "MoustachedBouncer",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "MoustachedBouncer",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "MoustachedBouncer",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "MoustachedBouncer",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "MuddyWater",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "MuddyWater",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Valid Accounts",
+    "aptGroup": "MuddyWater",
+    "confidence": 73.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "MuddyWater",
+    "confidence": 73.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Inhibit System Recovery",
+    "aptGroup": "MuddyWater",
+    "confidence": 73.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Mustang Panda",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Mustang Panda",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Valid Accounts",
+    "aptGroup": "Mustang Panda",
+    "confidence": 73.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "Mustang Panda",
+    "confidence": 73.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Inhibit System Recovery",
+    "aptGroup": "Mustang Panda",
+    "confidence": 73.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Mustard Tempest",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Mustard Tempest",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Mustard Tempest",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Mustard Tempest",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "Mustard Tempest",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Naikon",
+    "confidence": 76.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Naikon",
+    "confidence": 75.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Naikon",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "Naikon",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Naikon",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Nomadic Octopus",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Nomadic Octopus",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Nomadic Octopus",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Nomadic Octopus",
+    "confidence": 95.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Nomadic Octopus",
+    "confidence": 95.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "OilRig",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "OilRig",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "OilRig",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "OilRig",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "OilRig",
+    "confidence": 73.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Orangeworm",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Orangeworm",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Orangeworm",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Orangeworm",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Orangeworm",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "PLATINUM",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "PLATINUM",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "PLATINUM",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "PLATINUM",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "PLATINUM",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "POLONIUM",
+    "confidence": 96.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "POLONIUM",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "POLONIUM",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "POLONIUM",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "POLONIUM",
+    "confidence": 95.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "PROMETHIUM",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "PROMETHIUM",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "PROMETHIUM",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "PROMETHIUM",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "PROMETHIUM",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Patchwork",
+    "confidence": 76.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Patchwork",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Patchwork",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Patchwork",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Patchwork",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "PittyTiger",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "PittyTiger",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "PittyTiger",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "PittyTiger",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "PittyTiger",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Play",
+    "confidence": 96.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Play",
+    "confidence": 96.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Play",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Play",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Play",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
     "aptGroup": "Poseidon Group",
-    "confidence": 15.1,
-    "method": "markov",
-    "trend": "emerging"
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Poseidon Group",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Poseidon Group",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Poseidon Group",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
   },
   {
     "technique": "Domains",
     "aptGroup": "Poseidon Group",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Putter Panda",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Putter Panda",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Putter Panda",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Putter Panda",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Putter Panda",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "RTM",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "RTM",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "RTM",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "RTM",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "RTM",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Rancor",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Rancor",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Rancor",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Rancor",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Rancor",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "RedCurl",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "RedCurl",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "RedCurl",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
     "technique": "Email Accounts",
-    "aptGroup": "Poseidon Group",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
+    "aptGroup": "RedCurl",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   },
   {
-    "technique": "Financial Theft",
-    "aptGroup": "Poseidon Group",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "RedCurl",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "RedEcho",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "RedEcho",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "RedEcho",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "RedEcho",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "RedEcho",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Rocke",
+    "confidence": 78.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Rocke",
+    "confidence": 77.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "PowerShell",
+    "aptGroup": "Rocke",
+    "confidence": 76.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Rocke",
+    "confidence": 76.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Valid Accounts",
+    "aptGroup": "Rocke",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Saint Bear",
+    "confidence": 75.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Saint Bear",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Saint Bear",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Saint Bear",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Saint Bear",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Salt Typhoon",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Salt Typhoon",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Salt Typhoon",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Salt Typhoon",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Salt Typhoon",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Sandworm Team",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Sandworm Team",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Sandworm Team",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Sandworm Team",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "Sandworm Team",
+    "confidence": 73.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Scarlet Mimic",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Scarlet Mimic",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Scarlet Mimic",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Scarlet Mimic",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Scarlet Mimic",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Scattered Spider",
+    "confidence": 77.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Query Public AI Services",
+    "aptGroup": "Scattered Spider",
+    "confidence": 77.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Scattered Spider",
+    "confidence": 76.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Match Legitimate Resource Name or Location",
+    "aptGroup": "Scattered Spider",
+    "confidence": 76.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Scattered Spider",
+    "confidence": 76.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Sea Turtle",
+    "confidence": 77.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Sea Turtle",
+    "confidence": 77.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Sea Turtle",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "PowerShell",
+    "aptGroup": "Sea Turtle",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Sea Turtle",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "SideCopy",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "SideCopy",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "SideCopy",
+    "confidence": 95.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "SideCopy",
+    "confidence": 95.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
   },
   {
     "technique": "Exfiltration Over C2 Channel",
-    "aptGroup": "Storm-0501",
-    "confidence": 48.2,
-    "method": "similarity",
+    "aptGroup": "SideCopy",
+    "confidence": 95.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Sidewinder",
+    "confidence": 78.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Sidewinder",
+    "confidence": 77.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Sidewinder",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Sidewinder",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Sidewinder",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Silence",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Silence",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Silence",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Silence",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Silence",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Silent Librarian",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Silent Librarian",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Silent Librarian",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Silent Librarian",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Silent Librarian",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "SilverTerrier",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "SilverTerrier",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "SilverTerrier",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "SilverTerrier",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "SilverTerrier",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Sowbug",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Sowbug",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Sowbug",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Sowbug",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Sowbug",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Star Blizzard",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Star Blizzard",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Star Blizzard",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Star Blizzard",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "Star Blizzard",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Stealth Falcon",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Stealth Falcon",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Stealth Falcon",
+    "confidence": 95.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Stealth Falcon",
+    "confidence": 95.7,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Stealth Falcon",
+    "confidence": 95.7,
+    "method": "temporalcti_plus_v2",
     "trend": "rising"
   },
   {
     "technique": "Ingress Tool Transfer",
     "aptGroup": "Storm-0501",
-    "confidence": 48.2,
-    "method": "similarity",
+    "confidence": 78.7,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Remote Desktop Protocol",
+    "technique": "Domains",
     "aptGroup": "Storm-0501",
-    "confidence": 48.2,
-    "method": "similarity",
+    "confidence": 78.4,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
     "technique": "Valid Accounts",
     "aptGroup": "Storm-0501",
-    "confidence": 48.2,
-    "method": "similarity",
+    "confidence": 78.4,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Account Manipulation",
+    "technique": "Remote Desktop Protocol",
     "aptGroup": "Storm-0501",
-    "confidence": 34.1,
-    "method": "similarity",
+    "confidence": 77.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "Storm-0501",
+    "confidence": 77.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Storm-1811",
+    "confidence": 96.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Storm-1811",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
     "trend": "rising"
   },
   {
     "technique": "Email Accounts",
-    "aptGroup": "Ferocious Kitten",
-    "confidence": 37.5,
-    "method": "similarity",
+    "aptGroup": "Storm-1811",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "aptGroup": "Storm-1811",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Storm-1811",
+    "confidence": 95.8,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Strider",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Strider",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Strider",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Strider",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Strider",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Suckfly",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Suckfly",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Suckfly",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Suckfly",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Suckfly",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "TA2541",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "TA2541",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "TA2541",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "TA2541",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "TA2541",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "TA459",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "TA459",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "TA459",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "TA459",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "TA459",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "TA505",
+    "confidence": 75.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "TA505",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "TA505",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "TA505",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "TA505",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "TA551",
+    "confidence": 77.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "TA551",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "TA551",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "TA551",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "TA551",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "TA577",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "TA577",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "TA577",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "TA577",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "TA577",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "TA578",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "TA578",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "TA578",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "TA578",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "TA578",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "TeamTNT",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "TeamTNT",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "TeamTNT",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "TeamTNT",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "TeamTNT",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "The White Company",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "The White Company",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "The White Company",
+    "confidence": 96.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "The White Company",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "The White Company",
+    "confidence": 95.1,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Threat Group-1314",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Threat Group-1314",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Threat Group-1314",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Threat Group-1314",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Threat Group-1314",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Threat Group-3390",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Threat Group-3390",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Threat Group-3390",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Threat Group-3390",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Threat Group-3390",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Thrip",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Thrip",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Thrip",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Thrip",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Thrip",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "ToddyCat",
+    "confidence": 78.0,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
     "technique": "Ingress Tool Transfer",
-    "aptGroup": "Ferocious Kitten",
-    "confidence": 37.5,
-    "method": "similarity",
+    "aptGroup": "ToddyCat",
+    "confidence": 78.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "ToddyCat",
+    "confidence": 77.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "ToddyCat",
+    "confidence": 76.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "ToddyCat",
+    "confidence": 76.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Tonto Team",
+    "confidence": 75.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Tonto Team",
+    "confidence": 75.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Tonto Team",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Tonto Team",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Tonto Team",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Transparent Tribe",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Transparent Tribe",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
     "technique": "Web Services",
-    "aptGroup": "Ferocious Kitten",
-    "confidence": 37.5,
-    "method": "similarity",
+    "aptGroup": "Transparent Tribe",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
-  },
-  {
-    "technique": "Drive-by Compromise",
-    "aptGroup": "Ferocious Kitten",
-    "confidence": 28.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Drive-by Target",
-    "aptGroup": "Ferocious Kitten",
-    "confidence": 28.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Rancor",
-    "confidence": 16.6,
-    "method": "markov",
-    "trend": "emerging"
   },
   {
     "technique": "Email Accounts",
-    "aptGroup": "Rancor",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Rancor",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Rancor",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Virtual Private Server",
-    "aptGroup": "Rancor",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Encrypted/Encoded File",
-    "aptGroup": "Windigo",
-    "confidence": 35.4,
-    "method": "similarity",
+    "aptGroup": "Transparent Tribe",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
-  },
-  {
-    "technique": "Malicious File",
-    "aptGroup": "Windigo",
-    "confidence": 35.4,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Registry Run Keys / Startup Folder",
-    "aptGroup": "Windigo",
-    "confidence": 35.4,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Web Protocols",
-    "aptGroup": "Windigo",
-    "confidence": 35.4,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Credentials from Web Browsers",
-    "aptGroup": "Windigo",
-    "confidence": 31.7,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "RTM",
-    "confidence": 19.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "RTM",
-    "confidence": 19.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "RTM",
-    "confidence": 19.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "RTM",
-    "confidence": 16.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "RTM",
-    "confidence": 16.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "DarkVishnya",
-    "confidence": 23.2,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Masquerade Task or Service",
-    "aptGroup": "DarkVishnya",
-    "confidence": 13.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "DarkVishnya",
-    "confidence": 12.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compromise Software Supply Chain",
-    "aptGroup": "DarkVishnya",
-    "confidence": 12.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "External Remote Services",
-    "aptGroup": "DarkVishnya",
-    "confidence": 12.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "SilverTerrier",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "SilverTerrier",
-    "confidence": 15.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Proxy",
-    "aptGroup": "SilverTerrier",
-    "confidence": 15.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "SilverTerrier",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "SilverTerrier",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DNS Calculation",
-    "aptGroup": "The White Company",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "The White Company",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "PowerShell",
-    "aptGroup": "The White Company",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Visual Basic",
-    "aptGroup": "The White Company",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Search Victim-Owned Websites",
-    "aptGroup": "TA577",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "TA577",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Bypass User Account Control",
-    "aptGroup": "TA577",
-    "confidence": 21.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Credentials from Password Stores",
-    "aptGroup": "TA577",
-    "confidence": 21.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DLL",
-    "aptGroup": "TA577",
-    "confidence": 21.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Protocols",
-    "aptGroup": "Threat Group-1314",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Proxy",
-    "aptGroup": "Threat Group-1314",
-    "confidence": 15.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Code Signing",
-    "aptGroup": "Threat Group-1314",
-    "confidence": 12.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Network Service Discovery",
-    "aptGroup": "Threat Group-1314",
-    "confidence": 12.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "OS Credential Dumping",
-    "aptGroup": "Threat Group-1314",
-    "confidence": 12.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Disable or Modify Tools",
-    "aptGroup": "Star Blizzard",
-    "confidence": 14.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Proxy",
-    "aptGroup": "Star Blizzard",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Cloud Accounts",
-    "aptGroup": "Star Blizzard",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Star Blizzard",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Inhibit System Recovery",
-    "aptGroup": "Star Blizzard",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT18",
-    "confidence": 17.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "APT18",
-    "confidence": 16.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT18",
-    "confidence": 15.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "APT18",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT18",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Strider",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Strider",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Strider",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Strider",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Strider",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DLL",
-    "aptGroup": "Lotus Blossom",
-    "confidence": 36.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Network Share Discovery",
-    "aptGroup": "Lotus Blossom",
-    "confidence": 36.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Pass the Hash",
-    "aptGroup": "Lotus Blossom",
-    "confidence": 36.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Protocol Tunneling",
-    "aptGroup": "Lotus Blossom",
-    "confidence": 36.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Web Protocols",
-    "aptGroup": "Lotus Blossom",
-    "confidence": 36.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "APT12",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "APT12",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT12",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "APT12",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "APT12",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Dynamic Data Exchange",
-    "aptGroup": "RedEcho",
-    "confidence": 17.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Encrypted Channel",
-    "aptGroup": "RedEcho",
-    "confidence": 17.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Encrypted/Encoded File",
-    "aptGroup": "RedEcho",
-    "confidence": 17.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploitation for Client Execution",
-    "aptGroup": "RedEcho",
-    "confidence": 17.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploitation for Privilege Escalation",
-    "aptGroup": "RedEcho",
-    "confidence": 17.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Deep Panda",
-    "confidence": 16.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Deep Panda",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Deep Panda",
-    "confidence": 15.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Deep Panda",
-    "confidence": 15.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Deep Panda",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Disable or Modify Tools",
-    "aptGroup": "Moafee",
-    "confidence": 8.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Account Access Removal",
-    "aptGroup": "Moafee",
-    "confidence": 5.9,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Archive via Utility",
-    "aptGroup": "Moafee",
-    "confidence": 5.9,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data Encrypted for Impact",
-    "aptGroup": "Moafee",
-    "confidence": 5.9,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domain Trust Discovery",
-    "aptGroup": "Moafee",
-    "confidence": 5.9,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Social Media Accounts",
-    "aptGroup": "GCMAN",
-    "confidence": 23.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "aptGroup": "GCMAN",
-    "confidence": 22.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Establish Accounts",
-    "aptGroup": "GCMAN",
-    "confidence": 21.8,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Replication Through Removable Media",
-    "aptGroup": "GCMAN",
-    "confidence": 21.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Service",
-    "aptGroup": "GCMAN",
-    "confidence": 21.0,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DNS Calculation",
-    "aptGroup": "TA459",
-    "confidence": 42.9,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Hidden Window",
-    "aptGroup": "TA459",
-    "confidence": 37.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "DNS Calculation",
-    "aptGroup": "APT30",
-    "confidence": 40.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT30",
-    "confidence": 40.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Exploitation for Client Execution",
-    "aptGroup": "APT30",
-    "confidence": 40.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "APT30",
-    "confidence": 40.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "PowerShell",
-    "aptGroup": "APT30",
-    "confidence": 40.0,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Phishing",
-    "aptGroup": "Water Galura",
-    "confidence": 25.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "ARP Cache Poisoning",
-    "aptGroup": "Water Galura",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Archive via Utility",
-    "aptGroup": "FIN5",
-    "confidence": 31.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Disable or Modify Tools",
-    "aptGroup": "FIN5",
-    "confidence": 31.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Domain Accounts",
-    "aptGroup": "FIN5",
-    "confidence": 31.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "FIN5",
-    "confidence": 31.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "LSASS Memory",
-    "aptGroup": "FIN5",
-    "confidence": 31.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Scarlet Mimic",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious File",
-    "aptGroup": "Scarlet Mimic",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "Scarlet Mimic",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing Attachment",
-    "aptGroup": "Scarlet Mimic",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Code Signing Certificates",
-    "aptGroup": "Scarlet Mimic",
-    "confidence": 7.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "aptGroup": "IndigoZebra",
-    "confidence": 37.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Right-to-Left Override",
-    "aptGroup": "IndigoZebra",
-    "confidence": 37.5,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Credentials from Web Browsers",
-    "aptGroup": "IndigoZebra",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Keylogging",
-    "aptGroup": "IndigoZebra",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Spearphishing via Service",
-    "aptGroup": "IndigoZebra",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Winnti Group",
-    "confidence": 17.7,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Winnti Group",
-    "confidence": 16.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Winnti Group",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Winnti Group",
-    "confidence": 14.6,
-    "method": "markov",
-    "trend": "emerging"
   },
   {
     "technique": "Exfiltration to Cloud Storage",
-    "aptGroup": "Winnti Group",
-    "confidence": 14.5,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploitation for Client Execution",
-    "aptGroup": "Gallmaker",
-    "confidence": 37.5,
-    "method": "similarity",
+    "aptGroup": "Transparent Tribe",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Visual Basic",
-    "aptGroup": "Gallmaker",
-    "confidence": 37.5,
-    "method": "similarity",
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Tropic Trooper",
+    "confidence": 76.9,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
-    "technique": "Hidden Window",
-    "aptGroup": "Gallmaker",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Malicious File",
-    "aptGroup": "Thrip",
-    "confidence": 26.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing Attachment",
-    "aptGroup": "Thrip",
-    "confidence": 26.8,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploitation for Client Execution",
-    "aptGroup": "Thrip",
-    "confidence": 14.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Visual Basic",
-    "aptGroup": "Thrip",
-    "confidence": 14.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Archive via Utility",
-    "aptGroup": "Thrip",
-    "confidence": 12.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Cleaver",
-    "confidence": 16.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Cleaver",
-    "confidence": 16.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Cleaver",
-    "confidence": 15.4,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
     "technique": "Domains",
-    "aptGroup": "Cleaver",
-    "confidence": 15.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Cleaver",
-    "confidence": 15.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "JavaScript",
-    "aptGroup": "APT17",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "APT17",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Search Victim-Owned Websites",
-    "aptGroup": "APT17",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Bidirectional Communication",
-    "aptGroup": "APT17",
-    "confidence": 14.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT17",
-    "confidence": 14.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Upload Malware",
-    "aptGroup": "Equation",
-    "confidence": 15.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Exploit Public-Facing Application",
-    "aptGroup": "Equation",
-    "confidence": 14.3,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Equation",
-    "confidence": 14.2,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Email Accounts",
-    "aptGroup": "Equation",
-    "confidence": 14.1,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Financial Theft",
-    "aptGroup": "Equation",
-    "confidence": 13.9,
-    "method": "markov",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Masquerading",
-    "aptGroup": "Whitefly",
-    "confidence": 26.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Malicious Link",
-    "aptGroup": "Whitefly",
-    "confidence": 21.4,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Whitefly",
-    "confidence": 21.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Dynamic Data Exchange",
-    "aptGroup": "Whitefly",
-    "confidence": 21.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Dynamic Resolution",
-    "aptGroup": "Whitefly",
-    "confidence": 21.1,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "Ajax Security Team",
-    "confidence": 33.3,
-    "method": "similarity",
+    "aptGroup": "Tropic Trooper",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
   },
   {
     "technique": "Email Accounts",
-    "aptGroup": "Ajax Security Team",
-    "confidence": 33.3,
-    "method": "similarity",
+    "aptGroup": "Tropic Trooper",
+    "confidence": 75.6,
+    "method": "temporalcti_plus_hybrid",
     "trend": "rising"
-  },
-  {
-    "technique": "Web Services",
-    "aptGroup": "Ajax Security Team",
-    "confidence": 33.3,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Masquerading",
-    "aptGroup": "Ajax Security Team",
-    "confidence": 30.8,
-    "method": "similarity",
-    "trend": "rising"
-  },
-  {
-    "technique": "Code Signing",
-    "aptGroup": "PittyTiger",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Network Service Discovery",
-    "aptGroup": "PittyTiger",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "OS Credential Dumping",
-    "aptGroup": "PittyTiger",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Windows Command Shell",
-    "aptGroup": "PittyTiger",
-    "confidence": 20.0,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Bidirectional Communication",
-    "aptGroup": "PittyTiger",
-    "confidence": 16.7,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Screen Capture",
-    "aptGroup": "Putter Panda",
-    "confidence": 28.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Compiled HTML File",
-    "aptGroup": "Putter Panda",
-    "confidence": 14.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "DNS",
-    "aptGroup": "Putter Panda",
-    "confidence": 14.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Data from Local System",
-    "aptGroup": "Putter Panda",
-    "confidence": 14.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Drive-by Compromise",
-    "aptGroup": "Putter Panda",
-    "confidence": 14.3,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Drive-by Compromise",
-    "aptGroup": "APT16",
-    "confidence": 19.5,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Domains",
-    "aptGroup": "APT16",
-    "confidence": 13.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Drive-by Target",
-    "aptGroup": "APT16",
-    "confidence": 13.6,
-    "method": "similarity",
-    "trend": "emerging"
-  },
-  {
-    "technique": "Spearphishing Link",
-    "aptGroup": "APT16",
-    "confidence": 13.6,
-    "method": "similarity",
-    "trend": "emerging"
   },
   {
     "technique": "PowerShell",
-    "aptGroup": "APT16",
-    "confidence": 11.1,
-    "method": "similarity",
-    "trend": "emerging"
+    "aptGroup": "Tropic Trooper",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Tropic Trooper",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Turla",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Turla",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Turla",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Turla",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Turla",
+    "confidence": 74.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "UNC3886",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "UNC3886",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "UNC3886",
+    "confidence": 75.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "UNC3886",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "UNC3886",
+    "confidence": 75.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "VOID MANTICORE",
+    "confidence": 99.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Non-Standard Port",
+    "aptGroup": "VOID MANTICORE",
+    "confidence": 99.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Internal Spearphishing",
+    "aptGroup": "VOID MANTICORE",
+    "confidence": 96.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Network Topology",
+    "aptGroup": "VOID MANTICORE",
+    "confidence": 96.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Proxy",
+    "aptGroup": "VOID MANTICORE",
+    "confidence": 96.9,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Velvet Ant",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Velvet Ant",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Velvet Ant",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Velvet Ant",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Velvet Ant",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Volatile Cedar",
+    "confidence": 79.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Volatile Cedar",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Volatile Cedar",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Volatile Cedar",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Volatile Cedar",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Volt Typhoon",
+    "confidence": 82.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Volt Typhoon",
+    "confidence": 81.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Volt Typhoon",
+    "confidence": 81.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Volt Typhoon",
+    "confidence": 78.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Volt Typhoon",
+    "confidence": 77.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "WIRTE",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "WIRTE",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "WIRTE",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "WIRTE",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "WIRTE",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Water Galura",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Water Galura",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Water Galura",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Water Galura",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Water Galura",
+    "confidence": 95.2,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Whitefly",
+    "confidence": 96.6,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Whitefly",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Whitefly",
+    "confidence": 96.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Whitefly",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Whitefly",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Windigo",
+    "confidence": 75.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Windigo",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Windigo",
+    "confidence": 75.0,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Windigo",
+    "confidence": 74.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "aptGroup": "Windigo",
+    "confidence": 74.8,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Windshift",
+    "confidence": 76.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "PowerShell",
+    "aptGroup": "Windshift",
+    "confidence": 76.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Windshift",
+    "confidence": 75.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Windshift",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Windshift",
+    "confidence": 75.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "Winnti Group",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Winnti Group",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Winnti Group",
+    "confidence": 96.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "Winnti Group",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Winnti Group",
+    "confidence": 95.3,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "Winter Vivern",
+    "confidence": 79.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "Winter Vivern",
+    "confidence": 76.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "Winter Vivern",
+    "confidence": 76.1,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "aptGroup": "Winter Vivern",
+    "confidence": 75.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Winter Vivern",
+    "confidence": 75.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "Wizard Spider",
+    "confidence": 77.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "Wizard Spider",
+    "confidence": 76.4,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Non-Standard Port",
+    "aptGroup": "Wizard Spider",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "Wizard Spider",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "Wizard Spider",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "ZIRCONIUM",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "ZIRCONIUM",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "ZIRCONIUM",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "aptGroup": "ZIRCONIUM",
+    "confidence": 74.3,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "PowerShell",
+    "aptGroup": "ZIRCONIUM",
+    "confidence": 73.9,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Cloud Accounts",
+    "aptGroup": "admin@338",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "admin@338",
+    "confidence": 96.5,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Compression",
+    "aptGroup": "admin@338",
+    "confidence": 95.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Domains",
+    "aptGroup": "admin@338",
+    "confidence": 95.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "admin@338",
+    "confidence": 95.4,
+    "method": "temporalcti_plus_v2",
+    "trend": "rising"
+  },
+  {
+    "technique": "System Information Discovery",
+    "aptGroup": "menuPass",
+    "confidence": 75.2,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Impersonation",
+    "aptGroup": "menuPass",
+    "confidence": 74.7,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Web Services",
+    "aptGroup": "menuPass",
+    "confidence": 74.6,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Exfiltration to Cloud Storage",
+    "aptGroup": "menuPass",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
+  },
+  {
+    "technique": "Email Accounts",
+    "aptGroup": "menuPass",
+    "confidence": 74.5,
+    "method": "temporalcti_plus_hybrid",
+    "trend": "rising"
   }
 ];
 
 export const DEFENCE_GAPS = [
   {
-    "technique": "Impersonation",
-    "risk": 46,
-    "gap": 42,
+    "technique": "Process Discovery",
+    "risk": 40,
+    "gap": 36,
     "priority": "Critical",
-    "totalGroups": 15,
+    "totalGroups": 41,
     "isEmerging": true,
-    "hasDefence": true,
-    "availableDefences": "Threat Intelligence Program | User Training"
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
   },
   {
-    "technique": "Local Storage Discovery",
-    "risk": 31,
-    "gap": 28,
+    "technique": "System Network Configuration Discovery",
+    "risk": 30,
+    "gap": 27,
     "priority": "Critical",
-    "totalGroups": 10,
+    "totalGroups": 43,
     "isEmerging": true,
     "hasDefence": false,
     "availableDefences": "No mapped defence"
   },
   {
     "technique": "Registry Run Keys / Startup Folder",
-    "risk": 22,
-    "gap": 20,
+    "risk": 28,
+    "gap": 25,
     "priority": "High",
     "totalGroups": 56,
     "isEmerging": false,
@@ -8447,19 +8438,19 @@ export const DEFENCE_GAPS = [
     "availableDefences": "No mapped defence"
   },
   {
-    "technique": "Security Software Discovery",
-    "risk": 22,
-    "gap": 20,
+    "technique": "System Information Discovery",
+    "risk": 27,
+    "gap": 24,
     "priority": "High",
-    "totalGroups": 27,
-    "isEmerging": true,
+    "totalGroups": 57,
+    "isEmerging": false,
     "hasDefence": false,
     "availableDefences": "No mapped defence"
   },
   {
     "technique": "File and Directory Discovery",
-    "risk": 21,
-    "gap": 19,
+    "risk": 26,
+    "gap": 23,
     "priority": "High",
     "totalGroups": 51,
     "isEmerging": false,
@@ -8467,11 +8458,31 @@ export const DEFENCE_GAPS = [
     "availableDefences": "No mapped defence"
   },
   {
-    "technique": "System Information Discovery",
-    "risk": 21,
-    "gap": 19,
+    "technique": "File Deletion",
+    "risk": 24,
+    "gap": 21,
     "priority": "High",
-    "totalGroups": 57,
+    "totalGroups": 47,
+    "isEmerging": false,
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
+  },
+  {
+    "technique": "System Owner/User Discovery",
+    "risk": 23,
+    "gap": 20,
+    "priority": "High",
+    "totalGroups": 40,
+    "isEmerging": false,
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
+  },
+  {
+    "technique": "Deobfuscate/Decode Files or Information",
+    "risk": 20,
+    "gap": 18,
+    "priority": "High",
+    "totalGroups": 38,
     "isEmerging": false,
     "hasDefence": false,
     "availableDefences": "No mapped defence"
@@ -8487,119 +8498,39 @@ export const DEFENCE_GAPS = [
     "availableDefences": "No mapped defence"
   },
   {
-    "technique": "Domain Groups",
-    "risk": 18,
-    "gap": 17,
-    "priority": "High",
-    "totalGroups": 13,
-    "isEmerging": true,
-    "hasDefence": false,
-    "availableDefences": "No mapped defence"
-  },
-  {
-    "technique": "File Deletion",
+    "technique": "Windows Command Shell",
     "risk": 18,
     "gap": 16,
     "priority": "High",
-    "totalGroups": 47,
+    "totalGroups": 73,
     "isEmerging": false,
-    "hasDefence": false,
-    "availableDefences": "No mapped defence"
-  },
-  {
-    "technique": "System Owner/User Discovery",
-    "risk": 17,
-    "gap": 15,
-    "priority": "High",
-    "totalGroups": 40,
-    "isEmerging": false,
-    "hasDefence": false,
-    "availableDefences": "No mapped defence"
-  },
-  {
-    "technique": "Email Addresses",
-    "risk": 16,
-    "gap": 14,
-    "priority": "High",
-    "totalGroups": 14,
-    "isEmerging": true,
     "hasDefence": true,
-    "availableDefences": "Pre-compromise"
-  },
-  {
-    "technique": "Deobfuscate/Decode Files or Information",
-    "risk": 14,
-    "gap": 13,
-    "priority": "Medium",
-    "totalGroups": 38,
-    "isEmerging": false,
-    "hasDefence": false,
-    "availableDefences": "No mapped defence"
-  },
-  {
-    "technique": "System Network Configuration Discovery",
-    "risk": 14,
-    "gap": 13,
-    "priority": "Medium",
-    "totalGroups": 43,
-    "isEmerging": false,
-    "hasDefence": false,
-    "availableDefences": "No mapped defence"
-  },
-  {
-    "technique": "Process Discovery",
-    "risk": 13,
-    "gap": 12,
-    "priority": "Medium",
-    "totalGroups": 41,
-    "isEmerging": false,
-    "hasDefence": false,
-    "availableDefences": "No mapped defence"
-  },
-  {
-    "technique": "Masquerade Task or Service",
-    "risk": 13,
-    "gap": 11,
-    "priority": "Medium",
-    "totalGroups": 23,
-    "isEmerging": false,
-    "hasDefence": false,
-    "availableDefences": "No mapped defence"
-  },
-  {
-    "technique": "System Network Connections Discovery",
-    "risk": 12,
-    "gap": 11,
-    "priority": "Medium",
-    "totalGroups": 32,
-    "isEmerging": false,
-    "hasDefence": false,
-    "availableDefences": "No mapped defence"
+    "availableDefences": "Execution Prevention"
   },
   {
     "technique": "Local Data Staging",
-    "risk": 12,
-    "gap": 11,
-    "priority": "Medium",
+    "risk": 16,
+    "gap": 15,
+    "priority": "High",
     "totalGroups": 28,
     "isEmerging": false,
     "hasDefence": false,
     "availableDefences": "No mapped defence"
   },
   {
-    "technique": "Code Signing",
-    "risk": 12,
-    "gap": 10,
-    "priority": "Medium",
-    "totalGroups": 27,
+    "technique": "System Network Connections Discovery",
+    "risk": 16,
+    "gap": 14,
+    "priority": "High",
+    "totalGroups": 32,
     "isEmerging": false,
     "hasDefence": false,
     "availableDefences": "No mapped defence"
   },
   {
     "technique": "Data from Local System",
-    "risk": 11,
-    "gap": 10,
+    "risk": 15,
+    "gap": 13,
     "priority": "Medium",
     "totalGroups": 45,
     "isEmerging": false,
@@ -8608,8 +8539,8 @@ export const DEFENCE_GAPS = [
   },
   {
     "technique": "Domains",
-    "risk": 11,
-    "gap": 10,
+    "risk": 14,
+    "gap": 13,
     "priority": "Medium",
     "totalGroups": 46,
     "isEmerging": false,
@@ -8617,9 +8548,39 @@ export const DEFENCE_GAPS = [
     "availableDefences": "Pre-compromise"
   },
   {
+    "technique": "Code Signing",
+    "risk": 14,
+    "gap": 13,
+    "priority": "Medium",
+    "totalGroups": 27,
+    "isEmerging": false,
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
+  },
+  {
+    "technique": "Keylogging",
+    "risk": 14,
+    "gap": 13,
+    "priority": "Medium",
+    "totalGroups": 26,
+    "isEmerging": false,
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
+  },
+  {
+    "technique": "Security Software Discovery",
+    "risk": 14,
+    "gap": 12,
+    "priority": "Medium",
+    "totalGroups": 27,
+    "isEmerging": false,
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
+  },
+  {
     "technique": "Archive via Utility",
-    "risk": 10,
-    "gap": 9,
+    "risk": 12,
+    "gap": 11,
     "priority": "Medium",
     "totalGroups": 39,
     "isEmerging": false,
@@ -8628,8 +8589,8 @@ export const DEFENCE_GAPS = [
   },
   {
     "technique": "Query Registry",
-    "risk": 10,
-    "gap": 9,
+    "risk": 11,
+    "gap": 10,
     "priority": "Medium",
     "totalGroups": 19,
     "isEmerging": false,
@@ -8638,8 +8599,8 @@ export const DEFENCE_GAPS = [
   },
   {
     "technique": "Screen Capture",
-    "risk": 9,
-    "gap": 8,
+    "risk": 11,
+    "gap": 10,
     "priority": "Medium",
     "totalGroups": 19,
     "isEmerging": false,
@@ -8647,31 +8608,61 @@ export const DEFENCE_GAPS = [
     "availableDefences": "No mapped defence"
   },
   {
-    "technique": "Multi-hop Proxy",
+    "technique": "Masquerade Task or Service",
+    "risk": 11,
+    "gap": 10,
+    "priority": "Medium",
+    "totalGroups": 23,
+    "isEmerging": false,
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
+  },
+  {
+    "technique": "Local Storage Discovery",
+    "risk": 10,
+    "gap": 9,
+    "priority": "Medium",
+    "totalGroups": 10,
+    "isEmerging": false,
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
+  },
+  {
+    "technique": "Domain Groups",
+    "risk": 10,
+    "gap": 9,
+    "priority": "Medium",
+    "totalGroups": 13,
+    "isEmerging": false,
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
+  },
+  {
+    "technique": "DNS Server",
     "risk": 9,
     "gap": 8,
     "priority": "Medium",
+    "totalGroups": 4,
+    "isEmerging": true,
+    "hasDefence": true,
+    "availableDefences": "Pre-compromise"
+  },
+  {
+    "technique": "Internet Connection Discovery",
+    "risk": 8,
+    "gap": 8,
+    "priority": "Medium",
     "totalGroups": 11,
-    "isEmerging": true,
-    "hasDefence": true,
-    "availableDefences": "Filter Network Traffic"
+    "isEmerging": false,
+    "hasDefence": false,
+    "availableDefences": "No mapped defence"
   },
   {
-    "technique": "Lateral Tool Transfer",
+    "technique": "System Service Discovery",
     "risk": 8,
-    "gap": 7,
+    "gap": 8,
     "priority": "Medium",
-    "totalGroups": 19,
-    "isEmerging": true,
-    "hasDefence": true,
-    "availableDefences": "Filter Network Traffic | Network Intrusion Prevention"
-  },
-  {
-    "technique": "Keylogging",
-    "risk": 8,
-    "gap": 7,
-    "priority": "Medium",
-    "totalGroups": 26,
+    "totalGroups": 15,
     "isEmerging": false,
     "hasDefence": false,
     "availableDefences": "No mapped defence"
@@ -8687,991 +8678,946 @@ export const DEFENCE_GAPS = [
     "availableDefences": "No mapped defence"
   },
   {
-    "technique": "Binary Padding",
-    "risk": 8,
-    "gap": 7,
-    "priority": "Medium",
-    "totalGroups": 8,
-    "isEmerging": false,
-    "hasDefence": false,
-    "availableDefences": "No mapped defence"
-  },
-  {
-    "technique": "Windows Command Shell",
-    "risk": 8,
-    "gap": 7,
-    "priority": "Medium",
-    "totalGroups": 73,
-    "isEmerging": false,
-    "hasDefence": true,
-    "availableDefences": "Execution Prevention"
-  },
-  {
-    "technique": "Reflective Code Loading",
+    "technique": "Compute Hijacking",
     "risk": 7,
-    "gap": 6,
+    "gap": 7,
     "priority": "Medium",
     "totalGroups": 4,
     "isEmerging": false,
     "hasDefence": false,
     "availableDefences": "No mapped defence"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "risk": 7,
+    "gap": 6,
+    "priority": "Medium",
+    "totalGroups": 86,
+    "isEmerging": false,
+    "hasDefence": true,
+    "availableDefences": "Filter Network Traffic | Network Intrusion Prevention"
+  },
+  {
+    "technique": "Modify Registry",
+    "risk": 7,
+    "gap": 6,
+    "priority": "Medium",
+    "totalGroups": 29,
+    "isEmerging": false,
+    "hasDefence": true,
+    "availableDefences": "Restrict Registry Permissions"
   }
 ];
 
 export const ADAPTABILITY = [
   {
-    "aptGroup": "APT28",
-    "adaptabilityIndex": 73.1,
-    "avgNewRate": 42.9,
-    "avgDropRate": 57.1,
-    "yearSpan": 9,
-    "yearsTracked": 9,
-    "totalTechniques": 92
-  },
-  {
-    "aptGroup": "Lazarus Group",
-    "adaptabilityIndex": 68.7,
-    "avgNewRate": 41.3,
-    "avgDropRate": 58.7,
-    "yearSpan": 8,
-    "yearsTracked": 7,
-    "totalTechniques": 91
-  },
-  {
     "aptGroup": "Kimsuky",
-    "adaptabilityIndex": 68.3,
-    "avgNewRate": 51.4,
-    "avgDropRate": 48.2,
-    "yearSpan": 7,
-    "yearsTracked": 7,
+    "adaptabilityIndex": 74.2,
+    "avgNewRate": 44.7,
+    "avgDropRate": 54.2,
+    "yearSpan": 13,
+    "yearsTracked": 8,
     "totalTechniques": 124
   },
   {
-    "aptGroup": "FIN7",
-    "adaptabilityIndex": 67.5,
-    "avgNewRate": 55.6,
-    "avgDropRate": 44.4,
-    "yearSpan": 8,
+    "aptGroup": "APT28",
+    "adaptabilityIndex": 73.4,
+    "avgNewRate": 45.5,
+    "avgDropRate": 54.5,
+    "yearSpan": 10,
+    "yearsTracked": 11,
+    "totalTechniques": 92
+  },
+  {
+    "aptGroup": "Mustang Panda",
+    "adaptabilityIndex": 71.9,
+    "avgNewRate": 48.6,
+    "avgDropRate": 50.7,
+    "yearSpan": 10,
+    "yearsTracked": 9,
+    "totalTechniques": 81
+  },
+  {
+    "aptGroup": "Sandworm Team",
+    "adaptabilityIndex": 71.3,
+    "avgNewRate": 52.6,
+    "avgDropRate": 46.9,
+    "yearSpan": 11,
+    "yearsTracked": 10,
+    "totalTechniques": 74
+  },
+  {
+    "aptGroup": "Turla",
+    "adaptabilityIndex": 69.8,
+    "avgNewRate": 51.8,
+    "avgDropRate": 48.2,
+    "yearSpan": 11,
+    "yearsTracked": 9,
+    "totalTechniques": 64
+  },
+  {
+    "aptGroup": "MuddyWater",
+    "adaptabilityIndex": 68.3,
+    "avgNewRate": 46.3,
+    "avgDropRate": 53.7,
+    "yearSpan": 9,
+    "yearsTracked": 7,
+    "totalTechniques": 66
+  },
+  {
+    "aptGroup": "Lazarus Group",
+    "adaptabilityIndex": 67.2,
+    "avgNewRate": 41.3,
+    "avgDropRate": 58.7,
+    "yearSpan": 7,
     "yearsTracked": 8,
-    "totalTechniques": 65
+    "totalTechniques": 91
   },
   {
     "aptGroup": "OilRig",
-    "adaptabilityIndex": 67.1,
-    "avgNewRate": 50.0,
-    "avgDropRate": 50.0,
+    "adaptabilityIndex": 67.0,
+    "avgNewRate": 49.2,
+    "avgDropRate": 50.8,
     "yearSpan": 8,
     "yearsTracked": 7,
     "totalTechniques": 74
   },
   {
     "aptGroup": "Gamaredon Group",
-    "adaptabilityIndex": 65.6,
-    "avgNewRate": 54.8,
-    "avgDropRate": 45.2,
+    "adaptabilityIndex": 66.8,
+    "avgNewRate": 54.9,
+    "avgDropRate": 45.1,
     "yearSpan": 8,
-    "yearsTracked": 6,
+    "yearsTracked": 7,
     "totalTechniques": 69
   },
   {
-    "aptGroup": "MuddyWater",
-    "adaptabilityIndex": 64.6,
-    "avgNewRate": 50.0,
-    "avgDropRate": 50.0,
-    "yearSpan": 8,
-    "yearsTracked": 6,
-    "totalTechniques": 66
-  },
-  {
-    "aptGroup": "Threat Group-3390",
-    "adaptabilityIndex": 64.6,
-    "avgNewRate": 40.1,
-    "avgDropRate": 59.9,
-    "yearSpan": 8,
-    "yearsTracked": 8,
-    "totalTechniques": 56
-  },
-  {
-    "aptGroup": "Turla",
-    "adaptabilityIndex": 62.3,
-    "avgNewRate": 44.8,
-    "avgDropRate": 55.2,
-    "yearSpan": 7,
-    "yearsTracked": 7,
-    "totalTechniques": 64
-  },
-  {
     "aptGroup": "APT29",
-    "adaptabilityIndex": 62.2,
-    "avgNewRate": 47.4,
-    "avgDropRate": 52.6,
-    "yearSpan": 7,
-    "yearsTracked": 7,
+    "adaptabilityIndex": 66.7,
+    "avgNewRate": 48.6,
+    "avgDropRate": 51.4,
+    "yearSpan": 9,
+    "yearsTracked": 6,
     "totalTechniques": 62
   },
   {
-    "aptGroup": "Magic Hound",
-    "adaptabilityIndex": 61.1,
-    "avgNewRate": 46.3,
-    "avgDropRate": 53.7,
-    "yearSpan": 6,
+    "aptGroup": "Threat Group-3390",
+    "adaptabilityIndex": 63.7,
+    "avgNewRate": 42.9,
+    "avgDropRate": 57.1,
+    "yearSpan": 8,
     "yearsTracked": 7,
-    "totalTechniques": 74
+    "totalTechniques": 56
+  },
+  {
+    "aptGroup": "FIN7",
+    "adaptabilityIndex": 61.4,
+    "avgNewRate": 47.3,
+    "avgDropRate": 52.7,
+    "yearSpan": 7,
+    "yearsTracked": 6,
+    "totalTechniques": 65
   },
   {
     "aptGroup": "Ke3chang",
-    "adaptabilityIndex": 60.6,
-    "avgNewRate": 42.7,
-    "avgDropRate": 57.3,
-    "yearSpan": 8,
-    "yearsTracked": 6,
+    "adaptabilityIndex": 59.8,
+    "avgNewRate": 32.1,
+    "avgDropRate": 67.9,
+    "yearSpan": 10,
+    "yearsTracked": 4,
     "totalTechniques": 44
   },
   {
-    "aptGroup": "APT32",
-    "adaptabilityIndex": 59.9,
-    "avgNewRate": 44.0,
-    "avgDropRate": 55.6,
-    "yearSpan": 6,
-    "yearsTracked": 6,
-    "totalTechniques": 76
-  },
-  {
-    "aptGroup": "APT3",
-    "adaptabilityIndex": 57.8,
-    "avgNewRate": 45.3,
-    "avgDropRate": 54.2,
+    "aptGroup": "Dragonfly",
+    "adaptabilityIndex": 59.7,
+    "avgNewRate": 59.3,
+    "avgDropRate": 40.7,
     "yearSpan": 7,
-    "yearsTracked": 6,
-    "totalTechniques": 43
+    "yearsTracked": 5,
+    "totalTechniques": 54
   },
   {
-    "aptGroup": "Patchwork",
-    "adaptabilityIndex": 57.8,
-    "avgNewRate": 34.7,
-    "avgDropRate": 65.3,
-    "yearSpan": 8,
-    "yearsTracked": 5,
-    "totalTechniques": 39
+    "aptGroup": "APT5",
+    "adaptabilityIndex": 59.4,
+    "avgNewRate": 50.0,
+    "avgDropRate": 50.0,
+    "yearSpan": 9,
+    "yearsTracked": 4,
+    "totalTechniques": 29
   },
   {
     "aptGroup": "Leviathan",
     "adaptabilityIndex": 57.0,
-    "avgNewRate": 42.1,
-    "avgDropRate": 57.9,
+    "avgNewRate": 42.3,
+    "avgDropRate": 57.7,
     "yearSpan": 7,
     "yearsTracked": 5,
     "totalTechniques": 47
   },
   {
     "aptGroup": "APT41",
-    "adaptabilityIndex": 56.3,
-    "avgNewRate": 42.1,
-    "avgDropRate": 57.9,
+    "adaptabilityIndex": 55.7,
+    "avgNewRate": 35.1,
+    "avgDropRate": 64.9,
     "yearSpan": 5,
     "yearsTracked": 5,
     "totalTechniques": 80
   },
   {
-    "aptGroup": "APT38",
-    "adaptabilityIndex": 54.9,
-    "avgNewRate": 50.3,
-    "avgDropRate": 49.7,
-    "yearSpan": 6,
-    "yearsTracked": 4,
-    "totalTechniques": 55
-  },
-  {
-    "aptGroup": "Sandworm Team",
-    "adaptabilityIndex": 53.0,
-    "avgNewRate": 45.8,
-    "avgDropRate": 54.2,
-    "yearSpan": 4,
+    "aptGroup": "Magic Hound",
+    "adaptabilityIndex": 55.7,
+    "avgNewRate": 46.3,
+    "avgDropRate": 53.0,
+    "yearSpan": 5,
     "yearsTracked": 5,
     "totalTechniques": 74
   },
   {
-    "aptGroup": "WIRTE",
-    "adaptabilityIndex": 52.9,
-    "avgNewRate": 59.5,
-    "avgDropRate": 40.5,
-    "yearSpan": 7,
-    "yearsTracked": 3,
-    "totalTechniques": 25
-  },
-  {
-    "aptGroup": "Mustang Panda",
-    "adaptabilityIndex": 52.5,
-    "avgNewRate": 42.3,
-    "avgDropRate": 57.7,
-    "yearSpan": 4,
+    "aptGroup": "Axiom",
+    "adaptabilityIndex": 54.8,
+    "avgNewRate": 52.2,
+    "avgDropRate": 47.8,
+    "yearSpan": 8,
     "yearsTracked": 4,
-    "totalTechniques": 81
+    "totalTechniques": 16
   },
   {
-    "aptGroup": "APT-C-36",
-    "adaptabilityIndex": 51.7,
-    "avgNewRate": 75.8,
-    "avgDropRate": 24.2,
+    "aptGroup": "menuPass",
+    "adaptabilityIndex": 54.3,
+    "avgNewRate": 46.8,
+    "avgDropRate": 53.2,
     "yearSpan": 6,
-    "yearsTracked": 2,
-    "totalTechniques": 33
+    "yearsTracked": 5,
+    "totalTechniques": 45
   },
   {
     "aptGroup": "APT39",
-    "adaptabilityIndex": 49.8,
-    "avgNewRate": 30.9,
-    "avgDropRate": 69.1,
+    "adaptabilityIndex": 53.6,
+    "avgNewRate": 69.5,
+    "avgDropRate": 30.5,
     "yearSpan": 5,
     "yearsTracked": 4,
     "totalTechniques": 52
   },
   {
-    "aptGroup": "Tropic Trooper",
-    "adaptabilityIndex": 49.6,
-    "avgNewRate": 31.6,
-    "avgDropRate": 68.4,
-    "yearSpan": 6,
-    "yearsTracked": 3,
-    "totalTechniques": 40
-  },
-  {
-    "aptGroup": "FIN8",
-    "adaptabilityIndex": 48.7,
-    "avgNewRate": 45.1,
-    "avgDropRate": 54.9,
+    "aptGroup": "APT38",
+    "adaptabilityIndex": 53.3,
+    "avgNewRate": 61.3,
+    "avgDropRate": 38.7,
     "yearSpan": 5,
-    "yearsTracked": 4,
-    "totalTechniques": 35
-  },
-  {
-    "aptGroup": "menuPass",
-    "adaptabilityIndex": 48.1,
-    "avgNewRate": 39.6,
-    "avgDropRate": 60.4,
-    "yearSpan": 4,
-    "yearsTracked": 5,
-    "totalTechniques": 45
-  },
-  {
-    "aptGroup": "TeamTNT",
-    "adaptabilityIndex": 47.5,
-    "avgNewRate": 31.3,
-    "avgDropRate": 68.7,
-    "yearSpan": 4,
     "yearsTracked": 4,
     "totalTechniques": 55
   },
   {
-    "aptGroup": "Axiom",
-    "adaptabilityIndex": 46.8,
+    "aptGroup": "APT32",
+    "adaptabilityIndex": 52.4,
+    "avgNewRate": 36.0,
+    "avgDropRate": 64.0,
+    "yearSpan": 4,
+    "yearsTracked": 5,
+    "totalTechniques": 76
+  },
+  {
+    "aptGroup": "Molerats",
+    "adaptabilityIndex": 52.4,
     "avgNewRate": 55.6,
     "avgDropRate": 44.4,
-    "yearSpan": 5,
+    "yearSpan": 7,
     "yearsTracked": 4,
     "totalTechniques": 16
   },
   {
-    "aptGroup": "Rancor",
-    "adaptabilityIndex": 46.8,
-    "avgNewRate": 38.1,
-    "avgDropRate": 61.9,
-    "yearSpan": 6,
-    "yearsTracked": 4,
-    "totalTechniques": 9
-  },
-  {
-    "aptGroup": "TA505",
-    "adaptabilityIndex": 45.9,
-    "avgNewRate": 37.7,
-    "avgDropRate": 62.3,
-    "yearSpan": 4,
+    "aptGroup": "Tropic Trooper",
+    "adaptabilityIndex": 51.9,
+    "avgNewRate": 57.7,
+    "avgDropRate": 42.3,
+    "yearSpan": 5,
     "yearsTracked": 5,
-    "totalTechniques": 32
+    "totalTechniques": 40
   },
   {
-    "aptGroup": "HAFNIUM",
-    "adaptabilityIndex": 45.7,
-    "avgNewRate": 43.4,
-    "avgDropRate": 56.6,
-    "yearSpan": 4,
+    "aptGroup": "FIN8",
+    "adaptabilityIndex": 51.1,
+    "avgNewRate": 26.1,
+    "avgDropRate": 73.9,
+    "yearSpan": 7,
     "yearsTracked": 3,
+    "totalTechniques": 35
+  },
+  {
+    "aptGroup": "APT3",
+    "adaptabilityIndex": 51.0,
+    "avgNewRate": 44.6,
+    "avgDropRate": 55.4,
+    "yearSpan": 5,
+    "yearsTracked": 5,
     "totalTechniques": 43
   },
   {
-    "aptGroup": "Scattered Spider",
-    "adaptabilityIndex": 45.2,
-    "avgNewRate": 65.9,
-    "avgDropRate": 34.1,
-    "yearSpan": 2,
+    "aptGroup": "APT-C-36",
+    "adaptabilityIndex": 50.7,
+    "avgNewRate": 53.8,
+    "avgDropRate": 46.2,
+    "yearSpan": 6,
     "yearsTracked": 3,
-    "totalTechniques": 62
+    "totalTechniques": 33
   },
   {
-    "aptGroup": "Darkhotel",
-    "adaptabilityIndex": 44.2,
-    "avgNewRate": 57.0,
-    "avgDropRate": 43.0,
-    "yearSpan": 4,
-    "yearsTracked": 3,
-    "totalTechniques": 24
+    "aptGroup": "APT1",
+    "adaptabilityIndex": 50.6,
+    "avgNewRate": 59.7,
+    "avgDropRate": 40.3,
+    "yearSpan": 6,
+    "yearsTracked": 4,
+    "totalTechniques": 20
   },
   {
-    "aptGroup": "Volt Typhoon",
-    "adaptabilityIndex": 44.0,
-    "avgNewRate": 28.1,
-    "avgDropRate": 71.9,
-    "yearSpan": 2,
+    "aptGroup": "WIRTE",
+    "adaptabilityIndex": 50.2,
+    "avgNewRate": 48.3,
+    "avgDropRate": 51.7,
+    "yearSpan": 6,
+    "yearsTracked": 4,
+    "totalTechniques": 25
+  },
+  {
+    "aptGroup": "CopyKittens",
+    "adaptabilityIndex": 49.2,
+    "avgNewRate": 50.0,
+    "avgDropRate": 50.0,
+    "yearSpan": 7,
     "yearsTracked": 3,
-    "totalTechniques": 79
+    "totalTechniques": 7
   },
   {
     "aptGroup": "Naikon",
-    "adaptabilityIndex": 43.6,
+    "adaptabilityIndex": 49.2,
     "avgNewRate": 66.7,
     "avgDropRate": 33.3,
-    "yearSpan": 4,
+    "yearSpan": 6,
     "yearsTracked": 3,
     "totalTechniques": 14
   },
   {
-    "aptGroup": "APT19",
-    "adaptabilityIndex": 43.4,
-    "avgNewRate": 27.6,
-    "avgDropRate": 72.4,
+    "aptGroup": "APT37",
+    "adaptabilityIndex": 48.3,
+    "avgNewRate": 50.8,
+    "avgDropRate": 49.2,
     "yearSpan": 5,
-    "yearsTracked": 3,
-    "totalTechniques": 20
+    "yearsTracked": 4,
+    "totalTechniques": 29
   },
   {
-    "aptGroup": "ZIRCONIUM",
-    "adaptabilityIndex": 43.4,
-    "avgNewRate": 33.3,
-    "avgDropRate": 65.3,
+    "aptGroup": "Storm-0501",
+    "adaptabilityIndex": 47.6,
+    "avgNewRate": 64.8,
+    "avgDropRate": 35.2,
+    "yearSpan": 4,
+    "yearsTracked": 3,
+    "totalTechniques": 42
+  },
+  {
+    "aptGroup": "Machete",
+    "adaptabilityIndex": 47.3,
+    "avgNewRate": 52.4,
+    "avgDropRate": 47.6,
+    "yearSpan": 6,
+    "yearsTracked": 3,
+    "totalTechniques": 11
+  },
+  {
+    "aptGroup": "BITTER",
+    "adaptabilityIndex": 46.8,
+    "avgNewRate": 41.7,
+    "avgDropRate": 58.3,
+    "yearSpan": 6,
+    "yearsTracked": 3,
+    "totalTechniques": 15
+  },
+  {
+    "aptGroup": "RedCurl",
+    "adaptabilityIndex": 46.5,
+    "avgNewRate": 44.3,
+    "avgDropRate": 55.7,
     "yearSpan": 4,
     "yearsTracked": 4,
-    "totalTechniques": 28
+    "totalTechniques": 40
   },
   {
-    "aptGroup": "Dragonfly",
-    "adaptabilityIndex": 43.0,
-    "avgNewRate": 96.3,
-    "avgDropRate": 3.7,
-    "yearSpan": 1,
+    "aptGroup": "Sea Turtle",
+    "adaptabilityIndex": 46.5,
+    "avgNewRate": 51.5,
+    "avgDropRate": 48.5,
+    "yearSpan": 5,
+    "yearsTracked": 3,
+    "totalTechniques": 25
+  },
+  {
+    "aptGroup": "Patchwork",
+    "adaptabilityIndex": 45.9,
+    "avgNewRate": 39.4,
+    "avgDropRate": 60.6,
+    "yearSpan": 4,
+    "yearsTracked": 4,
+    "totalTechniques": 39
+  },
+  {
+    "aptGroup": "Indrik Spider",
+    "adaptabilityIndex": 45.0,
+    "avgNewRate": 53.6,
+    "avgDropRate": 46.4,
+    "yearSpan": 4,
+    "yearsTracked": 3,
+    "totalTechniques": 32
+  },
+  {
+    "aptGroup": "Cobalt Group",
+    "adaptabilityIndex": 44.8,
+    "avgNewRate": 37.2,
+    "avgDropRate": 62.8,
+    "yearSpan": 4,
+    "yearsTracked": 4,
+    "totalTechniques": 33
+  },
+  {
+    "aptGroup": "CURIUM",
+    "adaptabilityIndex": 44.3,
+    "avgNewRate": 66.1,
+    "avgDropRate": 33.9,
+    "yearSpan": 4,
+    "yearsTracked": 3,
+    "totalTechniques": 19
+  },
+  {
+    "aptGroup": "Inception",
+    "adaptabilityIndex": 43.9,
+    "avgNewRate": 31.1,
+    "avgDropRate": 68.9,
+    "yearSpan": 5,
+    "yearsTracked": 3,
+    "totalTechniques": 21
+  },
+  {
+    "aptGroup": "Volatile Cedar",
+    "adaptabilityIndex": 43.9,
+    "avgNewRate": 40.0,
+    "avgDropRate": 60.0,
+    "yearSpan": 6,
     "yearsTracked": 2,
-    "totalTechniques": 54
+    "totalTechniques": 5
   },
   {
-    "aptGroup": "FIN6",
-    "adaptabilityIndex": 43.0,
-    "avgNewRate": 50.6,
-    "avgDropRate": 49.4,
+    "aptGroup": "BRONZE BUTLER",
+    "adaptabilityIndex": 43.4,
+    "avgNewRate": 55.0,
+    "avgDropRate": 45.0,
     "yearSpan": 3,
     "yearsTracked": 3,
     "totalTechniques": 39
   },
   {
+    "aptGroup": "BlackTech",
+    "adaptabilityIndex": 43.4,
+    "avgNewRate": 40.6,
+    "avgDropRate": 59.4,
+    "yearSpan": 4,
+    "yearsTracked": 5,
+    "totalTechniques": 13
+  },
+  {
     "aptGroup": "Wizard Spider",
-    "adaptabilityIndex": 42.6,
-    "avgNewRate": 27.4,
-    "avgDropRate": 71.0,
-    "yearSpan": 3,
-    "yearsTracked": 2,
+    "adaptabilityIndex": 43.4,
+    "avgNewRate": 50.0,
+    "avgDropRate": 48.9,
+    "yearSpan": 2,
+    "yearsTracked": 3,
     "totalTechniques": 62
   },
   {
-    "aptGroup": "Winnti Group",
-    "adaptabilityIndex": 42.3,
-    "avgNewRate": 50.0,
-    "avgDropRate": 50.0,
-    "yearSpan": 5,
-    "yearsTracked": 2,
-    "totalTechniques": 6
-  },
-  {
-    "aptGroup": "Indrik Spider",
-    "adaptabilityIndex": 41.7,
-    "avgNewRate": 48.7,
-    "avgDropRate": 51.3,
-    "yearSpan": 3,
-    "yearsTracked": 3,
-    "totalTechniques": 32
-  },
-  {
-    "aptGroup": "APT37",
-    "adaptabilityIndex": 41.4,
-    "avgNewRate": 37.5,
-    "avgDropRate": 62.5,
+    "aptGroup": "APT33",
+    "adaptabilityIndex": 43.1,
+    "avgNewRate": 52.9,
+    "avgDropRate": 47.1,
     "yearSpan": 3,
     "yearsTracked": 4,
-    "totalTechniques": 29
-  },
-  {
-    "aptGroup": "Chimera",
-    "adaptabilityIndex": 41.4,
-    "avgNewRate": 74.1,
-    "avgDropRate": 25.9,
-    "yearSpan": 1,
-    "yearsTracked": 2,
-    "totalTechniques": 58
-  },
-  {
-    "aptGroup": "Molerats",
-    "adaptabilityIndex": 41.4,
-    "avgNewRate": 81.2,
-    "avgDropRate": 18.8,
-    "yearSpan": 3,
-    "yearsTracked": 2,
-    "totalTechniques": 16
-  },
-  {
-    "aptGroup": "RTM",
-    "adaptabilityIndex": 40.5,
-    "avgNewRate": 85.7,
-    "avgDropRate": 14.3,
-    "yearSpan": 3,
-    "yearsTracked": 2,
-    "totalTechniques": 7
-  },
-  {
-    "aptGroup": "SilverTerrier",
-    "adaptabilityIndex": 40.5,
-    "avgNewRate": 50.0,
-    "avgDropRate": 50.0,
-    "yearSpan": 4,
-    "yearsTracked": 3,
-    "totalTechniques": 4
-  },
-  {
-    "aptGroup": "APT33",
-    "adaptabilityIndex": 40.2,
-    "avgNewRate": 63.9,
-    "avgDropRate": 36.1,
-    "yearSpan": 2,
-    "yearsTracked": 3,
     "totalTechniques": 30
   },
   {
-    "aptGroup": "Fox Kitten",
-    "adaptabilityIndex": 39.7,
-    "avgNewRate": 16.3,
-    "avgDropRate": 83.7,
+    "aptGroup": "TA505",
+    "adaptabilityIndex": 43.1,
+    "avgNewRate": 49.9,
+    "avgDropRate": 50.1,
     "yearSpan": 3,
-    "yearsTracked": 3,
-    "totalTechniques": 40
+    "yearsTracked": 4,
+    "totalTechniques": 32
   },
   {
-    "aptGroup": "APT1",
-    "adaptabilityIndex": 39.5,
-    "avgNewRate": 44.2,
-    "avgDropRate": 55.8,
-    "yearSpan": 3,
+    "aptGroup": "Transparent Tribe",
+    "adaptabilityIndex": 43.0,
+    "avgNewRate": 34.1,
+    "avgDropRate": 65.9,
+    "yearSpan": 5,
     "yearsTracked": 3,
-    "totalTechniques": 20
+    "totalTechniques": 13
   }
 ];
 
 export const TECHNIQUE_LIFESPAN = [
   {
     "technique": "Archive via Utility",
-    "firstSeen": 2017,
+    "firstSeen": 2012,
     "lastSeen": 2026,
-    "lifespanYears": 9,
+    "lifespanYears": 14,
     "totalGroups": 39,
-    "persistenceScore": 96.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Automated Collection",
-    "firstSeen": 2017,
+    "firstSeen": 2016,
     "lastSeen": 2026,
-    "lifespanYears": 9,
+    "lifespanYears": 10,
     "totalGroups": 21,
-    "persistenceScore": 96.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Code Signing",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
+    "firstSeen": 2013,
+    "lastSeen": 2025,
+    "lifespanYears": 12,
     "totalGroups": 27,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "DLL",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 35,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Data from Local System",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 45,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Disable or Modify Tools",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 32,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Domain Account",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 32,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Encrypted/Encoded File",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 40,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Exfiltration Over C2 Channel",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 27,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "External Remote Services",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 28,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "File Deletion",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 47,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "File and Directory Discovery",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 51,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Ingress Tool Transfer",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 86,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "LSASS Memory",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 44,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Local Data Staging",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 28,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Masquerade Task or Service",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 23,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Match Legitimate Resource Name or Location",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 61,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "PowerShell",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 85,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Process Discovery",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 41,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Registry Run Keys / Startup Folder",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 56,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Remote Desktop Protocol",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 37,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Remote System Discovery",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 40,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "SMB/Windows Admin Shares",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 27,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "System Information Discovery",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 57,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "System Network Configuration Discovery",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 43,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "System Owner/User Discovery",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 40,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Valid Accounts",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 45,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Web Protocols",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 57,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Windows Command Shell",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 73,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Windows Management Instrumentation",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 42,
-    "persistenceScore": 96.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Domain Accounts",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 19,
-    "persistenceScore": 94.5,
-    "status": "Active"
-  },
-  {
-    "technique": "Screen Capture",
-    "firstSeen": 2017,
-    "lastSeen": 2026,
-    "lifespanYears": 9,
-    "totalGroups": 19,
-    "persistenceScore": 94.5,
-    "status": "Active"
-  },
-  {
-    "technique": "Command Obfuscation",
-    "firstSeen": 2018,
-    "lastSeen": 2026,
-    "lifespanYears": 8,
-    "totalGroups": 29,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Credentials from Web Browsers",
-    "firstSeen": 2017,
+    "firstSeen": 2015,
     "lastSeen": 2025,
-    "lifespanYears": 8,
+    "lifespanYears": 10,
     "totalGroups": 23,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Data from Local System",
+    "firstSeen": 2012,
+    "lastSeen": 2026,
+    "lifespanYears": 14,
+    "totalGroups": 45,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Disable or Modify Tools",
+    "firstSeen": 2013,
+    "lastSeen": 2025,
+    "lifespanYears": 12,
+    "totalGroups": 32,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Domain Account",
+    "firstSeen": 2014,
+    "lastSeen": 2026,
+    "lifespanYears": 12,
+    "totalGroups": 32,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Domains",
+    "firstSeen": 2013,
+    "lastSeen": 2026,
+    "lifespanYears": 13,
+    "totalGroups": 46,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Encrypted/Encoded File",
+    "firstSeen": 2012,
+    "lastSeen": 2025,
+    "lifespanYears": 13,
+    "totalGroups": 40,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Exfiltration Over C2 Channel",
+    "firstSeen": 2013,
+    "lastSeen": 2026,
+    "lifespanYears": 13,
+    "totalGroups": 27,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Exploit Public-Facing Application",
-    "firstSeen": 2018,
+    "firstSeen": 2014,
     "lastSeen": 2026,
-    "lifespanYears": 8,
+    "lifespanYears": 12,
     "totalGroups": 44,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Exploitation for Privilege Escalation",
-    "firstSeen": 2017,
+    "firstSeen": 2015,
     "lastSeen": 2025,
-    "lifespanYears": 8,
+    "lifespanYears": 10,
     "totalGroups": 22,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
-    "technique": "JavaScript",
-    "firstSeen": 2018,
+    "technique": "External Remote Services",
+    "firstSeen": 2015,
     "lastSeen": 2026,
-    "lifespanYears": 8,
-    "totalGroups": 26,
-    "persistenceScore": 92.0,
+    "lifespanYears": 11,
+    "totalGroups": 28,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "File Deletion",
+    "firstSeen": 2013,
+    "lastSeen": 2025,
+    "lifespanYears": 12,
+    "totalGroups": 47,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "File and Directory Discovery",
+    "firstSeen": 2013,
+    "lastSeen": 2025,
+    "lifespanYears": 12,
+    "totalGroups": 51,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Ingress Tool Transfer",
+    "firstSeen": 2012,
+    "lastSeen": 2026,
+    "lifespanYears": 14,
+    "totalGroups": 86,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Keylogging",
-    "firstSeen": 2017,
+    "firstSeen": 2013,
     "lastSeen": 2025,
-    "lifespanYears": 8,
+    "lifespanYears": 12,
     "totalGroups": 26,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "LSASS Memory",
+    "firstSeen": 2014,
+    "lastSeen": 2026,
+    "lifespanYears": 12,
+    "totalGroups": 44,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Local Account",
-    "firstSeen": 2017,
+    "firstSeen": 2012,
     "lastSeen": 2025,
-    "lifespanYears": 8,
+    "lifespanYears": 13,
     "totalGroups": 29,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Local Data Staging",
+    "firstSeen": 2012,
+    "lastSeen": 2025,
+    "lifespanYears": 13,
+    "totalGroups": 28,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Malicious File",
-    "firstSeen": 2018,
+    "firstSeen": 2012,
     "lastSeen": 2026,
-    "lifespanYears": 8,
+    "lifespanYears": 14,
     "totalGroups": 86,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Malicious Link",
-    "firstSeen": 2018,
-    "lastSeen": 2026,
-    "lifespanYears": 8,
+    "firstSeen": 2012,
+    "lastSeen": 2025,
+    "lifespanYears": 13,
     "totalGroups": 49,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
-    "technique": "Native API",
-    "firstSeen": 2018,
+    "technique": "Masquerade Task or Service",
+    "firstSeen": 2015,
     "lastSeen": 2026,
-    "lifespanYears": 8,
-    "totalGroups": 20,
-    "persistenceScore": 92.0,
+    "lifespanYears": 11,
+    "totalGroups": 23,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Match Legitimate Resource Name or Location",
+    "firstSeen": 2015,
+    "lastSeen": 2026,
+    "lifespanYears": 11,
+    "totalGroups": 61,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Network Service Discovery",
-    "firstSeen": 2017,
+    "firstSeen": 2015,
     "lastSeen": 2025,
-    "lifespanYears": 8,
+    "lifespanYears": 10,
     "totalGroups": 31,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
-    "technique": "Rundll32",
-    "firstSeen": 2017,
+    "technique": "PowerShell",
+    "firstSeen": 2014,
+    "lastSeen": 2026,
+    "lifespanYears": 12,
+    "totalGroups": 85,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Registry Run Keys / Startup Folder",
+    "firstSeen": 2013,
+    "lastSeen": 2026,
+    "lifespanYears": 13,
+    "totalGroups": 56,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Remote Desktop Protocol",
+    "firstSeen": 2012,
+    "lastSeen": 2026,
+    "lifespanYears": 14,
+    "totalGroups": 37,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Remote System Discovery",
+    "firstSeen": 2014,
     "lastSeen": 2025,
-    "lifespanYears": 8,
-    "totalGroups": 26,
-    "persistenceScore": 92.0,
+    "lifespanYears": 11,
+    "totalGroups": 40,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Scheduled Task",
-    "firstSeen": 2017,
+    "firstSeen": 2014,
     "lastSeen": 2025,
-    "lifespanYears": 8,
+    "lifespanYears": 11,
     "totalGroups": 54,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Security Software Discovery",
-    "firstSeen": 2017,
+    "firstSeen": 2015,
     "lastSeen": 2025,
-    "lifespanYears": 8,
+    "lifespanYears": 10,
     "totalGroups": 27,
-    "persistenceScore": 92.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Software Packing",
-    "firstSeen": 2017,
-    "lastSeen": 2025,
-    "lifespanYears": 8,
-    "totalGroups": 23,
-    "persistenceScore": 92.0,
-    "status": "Active"
-  },
-  {
-    "technique": "Spearphishing Attachment",
-    "firstSeen": 2018,
-    "lastSeen": 2026,
-    "lifespanYears": 8,
-    "totalGroups": 78,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "Spearphishing Link",
-    "firstSeen": 2018,
-    "lastSeen": 2026,
-    "lifespanYears": 8,
+    "firstSeen": 2012,
+    "lastSeen": 2025,
+    "lifespanYears": 13,
     "totalGroups": 53,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "System Information Discovery",
+    "firstSeen": 2013,
+    "lastSeen": 2026,
+    "lifespanYears": 13,
+    "totalGroups": 57,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "System Network Configuration Discovery",
+    "firstSeen": 2014,
+    "lastSeen": 2025,
+    "lifespanYears": 11,
+    "totalGroups": 43,
+    "persistenceScore": 100.0,
     "status": "Active"
   },
   {
     "technique": "System Network Connections Discovery",
-    "firstSeen": 2017,
+    "firstSeen": 2014,
     "lastSeen": 2025,
-    "lifespanYears": 8,
+    "lifespanYears": 11,
     "totalGroups": 32,
-    "persistenceScore": 92.0,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "System Owner/User Discovery",
+    "firstSeen": 2014,
+    "lastSeen": 2025,
+    "lifespanYears": 11,
+    "totalGroups": 40,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Valid Accounts",
+    "firstSeen": 2014,
+    "lastSeen": 2026,
+    "lifespanYears": 12,
+    "totalGroups": 45,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Visual Basic",
+    "firstSeen": 2014,
+    "lastSeen": 2025,
+    "lifespanYears": 11,
+    "totalGroups": 46,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Web Protocols",
+    "firstSeen": 2014,
+    "lastSeen": 2026,
+    "lifespanYears": 12,
+    "totalGroups": 57,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Web Services",
+    "firstSeen": 2015,
+    "lastSeen": 2026,
+    "lifespanYears": 11,
+    "totalGroups": 28,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Windows Command Shell",
+    "firstSeen": 2014,
+    "lastSeen": 2025,
+    "lifespanYears": 11,
+    "totalGroups": 73,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Windows Management Instrumentation",
+    "firstSeen": 2014,
+    "lastSeen": 2026,
+    "lifespanYears": 12,
+    "totalGroups": 42,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Windows Service",
+    "firstSeen": 2013,
+    "lastSeen": 2025,
+    "lifespanYears": 12,
+    "totalGroups": 26,
+    "persistenceScore": 100.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Domain Accounts",
+    "firstSeen": 2015,
+    "lastSeen": 2026,
+    "lifespanYears": 11,
+    "totalGroups": 19,
+    "persistenceScore": 98.5,
+    "status": "Active"
+  },
+  {
+    "technique": "Proxy",
+    "firstSeen": 2014,
+    "lastSeen": 2026,
+    "lifespanYears": 12,
+    "totalGroups": 19,
+    "persistenceScore": 98.5,
+    "status": "Active"
+  },
+  {
+    "technique": "Query Registry",
+    "firstSeen": 2014,
+    "lastSeen": 2025,
+    "lifespanYears": 11,
+    "totalGroups": 19,
+    "persistenceScore": 98.5,
+    "status": "Active"
+  },
+  {
+    "technique": "Screen Capture",
+    "firstSeen": 2014,
+    "lastSeen": 2026,
+    "lifespanYears": 12,
+    "totalGroups": 19,
+    "persistenceScore": 98.5,
+    "status": "Active"
+  },
+  {
+    "technique": "Hidden Window",
+    "firstSeen": 2014,
+    "lastSeen": 2026,
+    "lifespanYears": 12,
+    "totalGroups": 18,
+    "persistenceScore": 97.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Python",
+    "firstSeen": 2015,
+    "lastSeen": 2026,
+    "lifespanYears": 11,
+    "totalGroups": 18,
+    "persistenceScore": 97.0,
+    "status": "Active"
+  },
+  {
+    "technique": "Social Media Accounts",
+    "firstSeen": 2015,
+    "lastSeen": 2026,
+    "lifespanYears": 11,
+    "totalGroups": 18,
+    "persistenceScore": 97.0,
     "status": "Active"
   }
 ];
 
 export const TTP_VELOCITY = [
   {
-    "technique": "Impersonation",
-    "avgVelocity": 2.333,
-    "maxVelocity": 5.0,
-    "peakYear": 2026,
-    "peakGroups": 8,
-    "totalGroups": 15,
-    "spreadRate": 3.75
-  },
-  {
-    "technique": "Local Storage Discovery",
-    "avgVelocity": 1.5,
-    "maxVelocity": 5.0,
-    "peakYear": 2025,
-    "peakGroups": 6,
-    "totalGroups": 10,
-    "spreadRate": 2.5
-  },
-  {
-    "technique": "Data from Cloud Storage",
-    "avgVelocity": 1.0,
-    "maxVelocity": 2.0,
-    "peakYear": 2025,
-    "peakGroups": 3,
-    "totalGroups": 5,
-    "spreadRate": 1.67
-  },
-  {
-    "technique": "Disable or Modify System Firewall",
-    "avgVelocity": 1.0,
-    "maxVelocity": 3.0,
-    "peakYear": 2025,
-    "peakGroups": 5,
-    "totalGroups": 13,
-    "spreadRate": 2.6
-  },
-  {
-    "technique": "Malicious Copy and Paste",
-    "avgVelocity": 1.0,
-    "maxVelocity": 1.0,
-    "peakYear": 2026,
-    "peakGroups": 2,
-    "totalGroups": 3,
-    "spreadRate": 1.5
-  },
-  {
-    "technique": "Remote Services",
+    "technique": "Embedded Payloads",
     "avgVelocity": 1.0,
     "maxVelocity": 1.0,
     "peakYear": 2024,
@@ -9680,220 +9626,265 @@ export const TTP_VELOCITY = [
     "spreadRate": 1.5
   },
   {
+    "technique": "Pass the Ticket",
+    "avgVelocity": 1.0,
+    "maxVelocity": 1.0,
+    "peakYear": 2017,
+    "peakGroups": 2,
+    "totalGroups": 3,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "Supply Chain Compromise",
+    "avgVelocity": 1.0,
+    "maxVelocity": 1.0,
+    "peakYear": 2024,
+    "peakGroups": 2,
+    "totalGroups": 3,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "Traffic Signaling",
+    "avgVelocity": 1.0,
+    "maxVelocity": 1.0,
+    "peakYear": 2024,
+    "peakGroups": 2,
+    "totalGroups": 3,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "DNS Server",
+    "avgVelocity": 0.667,
+    "maxVelocity": 0.667,
+    "peakYear": 2022,
+    "peakGroups": 3,
+    "totalGroups": 4,
+    "spreadRate": 2.0
+  },
+  {
+    "technique": "Search Open Websites/Domains",
+    "avgVelocity": 0.667,
+    "maxVelocity": 2.0,
+    "peakYear": 2025,
+    "peakGroups": 3,
+    "totalGroups": 6,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "Mshta",
+    "avgVelocity": 0.6,
+    "maxVelocity": 3.0,
+    "peakYear": 2022,
+    "peakGroups": 5,
+    "totalGroups": 17,
+    "spreadRate": 2.83
+  },
+  {
+    "technique": "Cached Domain Credentials",
+    "avgVelocity": 0.5,
+    "maxVelocity": 1.0,
+    "peakYear": 2018,
+    "peakGroups": 2,
+    "totalGroups": 4,
+    "spreadRate": 1.33
+  },
+  {
+    "technique": "Compute Hijacking",
+    "avgVelocity": 0.5,
+    "maxVelocity": 1.0,
+    "peakYear": 2020,
+    "peakGroups": 2,
+    "totalGroups": 4,
+    "spreadRate": 1.33
+  },
+  {
+    "technique": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+    "avgVelocity": 0.5,
+    "maxVelocity": 1.0,
+    "peakYear": 2024,
+    "peakGroups": 2,
+    "totalGroups": 4,
+    "spreadRate": 1.33
+  },
+  {
+    "technique": "Remote Services",
+    "avgVelocity": 0.5,
+    "maxVelocity": 0.5,
+    "peakYear": 2023,
+    "peakGroups": 2,
+    "totalGroups": 3,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "Local Storage Discovery",
+    "avgVelocity": 0.45,
+    "maxVelocity": 2.0,
+    "peakYear": 2021,
+    "peakGroups": 3,
+    "totalGroups": 10,
+    "spreadRate": 1.67
+  },
+  {
+    "technique": "Service Execution",
+    "avgVelocity": 0.429,
+    "maxVelocity": 3.0,
+    "peakYear": 2024,
+    "peakGroups": 4,
+    "totalGroups": 16,
+    "spreadRate": 2.0
+  },
+  {
+    "technique": "Data from Cloud Storage",
+    "avgVelocity": 0.333,
+    "maxVelocity": 1.0,
+    "peakYear": 2025,
+    "peakGroups": 2,
+    "totalGroups": 5,
+    "spreadRate": 1.25
+  },
+  {
+    "technique": "IP Addresses",
+    "avgVelocity": 0.333,
+    "maxVelocity": 0.333,
+    "peakYear": 2021,
+    "peakGroups": 2,
+    "totalGroups": 3,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "LNK Icon Smuggling",
+    "avgVelocity": 0.333,
+    "maxVelocity": 0.333,
+    "peakYear": 2025,
+    "peakGroups": 2,
+    "totalGroups": 3,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "Mark-of-the-Web Bypass",
+    "avgVelocity": 0.333,
+    "maxVelocity": 0.333,
+    "peakYear": 2022,
+    "peakGroups": 2,
+    "totalGroups": 3,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "Msiexec",
+    "avgVelocity": 0.333,
+    "maxVelocity": 2.0,
+    "peakYear": 2020,
+    "peakGroups": 3,
+    "totalGroups": 6,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "Phishing for Information",
+    "avgVelocity": 0.333,
+    "maxVelocity": 1.0,
+    "peakYear": 2024,
+    "peakGroups": 2,
+    "totalGroups": 5,
+    "spreadRate": 1.25
+  },
+  {
     "technique": "Email Addresses",
-    "avgVelocity": 0.833,
+    "avgVelocity": 0.3,
     "maxVelocity": 5.0,
     "peakYear": 2021,
     "peakGroups": 6,
     "totalGroups": 14,
-    "spreadRate": 3.5
-  },
-  {
-    "technique": "Credentials In Files",
-    "avgVelocity": 0.7,
-    "maxVelocity": 3.0,
-    "peakYear": 2024,
-    "peakGroups": 4,
-    "totalGroups": 14,
     "spreadRate": 2.33
   },
   {
-    "technique": "Network Sniffing",
-    "avgVelocity": 0.667,
-    "maxVelocity": 2.0,
-    "peakYear": 2025,
-    "peakGroups": 3,
-    "totalGroups": 8,
-    "spreadRate": 2.0
+    "technique": "Process Discovery",
+    "avgVelocity": 0.273,
+    "maxVelocity": 5.0,
+    "peakYear": 2021,
+    "peakGroups": 8,
+    "totalGroups": 41,
+    "spreadRate": 3.42
   },
   {
-    "technique": "Steal Web Session Cookie",
-    "avgVelocity": 0.667,
-    "maxVelocity": 2.0,
-    "peakYear": 2025,
-    "peakGroups": 3,
-    "totalGroups": 8,
-    "spreadRate": 2.0
-  },
-  {
-    "technique": "Mail Protocols",
-    "avgVelocity": 0.533,
-    "maxVelocity": 2.0,
-    "peakYear": 2020,
-    "peakGroups": 3,
+    "technique": "Dead Drop Resolver",
+    "avgVelocity": 0.267,
+    "maxVelocity": 1.0,
+    "peakYear": 2019,
+    "peakGroups": 2,
     "totalGroups": 6,
     "spreadRate": 1.5
   },
   {
-    "technique": "Exfiltration Over Unencrypted Non-C2 Protocol",
-    "avgVelocity": 0.5,
+    "technique": "Domain Groups",
+    "avgVelocity": 0.25,
     "maxVelocity": 2.0,
-    "peakYear": 2025,
-    "peakGroups": 3,
+    "peakYear": 2023,
+    "peakGroups": 4,
+    "totalGroups": 13,
+    "spreadRate": 1.86
+  },
+  {
+    "technique": "Email Collection",
+    "avgVelocity": 0.25,
+    "maxVelocity": 0.5,
+    "peakYear": 2023,
+    "peakGroups": 2,
+    "totalGroups": 4,
+    "spreadRate": 1.33
+  },
+  {
+    "technique": "Identify Roles",
+    "avgVelocity": 0.25,
+    "maxVelocity": 0.5,
+    "peakYear": 2024,
+    "peakGroups": 2,
+    "totalGroups": 4,
+    "spreadRate": 1.33
+  },
+  {
+    "technique": "Indicator Removal",
+    "avgVelocity": 0.25,
+    "maxVelocity": 1.0,
+    "peakYear": 2022,
+    "peakGroups": 2,
+    "totalGroups": 4,
+    "spreadRate": 1.33
+  },
+  {
+    "technique": "Input Capture",
+    "avgVelocity": 0.25,
+    "maxVelocity": 0.25,
+    "peakYear": 2024,
+    "peakGroups": 2,
+    "totalGroups": 3,
+    "spreadRate": 1.5
+  },
+  {
+    "technique": "Internet Connection Discovery",
+    "avgVelocity": 0.25,
+    "maxVelocity": 4.0,
+    "peakYear": 2021,
+    "peakGroups": 5,
     "totalGroups": 11,
     "spreadRate": 2.2
   },
   {
-    "technique": "Indicator Removal",
-    "avgVelocity": 0.5,
-    "maxVelocity": 1.0,
-    "peakYear": 2025,
-    "peakGroups": 2,
-    "totalGroups": 4,
-    "spreadRate": 1.33
-  },
-  {
-    "technique": "Password Managers",
-    "avgVelocity": 0.5,
-    "maxVelocity": 2.0,
-    "peakYear": 2025,
-    "peakGroups": 3,
-    "totalGroups": 7,
-    "spreadRate": 1.4
-  },
-  {
-    "technique": "Prevent Command History Logging",
-    "avgVelocity": 0.5,
-    "maxVelocity": 1.0,
-    "peakYear": 2025,
-    "peakGroups": 2,
-    "totalGroups": 4,
-    "spreadRate": 1.33
-  },
-  {
-    "technique": "RC Scripts",
-    "avgVelocity": 0.5,
-    "maxVelocity": 0.5,
-    "peakYear": 2025,
-    "peakGroups": 2,
-    "totalGroups": 3,
-    "spreadRate": 1.5
-  },
-  {
-    "technique": "Reflective Code Loading",
-    "avgVelocity": 0.5,
-    "maxVelocity": 1.0,
-    "peakYear": 2025,
-    "peakGroups": 2,
-    "totalGroups": 4,
-    "spreadRate": 1.33
-  },
-  {
-    "technique": "Asymmetric Cryptography",
-    "avgVelocity": 0.4,
-    "maxVelocity": 2.0,
-    "peakYear": 2025,
-    "peakGroups": 3,
-    "totalGroups": 11,
-    "spreadRate": 1.83
-  },
-  {
-    "technique": "Digital Certificates",
-    "avgVelocity": 0.4,
-    "maxVelocity": 3.0,
-    "peakYear": 2025,
-    "peakGroups": 4,
-    "totalGroups": 11,
-    "spreadRate": 1.83
-  },
-  {
-    "technique": "Compile After Delivery",
-    "avgVelocity": 0.375,
-    "maxVelocity": 1.0,
-    "peakYear": 2020,
-    "peakGroups": 2,
-    "totalGroups": 4,
-    "spreadRate": 1.33
-  },
-  {
-    "technique": "Bidirectional Communication",
-    "avgVelocity": 0.333,
-    "maxVelocity": 3.0,
-    "peakYear": 2022,
-    "peakGroups": 4,
-    "totalGroups": 16,
-    "spreadRate": 2.29
-  },
-  {
-    "technique": "Binary Padding",
-    "avgVelocity": 0.333,
+    "technique": "LSA Secrets",
+    "avgVelocity": 0.25,
     "maxVelocity": 2.0,
     "peakYear": 2018,
     "peakGroups": 3,
-    "totalGroups": 8,
-    "spreadRate": 1.6
+    "totalGroups": 10,
+    "spreadRate": 1.43
   },
   {
-    "technique": "Data Transfer Size Limits",
-    "avgVelocity": 0.333,
-    "maxVelocity": 1.0,
-    "peakYear": 2024,
-    "peakGroups": 2,
-    "totalGroups": 5,
-    "spreadRate": 1.25
-  },
-  {
-    "technique": "Domain Accounts",
-    "avgVelocity": 0.333,
-    "maxVelocity": 4.0,
-    "peakYear": 2024,
-    "peakGroups": 7,
-    "totalGroups": 19,
-    "spreadRate": 2.71
-  },
-  {
-    "technique": "Establish Accounts",
-    "avgVelocity": 0.333,
+    "technique": "Private Keys",
+    "avgVelocity": 0.25,
     "maxVelocity": 1.0,
     "peakYear": 2025,
     "peakGroups": 2,
-    "totalGroups": 5,
-    "spreadRate": 1.25
-  },
-  {
-    "technique": "Gather Victim Network Information",
-    "avgVelocity": 0.333,
-    "maxVelocity": 0.333,
-    "peakYear": 2024,
-    "peakGroups": 2,
-    "totalGroups": 3,
-    "spreadRate": 1.5
-  },
-  {
-    "technique": "Internal Spearphishing",
-    "avgVelocity": 0.333,
-    "maxVelocity": 1.0,
-    "peakYear": 2026,
-    "peakGroups": 2,
     "totalGroups": 6,
-    "spreadRate": 1.5
-  },
-  {
-    "technique": "Multi-Factor Authentication Interception",
-    "avgVelocity": 0.333,
-    "maxVelocity": 1.0,
-    "peakYear": 2022,
-    "peakGroups": 2,
-    "totalGroups": 4,
-    "spreadRate": 1.33
-  },
-  {
-    "technique": "Search Victim-Owned Websites",
-    "avgVelocity": 0.333,
-    "maxVelocity": 1.0,
-    "peakYear": 2024,
-    "peakGroups": 2,
-    "totalGroups": 6,
-    "spreadRate": 1.5
-  },
-  {
-    "technique": "Windows Credential Manager",
-    "avgVelocity": 0.333,
-    "maxVelocity": 1.0,
-    "peakYear": 2020,
-    "peakGroups": 2,
-    "totalGroups": 4,
-    "spreadRate": 1.33
+    "spreadRate": 1.2
   }
 ];
 

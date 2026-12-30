@@ -226,7 +226,9 @@ evo_df        = load_csv('evolution_scores.csv')
 emerging_df   = load_csv('emerging_ttps.csv')
 conv_df       = load_csv('convergence_alerts.csv')
 retire_df     = load_csv('retired_ttps.csv')
-pred_df       = load_csv('ttp_predictions.csv')
+pred_df_orig  = load_csv('ttp_predictions.csv')        # original TemporalCTI
+pred_df_plus  = load_csv('ttp_predictions_plus.csv')   # TemporalCTI+ (tiered)
+pred_df       = pred_df_plus if not pred_df_plus.empty else pred_df_orig
 mit_df        = load_csv('mitigation_recommendations.csv')
 nation_df     = load_csv('nation_profiles.csv')
 nation_evo_df = load_csv('nation_evolution_scores.csv')
@@ -280,7 +282,7 @@ with st.sidebar:
         APT Groups &nbsp;&nbsp;&nbsp; <span style='color:#d6e2f0; font-weight:600;'>{df['apt_group'].nunique()}</span><br>
         Techniques &nbsp;&nbsp;&nbsp;&nbsp; <span style='color:#d6e2f0; font-weight:600;'>{df['technique'].nunique()}</span><br>
         Records &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span style='color:#d6e2f0; font-weight:600;'>{TOTAL_RECORDS:,}</span><br>
-        Period &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span style='color:#d6e2f0; font-weight:600;'>2017–2026</span><br>
+        Period &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span style='color:#d6e2f0; font-weight:600;'>2012–2026</span><br>
         Source &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span style='color:#6ee0ff; font-weight:600;'>MITRE ATT&CK</span>
     </div>
     """, unsafe_allow_html=True)
@@ -305,7 +307,7 @@ if page == "Overview":
     st.markdown("<div style='height:20px'></div>", unsafe_allow_html=True)
     col1, col2 = st.columns([3, 2])
     with col1:
-        st.markdown("<div class='section-label'>TTP Activity 2017–2026</div>", unsafe_allow_html=True)
+        st.markdown("<div class='section-label'>TTP Activity 2012–2026</div>", unsafe_allow_html=True)
         yearly = df.groupby('year')['technique'].count().reset_index()
         yearly.columns = ['Year', 'Records']
         fig = go.Figure()
@@ -617,38 +619,60 @@ elif page == "Mitigation Centre":
 
 elif page == "Predictions":
     st.markdown("<div class='section-label'>Predictive Intelligence</div>", unsafe_allow_html=True)
-    st.markdown("<h1 style='margin-top:0'>Markov + Velocity + Recency TTP Predictions</h1>", unsafe_allow_html=True)
-    if not pred_df.empty:
-        tech_col = 'predicted_technique' if 'predicted_technique' in pred_df.columns else 'predicted_ttp'
-        # Markov + Velocity Backoff (gamma=0.15) is the real, ablation-
-        # selected model baked into predict_all_groups() by default - see
-        # markov_prediction.py. The metric widget renders the value at a
-        # large fixed font size (31px) regardless of string length, so
-        # even "Markov + Velocity (γ=0.15)" (27 chars) still got clipped
-        # with an ellipsis. Shortened to fit, with gamma and the
-        # similarity-fallback detail both moved into the delta line.
-        has_similarity = 'method' in pred_df.columns and \
-            pred_df['method'].astype(str).str.contains('similarity', case=False).any()
-        method_label = "Markov+Velocity"
-        method_note = "γ=0.15 + similarity fallback" if has_similarity else "γ=0.15"
+    _options = []
+    if not pred_df_plus.empty:
+        _options.append("TemporalCTI+ (recommended)")
+    if not pred_df_orig.empty:
+        _options.append("Original TemporalCTI (Markov + velocity + recency)")
+    _choice = (st.radio("Prediction model", _options, horizontal=True)
+               if len(_options) > 1 else (_options[0] if _options else ""))
+    pdf = pred_df_plus if _choice.startswith("TemporalCTI+") else pred_df_orig
+    _title = "TemporalCTI+ TTP Predictions" if _choice.startswith("TemporalCTI+") \
+        else "Markov + Velocity + Recency TTP Predictions"
+    st.markdown(f"<h1 style='margin-top:0'>{_title}</h1>", unsafe_allow_html=True)
+    if not pdf.empty:
+        tech_col = 'predicted_technique' if 'predicted_technique' in pdf.columns else 'predicted_ttp'
+        is_plus = 'method' in pdf.columns and \
+            pdf['method'].astype(str).str.contains('temporalcti_plus', case=False).any()
+        if is_plus:
+            # TemporalCTI+: original hybrid (Markov + velocity) with the v2 recent-adoption signal blended in;
+            # groups with a single observed year are ranked by the v2 signal alone.
+            method_label = "TemporalCTI+"
+            method_note = "recent adoption + Markov + velocity"
+        else:
+            # Original model: Markov + Velocity backoff (gamma=0.15), see markov_prediction.py.
+            has_similarity = 'method' in pdf.columns and \
+                pdf['method'].astype(str).str.contains('similarity', case=False).any()
+            method_label = "Markov+Velocity"
+            method_note = "γ=0.15 + similarity fallback" if has_similarity else "γ=0.15"
         global_techniques = set(df['technique'])
-        valid_preds = pred_df[pred_df[tech_col].isin(global_techniques)]
-        coverage_rate = (len(valid_preds) / len(pred_df)) if len(pred_df) else 0.0
+        valid_preds = pdf[pdf[tech_col].isin(global_techniques)]
+        coverage_rate = (len(valid_preds) / len(pdf)) if len(pdf) else 0.0
         c1, c2, c3, c4 = st.columns(4)
-        c1.metric("Total Predictions", f"{len(pred_df):,}")
-        c2.metric("Groups Covered",    pred_df['apt_group'].nunique())
+        c1.metric("Total Predictions", f"{len(pdf):,}")
+        c2.metric("Groups Covered",    pdf['apt_group'].nunique())
         c3.metric("Coverage Rate",     f"{coverage_rate:.3f}")
         c4.metric("Method",            method_label, method_note)
+        if is_plus:
+            st.caption("Scores are relative ranking scores, not calibrated probabilities.")
         st.markdown("<div style='height:16px'></div>", unsafe_allow_html=True)
+        _final = load_csv('final_results_2020-2025.csv')
+        if not _final.empty:
+            with st.expander("Rolling-origin evaluation (2020–2025): TemporalCTI+ vs baselines"):
+                st.dataframe(_final, use_container_width=True)
+                st.caption("Nested rolling-origin evaluation (each model sees only earlier years). "
+                           "Target: techniques newly adopted by a group in the test year. "
+                           "95% CIs are clustered by group. Reproduce with "
+                           "python src/evaluation/run_final_evaluation.py")
         if not baseline_df.empty:
             st.markdown("<div class='section-label'>Held-Out Validation (Precision@K)</div>", unsafe_allow_html=True)
             st.dataframe(baseline_df, use_container_width=True)
             st.markdown("<div style='height:16px'></div>", unsafe_allow_html=True)
-        selected_group = st.selectbox("Filter by APT Group", ["All"] + sorted(pred_df['apt_group'].unique()))
-        display_df = pred_df if selected_group == "All" else pred_df[pred_df['apt_group'] == selected_group]
+        selected_group = st.selectbox("Filter by APT Group", ["All"] + sorted(pdf['apt_group'].unique()))
+        display_df = pdf if selected_group == "All" else pdf[pdf['apt_group'] == selected_group]
         col1, col2 = st.columns([3, 2])
         with col1:
-            st.markdown("<div class='section-label'>Top Predictions by Probability</div>", unsafe_allow_html=True)
+            st.markdown("<div class='section-label'>Top Predictions by Score</div>", unsafe_allow_html=True)
             cap = display_df['probability'].quantile(0.95)
             top = (
                 display_df[display_df['probability'] <= cap]

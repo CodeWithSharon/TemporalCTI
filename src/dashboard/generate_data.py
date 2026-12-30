@@ -24,7 +24,11 @@ emerging_df = load_csv('data/processed/emerging_ttps.csv')
 conv_df = load_csv('data/processed/convergence_alerts.csv')
 nation_df = load_csv('data/processed/nation_profiles.csv')
 mit_df = load_csv('data/processed/mitigation_recommendations.csv')
-pred_df = load_csv('data/processed/ttp_predictions.csv')
+# Prefer TemporalCTI+ predictions (temporalcti_plus.py); fall back to the original model's file.
+_pred_path = 'data/processed/ttp_predictions_plus.csv' \
+    if os.path.exists('data/processed/ttp_predictions_plus.csv') \
+    else 'data/processed/ttp_predictions.csv'
+pred_df = load_csv(_pred_path)
 apt_df = load_csv('data/processed/apt_techniques.csv')
 sharing_df = load_csv('data/processed/nation_technique_sharing.csv')
 adapt_df = load_csv('data/processed/adaptability_index.csv')
