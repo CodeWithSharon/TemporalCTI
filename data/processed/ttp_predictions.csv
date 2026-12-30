@@ -1,827 +1,839 @@
-apt_group,predicted_technique,probability,method,gamma,delta
-APT-C-36,Command Obfuscation,0.511,temporalcti,0.15,0.1
-APT-C-36,Compression,0.48,temporalcti,0.15,0.1
-APT-C-36,Deobfuscate/Decode Files or Information,0.472,temporalcti,0.15,0.1
-APT-C-36,Web Shell,0.361,temporalcti,0.15,0.1
-APT-C-36,Reflective Code Loading,0.352,temporalcti,0.15,0.1
-APT1,Exploit Public-Facing Application,0.266,temporalcti,0.15,0.1
-APT1,Upload Malware,0.265,temporalcti,0.15,0.1
-APT1,Impersonation,0.256,temporalcti,0.15,0.1
-APT1,Web Services,0.247,temporalcti,0.15,0.1
-APT1,Financial Theft,0.244,temporalcti,0.15,0.1
-APT12,Upload Malware,0.244,temporalcti,0.15,0.1
-APT12,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-APT12,Domains,0.228,temporalcti,0.15,0.1
-APT12,Email Accounts,0.227,temporalcti,0.15,0.1
-APT12,Financial Theft,0.225,temporalcti,0.15,0.1
-APT16,Drive-by Compromise,0.195,similarity,0.15,0.1
-APT16,Domains,0.136,similarity,0.15,0.1
-APT16,Drive-by Target,0.136,similarity,0.15,0.1
-APT16,Spearphishing Link,0.136,similarity,0.15,0.1
-APT16,PowerShell,0.111,similarity,0.15,0.1
-APT17,JavaScript,0.2,similarity,0.15,0.1
-APT17,Malicious Link,0.2,similarity,0.15,0.1
-APT17,Search Victim-Owned Websites,0.2,similarity,0.15,0.1
-APT17,Bidirectional Communication,0.143,similarity,0.15,0.1
-APT17,Domains,0.143,similarity,0.15,0.1
-APT18,Upload Malware,0.255,temporalcti,0.15,0.1
-APT18,Exploit Public-Facing Application,0.252,temporalcti,0.15,0.1
-APT18,Domains,0.239,temporalcti,0.15,0.1
-APT18,Web Services,0.232,temporalcti,0.15,0.1
-APT18,Email Accounts,0.227,temporalcti,0.15,0.1
-APT19,Upload Malware,0.249,temporalcti,0.15,0.1
-APT19,Exploit Public-Facing Application,0.232,temporalcti,0.15,0.1
-APT19,Domains,0.23,temporalcti,0.15,0.1
-APT19,Exfiltration to Cloud Storage,0.23,temporalcti,0.15,0.1
-APT19,Email Accounts,0.23,temporalcti,0.15,0.1
-APT28,Upload Malware,0.244,temporalcti,0.15,0.1
-APT28,Financial Theft,0.225,temporalcti,0.15,0.1
-APT28,Exfiltration to Cloud Storage,0.225,temporalcti,0.15,0.1
-APT28,Disable or Modify Tools,0.222,temporalcti,0.15,0.1
-APT28,Proxy,0.22,temporalcti,0.15,0.1
-APT29,Domains,0.261,temporalcti,0.15,0.1
-APT29,Upload Malware,0.246,temporalcti,0.15,0.1
-APT29,Exfiltration to Cloud Storage,0.227,temporalcti,0.15,0.1
-APT29,Financial Theft,0.225,temporalcti,0.15,0.1
-APT29,Impersonation,0.225,temporalcti,0.15,0.1
-APT3,Upload Malware,0.244,temporalcti,0.15,0.1
-APT3,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-APT3,Domains,0.228,temporalcti,0.15,0.1
-APT3,Email Accounts,0.227,temporalcti,0.15,0.1
-APT3,Financial Theft,0.225,temporalcti,0.15,0.1
-APT30,DNS Calculation,0.4,similarity,0.15,0.1
-APT30,Domains,0.4,similarity,0.15,0.1
-APT30,Exploitation for Client Execution,0.4,similarity,0.15,0.1
-APT30,Match Legitimate Resource Name or Location,0.4,similarity,0.15,0.1
-APT30,PowerShell,0.4,similarity,0.15,0.1
-APT32,Virtual Private Server,0.236,temporalcti,0.15,0.1
-APT32,Exploit Public-Facing Application,0.23,temporalcti,0.15,0.1
-APT32,Email Accounts,0.228,temporalcti,0.15,0.1
-APT32,Exfiltration to Cloud Storage,0.227,temporalcti,0.15,0.1
-APT32,Impersonation,0.226,temporalcti,0.15,0.1
-APT33,Web Services,0.359,temporalcti,0.15,0.1
-APT33,Email Accounts,0.324,temporalcti,0.15,0.1
-APT33,Upload Malware,0.314,temporalcti,0.15,0.1
-APT33,Domains,0.301,temporalcti,0.15,0.1
-APT33,JavaScript,0.293,temporalcti,0.15,0.1
-APT37,Upload Malware,0.249,temporalcti,0.15,0.1
-APT37,Exploit Public-Facing Application,0.24,temporalcti,0.15,0.1
-APT37,Email Accounts,0.229,temporalcti,0.15,0.1
-APT37,Domains,0.229,temporalcti,0.15,0.1
-APT37,Exfiltration to Cloud Storage,0.227,temporalcti,0.15,0.1
-APT38,Upload Malware,0.288,temporalcti,0.15,0.1
-APT38,Exploit Public-Facing Application,0.259,temporalcti,0.15,0.1
-APT38,Email Accounts,0.249,temporalcti,0.15,0.1
-APT38,Code Signing,0.235,temporalcti,0.15,0.1
-APT38,Web Services,0.234,temporalcti,0.15,0.1
-APT39,Upload Malware,0.244,temporalcti,0.15,0.1
-APT39,Domains,0.228,temporalcti,0.15,0.1
-APT39,Email Accounts,0.227,temporalcti,0.15,0.1
-APT39,Financial Theft,0.225,temporalcti,0.15,0.1
-APT39,Impersonation,0.225,temporalcti,0.15,0.1
-APT41,Deobfuscate/Decode Files or Information,0.531,temporalcti,0.15,0.1
-APT41,Email Accounts,0.344,temporalcti,0.15,0.1
-APT41,Hidden Window,0.277,temporalcti,0.15,0.1
-APT41,Domains,0.265,temporalcti,0.15,0.1
-APT41,Mark-of-the-Web Bypass,0.261,temporalcti,0.15,0.1
-APT42,Compression,0.234,temporalcti,0.15,0.1
-APT42,Dynamic Resolution,0.23,temporalcti,0.15,0.1
-APT42,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-APT42,Financial Theft,0.225,temporalcti,0.15,0.1
-APT42,Exfiltration to Cloud Storage,0.225,temporalcti,0.15,0.1
-APT5,Data Encrypted for Impact,0.313,temporalcti,0.15,0.1
-APT5,Command Obfuscation,0.304,temporalcti,0.15,0.1
-APT5,NTDS,0.299,temporalcti,0.15,0.1
-APT5,Software Deployment Tools,0.297,temporalcti,0.15,0.1
-APT5,Deobfuscate/Decode Files or Information,0.29,temporalcti,0.15,0.1
-Agrius,Code Signing,0.268,similarity,0.15,0.1
-Agrius,Server,0.268,similarity,0.15,0.1
-Agrius,Botnet,0.244,similarity,0.15,0.1
-Agrius,Archive Collected Data,0.241,similarity,0.15,0.1
-Agrius,Credentials In Files,0.241,similarity,0.15,0.1
-Ajax Security Team,Domains,0.333,similarity,0.15,0.1
-Ajax Security Team,Email Accounts,0.333,similarity,0.15,0.1
-Ajax Security Team,Web Services,0.333,similarity,0.15,0.1
-Ajax Security Team,Masquerading,0.308,similarity,0.15,0.1
-Akira,Exploit Public-Facing Application,0.448,similarity,0.15,0.1
-Akira,File Deletion,0.448,similarity,0.15,0.1
-Akira,Ingress Tool Transfer,0.448,similarity,0.15,0.1
-Akira,Windows Command Shell,0.448,similarity,0.15,0.1
-Akira,Application Layer Protocol,0.242,similarity,0.15,0.1
-Andariel,Malicious Link,0.333,similarity,0.15,0.1
-Andariel,Command and Scripting Interpreter,0.25,similarity,0.15,0.1
-Andariel,Python,0.25,similarity,0.15,0.1
-Andariel,Scheduled Task,0.25,similarity,0.15,0.1
-Andariel,DNS Calculation,0.231,similarity,0.15,0.1
-Aoqin Dragon,File Deletion,0.273,similarity,0.15,0.1
-Aoqin Dragon,Security Software Discovery,0.273,similarity,0.15,0.1
-Aoqin Dragon,Spearphishing Attachment,0.273,similarity,0.15,0.1
-Aoqin Dragon,System Time Discovery,0.273,similarity,0.15,0.1
-Aoqin Dragon,Malicious Link,0.231,similarity,0.15,0.1
-AppleJeus,Data Encrypted for Impact,0.25,similarity,0.15,0.1
-AppleJeus,Social Media Accounts,0.25,similarity,0.15,0.1
-AppleJeus,Command Obfuscation,0.1,similarity,0.15,0.1
-AppleJeus,Compromise Software Supply Chain,0.1,similarity,0.15,0.1
-AppleJeus,Exploit Public-Facing Application,0.1,similarity,0.15,0.1
-Aquatic Panda,File and Directory Discovery,0.362,temporalcti,0.15,0.1
-Aquatic Panda,Deobfuscate/Decode Files or Information,0.35,temporalcti,0.15,0.1
-Aquatic Panda,Local Data Staging,0.32,temporalcti,0.15,0.1
-Aquatic Panda,Local Account,0.305,temporalcti,0.15,0.1
-Aquatic Panda,Email Accounts,0.304,temporalcti,0.15,0.1
-Axiom,Remote Data Staging,0.283,temporalcti,0.15,0.1
-Axiom,Data Encrypted for Impact,0.258,temporalcti,0.15,0.1
-Axiom,Command Obfuscation,0.251,temporalcti,0.15,0.1
-Axiom,NTDS,0.247,temporalcti,0.15,0.1
-Axiom,Upload Malware,0.246,temporalcti,0.15,0.1
-BITTER,Malicious Link,0.536,similarity,0.15,0.1
-BITTER,Drive-by Compromise,0.273,similarity,0.15,0.1
-BITTER,Drive-by Target,0.273,similarity,0.15,0.1
-BITTER,Hidden Files and Directories,0.273,similarity,0.15,0.1
-BITTER,Match Legitimate Resource Name or Location,0.273,similarity,0.15,0.1
-BRONZE BUTLER,Upload Malware,0.334,temporalcti,0.15,0.1
-BRONZE BUTLER,Local Account,0.32,temporalcti,0.15,0.1
-BRONZE BUTLER,Domains,0.306,temporalcti,0.15,0.1
-BRONZE BUTLER,Email Accounts,0.302,temporalcti,0.15,0.1
-BRONZE BUTLER,Security Account Manager,0.301,temporalcti,0.15,0.1
-BackdoorDiplomacy,Wordlist Scanning,0.2,similarity,0.15,0.1
-BackdoorDiplomacy,Code Signing,0.194,similarity,0.15,0.1
-BackdoorDiplomacy,Lateral Tool Transfer,0.194,similarity,0.15,0.1
-BackdoorDiplomacy,Server,0.194,similarity,0.15,0.1
-BackdoorDiplomacy,Domain Accounts,0.174,similarity,0.15,0.1
-BlackByte,Email Accounts,0.651,similarity,0.15,0.1
-BlackByte,Exfiltration to Cloud Storage,0.651,similarity,0.15,0.1
-BlackByte,LSASS Memory,0.651,similarity,0.15,0.1
-BlackByte,Local Account,0.651,similarity,0.15,0.1
-BlackByte,Command Obfuscation,0.606,similarity,0.15,0.1
-BlackOasis,Archive via Utility,0.167,similarity,0.15,0.1
-BlackOasis,Dynamic Data Exchange,0.167,similarity,0.15,0.1
-BlackOasis,Malicious File,0.167,similarity,0.15,0.1
-BlackOasis,PowerShell,0.167,similarity,0.15,0.1
-BlackOasis,Spearphishing Attachment,0.167,similarity,0.15,0.1
-BlackTech,Match Legitimate Resource Name or Location,0.261,temporalcti,0.15,0.1
-BlackTech,Exfiltration to Cloud Storage,0.25,temporalcti,0.15,0.1
-BlackTech,Email Accounts,0.25,temporalcti,0.15,0.1
-BlackTech,Upload Malware,0.248,temporalcti,0.15,0.1
-BlackTech,Compression,0.24,temporalcti,0.15,0.1
-Blue Mockingbird,System Owner/User Discovery,0.473,similarity,0.15,0.1
-Blue Mockingbird,Account Discovery,0.256,similarity,0.15,0.1
-Blue Mockingbird,Clear Command History,0.256,similarity,0.15,0.1
-Blue Mockingbird,Clear Windows Event Logs,0.256,similarity,0.15,0.1
-Blue Mockingbird,Data from Local System,0.256,similarity,0.15,0.1
-CURIUM,Exploit Public-Facing Application,0.304,temporalcti,0.15,0.1
-CURIUM,Upload Malware,0.298,temporalcti,0.15,0.1
-CURIUM,Compression,0.285,temporalcti,0.15,0.1
-CURIUM,Exfiltration to Cloud Storage,0.28,temporalcti,0.15,0.1
-CURIUM,Internet Connection Discovery,0.278,temporalcti,0.15,0.1
-Carbanak,Upload Malware,0.255,temporalcti,0.15,0.1
-Carbanak,Email Accounts,0.238,temporalcti,0.15,0.1
-Carbanak,Domains,0.233,temporalcti,0.15,0.1
-Carbanak,Impersonation,0.231,temporalcti,0.15,0.1
-Carbanak,Exfiltration to Cloud Storage,0.23,temporalcti,0.15,0.1
-Chimera,Internet Connection Discovery,0.459,temporalcti,0.15,0.1
-Chimera,Email Accounts,0.452,temporalcti,0.15,0.1
-Chimera,Deobfuscate/Decode Files or Information,0.448,temporalcti,0.15,0.1
-Chimera,Exploit Public-Facing Application,0.413,temporalcti,0.15,0.1
-Chimera,Domains,0.398,temporalcti,0.15,0.1
-Cinnamon Tempest,Upload Malware,0.246,temporalcti,0.15,0.1
-Cinnamon Tempest,Virtual Private Server,0.235,temporalcti,0.15,0.1
-Cinnamon Tempest,Domains,0.233,temporalcti,0.15,0.1
-Cinnamon Tempest,Email Accounts,0.231,temporalcti,0.15,0.1
-Cinnamon Tempest,Web Services,0.231,temporalcti,0.15,0.1
-Cleaver,Upload Malware,0.252,temporalcti,0.15,0.1
-Cleaver,Exploit Public-Facing Application,0.247,temporalcti,0.15,0.1
-Cleaver,Web Services,0.238,temporalcti,0.15,0.1
-Cleaver,Domains,0.237,temporalcti,0.15,0.1
-Cleaver,Email Accounts,0.236,temporalcti,0.15,0.1
-Cobalt Group,Exploit Public-Facing Application,0.308,temporalcti,0.15,0.1
-Cobalt Group,Upload Malware,0.291,temporalcti,0.15,0.1
-Cobalt Group,Domains,0.275,temporalcti,0.15,0.1
-Cobalt Group,Web Services,0.258,temporalcti,0.15,0.1
-Cobalt Group,Email Accounts,0.255,temporalcti,0.15,0.1
-Confucius,Domains,0.275,temporalcti,0.15,0.1
-Confucius,Upload Malware,0.274,temporalcti,0.15,0.1
-Confucius,Email Accounts,0.256,temporalcti,0.15,0.1
-Confucius,Virtual Private Server,0.237,temporalcti,0.15,0.1
-Confucius,Financial Theft,0.236,temporalcti,0.15,0.1
-Contagious Interview,Internal Spearphishing,0.424,similarity,0.15,0.1
-Contagious Interview,Network Topology,0.221,similarity,0.15,0.1
-Contagious Interview,Phishing,0.221,similarity,0.15,0.1
-Contagious Interview,Botnet,0.203,similarity,0.15,0.1
-Contagious Interview,Cloud Accounts,0.203,similarity,0.15,0.1
-CopyKittens,Upload Malware,0.244,temporalcti,0.15,0.1
-CopyKittens,Exploit Public-Facing Application,0.235,temporalcti,0.15,0.1
-CopyKittens,Virtual Private Server,0.232,temporalcti,0.15,0.1
-CopyKittens,Impersonation,0.231,temporalcti,0.15,0.1
-CopyKittens,Domains,0.228,temporalcti,0.15,0.1
-Daggerfly,Domains,0.208,similarity,0.15,0.1
-Daggerfly,Drive-by Target,0.208,similarity,0.15,0.1
-Daggerfly,Match Legitimate Resource Name or Location,0.208,similarity,0.15,0.1
-Daggerfly,Spearphishing Link,0.208,similarity,0.15,0.1
-Daggerfly,Upload Malware,0.208,similarity,0.15,0.1
-Dark Caracal,DNS,0.263,similarity,0.15,0.1
-Dark Caracal,Malicious Link,0.235,similarity,0.15,0.1
-Dark Caracal,Credentials from Web Browsers,0.222,similarity,0.15,0.1
-Dark Caracal,Domain Groups,0.222,similarity,0.15,0.1
-Dark Caracal,Exploitation for Client Execution,0.222,similarity,0.15,0.1
-DarkHydrus,Domains,0.251,temporalcti,0.15,0.1
-DarkHydrus,Upload Malware,0.244,temporalcti,0.15,0.1
-DarkHydrus,Exploit Public-Facing Application,0.24,temporalcti,0.15,0.1
-DarkHydrus,Financial Theft,0.237,temporalcti,0.15,0.1
-DarkHydrus,Web Services,0.232,temporalcti,0.15,0.1
-DarkVishnya,Exploit Public-Facing Application,0.232,similarity,0.15,0.1
-DarkVishnya,Masquerade Task or Service,0.133,similarity,0.15,0.1
-DarkVishnya,Command Obfuscation,0.125,similarity,0.15,0.1
-DarkVishnya,Compromise Software Supply Chain,0.125,similarity,0.15,0.1
-DarkVishnya,External Remote Services,0.125,similarity,0.15,0.1
-Darkhotel,Visual Basic,0.359,temporalcti,0.15,0.1
-Darkhotel,Non-Standard Port,0.339,temporalcti,0.15,0.1
-Darkhotel,JavaScript,0.329,temporalcti,0.15,0.1
-Darkhotel,Upload Malware,0.272,temporalcti,0.15,0.1
-Darkhotel,Domains,0.268,temporalcti,0.15,0.1
-Deep Panda,Domains,0.251,temporalcti,0.15,0.1
-Deep Panda,Upload Malware,0.244,temporalcti,0.15,0.1
-Deep Panda,Exploit Public-Facing Application,0.24,temporalcti,0.15,0.1
-Deep Panda,Financial Theft,0.237,temporalcti,0.15,0.1
-Deep Panda,Web Services,0.232,temporalcti,0.15,0.1
-Dragonfly,Hidden Window,1.417,temporalcti,0.15,0.1
-Dragonfly,Deobfuscate/Decode Files or Information,0.507,temporalcti,0.15,0.1
-Dragonfly,Match Legitimate Resource Name or Location,0.483,temporalcti,0.15,0.1
-Dragonfly,Financial Theft,0.462,temporalcti,0.15,0.1
-Dragonfly,Web Protocols,0.457,temporalcti,0.15,0.1
-EXOTIC LILY,Impersonation,0.28,similarity,0.15,0.1
-EXOTIC LILY,Drive-by Compromise,0.273,similarity,0.15,0.1
-EXOTIC LILY,Drive-by Target,0.273,similarity,0.15,0.1
-EXOTIC LILY,Dynamic Resolution,0.273,similarity,0.15,0.1
-EXOTIC LILY,Encrypted/Encoded File,0.273,similarity,0.15,0.1
-Earth Lusca,Email Accounts,0.232,temporalcti,0.15,0.1
-Earth Lusca,Financial Theft,0.227,temporalcti,0.15,0.1
-Earth Lusca,Impersonation,0.227,temporalcti,0.15,0.1
-Earth Lusca,Virtual Private Server,0.222,temporalcti,0.15,0.1
-Earth Lusca,Disable or Modify Tools,0.216,temporalcti,0.15,0.1
-Elderwood,Upload Malware,0.252,temporalcti,0.15,0.1
-Elderwood,Email Accounts,0.241,temporalcti,0.15,0.1
-Elderwood,Exploit Public-Facing Application,0.235,temporalcti,0.15,0.1
-Elderwood,Domains,0.233,temporalcti,0.15,0.1
-Elderwood,Exfiltration to Cloud Storage,0.233,temporalcti,0.15,0.1
-Ember Bear,Local Data Staging,0.448,similarity,0.15,0.1
-Ember Bear,Remote Desktop Protocol,0.448,similarity,0.15,0.1
-Ember Bear,Windows Command Shell,0.448,similarity,0.15,0.1
-Ember Bear,Archive via Utility,0.241,similarity,0.15,0.1
-Ember Bear,Deobfuscate/Decode Files or Information,0.241,similarity,0.15,0.1
-Equation,Upload Malware,0.244,temporalcti,0.15,0.1
-Equation,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-Equation,Domains,0.228,temporalcti,0.15,0.1
-Equation,Email Accounts,0.227,temporalcti,0.15,0.1
-Equation,Financial Theft,0.225,temporalcti,0.15,0.1
-Evilnum,Email Accounts,0.214,similarity,0.15,0.1
-Evilnum,Embedded Payloads,0.214,similarity,0.15,0.1
-Evilnum,Windows Command Shell,0.214,similarity,0.15,0.1
-Evilnum,Compression,0.174,similarity,0.15,0.1
-Evilnum,Deobfuscate/Decode Files or Information,0.174,similarity,0.15,0.1
-FIN10,Upload Malware,0.25,temporalcti,0.15,0.1
-FIN10,Exploit Public-Facing Application,0.235,temporalcti,0.15,0.1
-FIN10,Domains,0.234,temporalcti,0.15,0.1
-FIN10,Email Accounts,0.233,temporalcti,0.15,0.1
-FIN10,Exfiltration to Cloud Storage,0.231,temporalcti,0.15,0.1
-FIN13,Clear Command History,0.315,similarity,0.15,0.1
-FIN13,Code Signing,0.315,similarity,0.15,0.1
-FIN13,Boot or Logon Initialization Scripts,0.31,similarity,0.15,0.1
-FIN13,Code Repositories,0.31,similarity,0.15,0.1
-FIN13,Credentials from Password Stores,0.31,similarity,0.15,0.1
-FIN4,Upload Malware,0.252,temporalcti,0.15,0.1
-FIN4,Email Accounts,0.241,temporalcti,0.15,0.1
-FIN4,Exploit Public-Facing Application,0.235,temporalcti,0.15,0.1
-FIN4,Domains,0.233,temporalcti,0.15,0.1
-FIN4,Exfiltration to Cloud Storage,0.233,temporalcti,0.15,0.1
-FIN5,Archive via Utility,0.315,similarity,0.15,0.1
-FIN5,Disable or Modify Tools,0.315,similarity,0.15,0.1
-FIN5,Domain Accounts,0.315,similarity,0.15,0.1
-FIN5,Exploit Public-Facing Application,0.315,similarity,0.15,0.1
-FIN5,LSASS Memory,0.315,similarity,0.15,0.1
-FIN6,Hidden Window,0.732,temporalcti,0.15,0.1
-FIN6,Email Accounts,0.33,temporalcti,0.15,0.1
-FIN6,Exploit Public-Facing Application,0.318,temporalcti,0.15,0.1
-FIN6,Malicious Link,0.313,temporalcti,0.15,0.1
-FIN6,Upload Malware,0.312,temporalcti,0.15,0.1
-FIN7,Impersonation,0.277,temporalcti,0.15,0.1
-FIN7,Local Storage Discovery,0.263,temporalcti,0.15,0.1
-FIN7,Financial Theft,0.256,temporalcti,0.15,0.1
-FIN7,Compression,0.239,temporalcti,0.15,0.1
-FIN7,Email Accounts,0.239,temporalcti,0.15,0.1
-FIN8,Upload Malware,0.248,temporalcti,0.15,0.1
-FIN8,Email Accounts,0.238,temporalcti,0.15,0.1
-FIN8,Exploit Public-Facing Application,0.235,temporalcti,0.15,0.1
-FIN8,Domains,0.233,temporalcti,0.15,0.1
-FIN8,Compression,0.232,temporalcti,0.15,0.1
-Ferocious Kitten,Email Accounts,0.375,similarity,0.15,0.1
-Ferocious Kitten,Ingress Tool Transfer,0.375,similarity,0.15,0.1
-Ferocious Kitten,Web Services,0.375,similarity,0.15,0.1
-Ferocious Kitten,Drive-by Compromise,0.286,similarity,0.15,0.1
-Ferocious Kitten,Drive-by Target,0.286,similarity,0.15,0.1
-Fox Kitten,Upload Malware,0.249,temporalcti,0.15,0.1
-Fox Kitten,Domains,0.23,temporalcti,0.15,0.1
-Fox Kitten,Exfiltration to Cloud Storage,0.23,temporalcti,0.15,0.1
-Fox Kitten,Email Accounts,0.23,temporalcti,0.15,0.1
-Fox Kitten,Impersonation,0.228,temporalcti,0.15,0.1
-GALLIUM,Upload Malware,0.25,temporalcti,0.15,0.1
-GALLIUM,Email Accounts,0.246,temporalcti,0.15,0.1
-GALLIUM,Exfiltration to Cloud Storage,0.239,temporalcti,0.15,0.1
-GALLIUM,Financial Theft,0.237,temporalcti,0.15,0.1
-GALLIUM,Virtual Private Server,0.236,temporalcti,0.15,0.1
-GCMAN,Social Media Accounts,0.311,temporalcti,0.15,0.1
-GCMAN,Command Obfuscation,0.304,temporalcti,0.15,0.1
-GCMAN,Web Service,0.289,temporalcti,0.15,0.1
-GCMAN,Establish Accounts,0.285,temporalcti,0.15,0.1
-GCMAN,Replication Through Removable Media,0.285,temporalcti,0.15,0.1
-GOLD SOUTHFIELD,Remote Data Staging,0.267,similarity,0.15,0.1
-GOLD SOUTHFIELD,Archive via Utility,0.138,similarity,0.15,0.1
-GOLD SOUTHFIELD,Clear Windows Event Logs,0.138,similarity,0.15,0.1
-GOLD SOUTHFIELD,Data Transfer Size Limits,0.138,similarity,0.15,0.1
-GOLD SOUTHFIELD,Disable or Modify Tools,0.138,similarity,0.15,0.1
-Gallmaker,Exploitation for Client Execution,0.375,similarity,0.15,0.1
-Gallmaker,Visual Basic,0.375,similarity,0.15,0.1
-Gallmaker,Hidden Window,0.333,similarity,0.15,0.1
-Gamaredon Group,Email Accounts,0.273,temporalcti,0.15,0.1
-Gamaredon Group,Exploit Public-Facing Application,0.273,temporalcti,0.15,0.1
-Gamaredon Group,Impersonation,0.243,temporalcti,0.15,0.1
-Gamaredon Group,Exfiltration to Cloud Storage,0.237,temporalcti,0.15,0.1
-Gamaredon Group,Financial Theft,0.235,temporalcti,0.15,0.1
-Gorgon Group,Domains,0.251,temporalcti,0.15,0.1
-Gorgon Group,Upload Malware,0.244,temporalcti,0.15,0.1
-Gorgon Group,Exploit Public-Facing Application,0.24,temporalcti,0.15,0.1
-Gorgon Group,Financial Theft,0.237,temporalcti,0.15,0.1
-Gorgon Group,Web Services,0.232,temporalcti,0.15,0.1
-Group5,Web Protocols,0.365,similarity,0.15,0.1
-Group5,Windows Command Shell,0.365,similarity,0.15,0.1
-Group5,Ingress Tool Transfer,0.222,similarity,0.15,0.1
-Group5,Non-Application Layer Protocol,0.222,similarity,0.15,0.1
-Group5,Windows Management Instrumentation Event Subscription,0.222,similarity,0.15,0.1
-HAFNIUM,Domains,0.347,temporalcti,0.15,0.1
-HAFNIUM,Password Managers,0.336,temporalcti,0.15,0.1
-HAFNIUM,Impersonation,0.327,temporalcti,0.15,0.1
-HAFNIUM,Deobfuscate/Decode Files or Information,0.322,temporalcti,0.15,0.1
-HAFNIUM,Data Encrypted for Impact,0.317,temporalcti,0.15,0.1
-HEXANE,Virtual Private Server,0.235,temporalcti,0.15,0.1
-HEXANE,Web Services,0.234,temporalcti,0.15,0.1
-HEXANE,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-HEXANE,Data Encrypted for Impact,0.228,temporalcti,0.15,0.1
-HEXANE,Financial Theft,0.225,temporalcti,0.15,0.1
-Higaisa,Upload Malware,0.244,temporalcti,0.15,0.1
-Higaisa,Impersonation,0.233,temporalcti,0.15,0.1
-Higaisa,Exfiltration to Cloud Storage,0.232,temporalcti,0.15,0.1
-Higaisa,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-Higaisa,Virtual Private Server,0.228,temporalcti,0.15,0.1
-INC Ransom,PowerShell,0.78,similarity,0.15,0.1
-INC Ransom,Remote System Discovery,0.78,similarity,0.15,0.1
-INC Ransom,Disable or Modify System Firewall,0.538,similarity,0.15,0.1
-INC Ransom,Inhibit System Recovery,0.538,similarity,0.15,0.1
-INC Ransom,Modify Registry,0.538,similarity,0.15,0.1
-Inception,Command Obfuscation,0.361,similarity,0.15,0.1
-Inception,Exfiltration to Cloud Storage,0.333,similarity,0.15,0.1
-Inception,Web Services,0.333,similarity,0.15,0.1
-Inception,Compression,0.256,similarity,0.15,0.1
-Inception,Local Storage Discovery,0.256,similarity,0.15,0.1
-IndigoZebra,Match Legitimate Resource Name or Location,0.375,similarity,0.15,0.1
-IndigoZebra,Right-to-Left Override,0.375,similarity,0.15,0.1
-IndigoZebra,Credentials from Web Browsers,0.333,similarity,0.15,0.1
-IndigoZebra,Keylogging,0.333,similarity,0.15,0.1
-IndigoZebra,Spearphishing via Service,0.333,similarity,0.15,0.1
-Indrik Spider,Domains,0.373,temporalcti,0.15,0.1
-Indrik Spider,Social Media Accounts,0.37,temporalcti,0.15,0.1
-Indrik Spider,Establish Accounts,0.338,temporalcti,0.15,0.1
-Indrik Spider,Web Service,0.334,temporalcti,0.15,0.1
-Indrik Spider,Code Signing Certificates,0.329,temporalcti,0.15,0.1
-Ke3chang,Data Encrypted for Impact,0.256,temporalcti,0.15,0.1
-Ke3chang,Command Obfuscation,0.247,temporalcti,0.15,0.1
-Ke3chang,Upload Malware,0.244,temporalcti,0.15,0.1
-Ke3chang,Software Deployment Tools,0.24,temporalcti,0.15,0.1
-Ke3chang,Domains,0.228,temporalcti,0.15,0.1
-Kimsuky,Remote Data Staging,0.3,temporalcti,0.15,0.1
-Kimsuky,Embedded Payloads,0.298,temporalcti,0.15,0.1
-Kimsuky,Exploitation for Client Execution,0.281,temporalcti,0.15,0.1
-Kimsuky,Inhibit System Recovery,0.242,temporalcti,0.15,0.1
-Kimsuky,Cloud Accounts,0.235,temporalcti,0.15,0.1
-LAPSUS$,Domains,0.365,temporalcti,0.15,0.1
-LAPSUS$,Remote Data Staging,0.358,temporalcti,0.15,0.1
-LAPSUS$,Social Media Accounts,0.349,temporalcti,0.15,0.1
-LAPSUS$,Windows Management Instrumentation Event Subscription,0.333,temporalcti,0.15,0.1
-LAPSUS$,Exploitation for Client Execution,0.32,temporalcti,0.15,0.1
-Lazarus Group,Upload Malware,0.244,temporalcti,0.15,0.1
-Lazarus Group,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-Lazarus Group,Impersonation,0.228,temporalcti,0.15,0.1
-Lazarus Group,Exfiltration to Cloud Storage,0.228,temporalcti,0.15,0.1
-Lazarus Group,Financial Theft,0.225,temporalcti,0.15,0.1
-LazyScripter,Match Legitimate Resource Name or Location,0.27,temporalcti,0.15,0.1
-LazyScripter,Email Accounts,0.267,temporalcti,0.15,0.1
-LazyScripter,Exploit Public-Facing Application,0.257,temporalcti,0.15,0.1
-LazyScripter,Compression,0.255,temporalcti,0.15,0.1
-LazyScripter,Financial Theft,0.249,temporalcti,0.15,0.1
-Leafminer,Web Services,0.279,temporalcti,0.15,0.1
-Leafminer,Disable or Modify Tools,0.273,temporalcti,0.15,0.1
-Leafminer,Malicious Link,0.269,temporalcti,0.15,0.1
-Leafminer,Domain Account,0.263,temporalcti,0.15,0.1
-Leafminer,Spearphishing Link,0.259,temporalcti,0.15,0.1
-Leviathan,Upload Malware,0.244,temporalcti,0.15,0.1
-Leviathan,Virtual Private Server,0.23,temporalcti,0.15,0.1
-Leviathan,Financial Theft,0.23,temporalcti,0.15,0.1
-Leviathan,Impersonation,0.227,temporalcti,0.15,0.1
-Leviathan,Gather Victim Org Information,0.224,temporalcti,0.15,0.1
-Lotus Blossom,DLL,0.365,similarity,0.15,0.1
-Lotus Blossom,Network Share Discovery,0.365,similarity,0.15,0.1
-Lotus Blossom,Pass the Hash,0.365,similarity,0.15,0.1
-Lotus Blossom,Protocol Tunneling,0.365,similarity,0.15,0.1
-Lotus Blossom,Web Protocols,0.365,similarity,0.15,0.1
-LuminousMoth,Mshta,0.257,similarity,0.15,0.1
-LuminousMoth,Visual Basic,0.257,similarity,0.15,0.1
-LuminousMoth,Web Services,0.257,similarity,0.15,0.1
-LuminousMoth,Local Storage Discovery,0.255,similarity,0.15,0.1
-LuminousMoth,Command Obfuscation,0.205,similarity,0.15,0.1
-Machete,Upload Malware,0.244,temporalcti,0.15,0.1
-Machete,Exploit Public-Facing Application,0.234,temporalcti,0.15,0.1
-Machete,Domains,0.23,temporalcti,0.15,0.1
-Machete,Email Accounts,0.227,temporalcti,0.15,0.1
-Machete,Virtual Private Server,0.226,temporalcti,0.15,0.1
-Magic Hound,Upload Malware,0.244,temporalcti,0.15,0.1
-Magic Hound,Financial Theft,0.225,temporalcti,0.15,0.1
-Magic Hound,Impersonation,0.225,temporalcti,0.15,0.1
-Magic Hound,Exfiltration to Cloud Storage,0.225,temporalcti,0.15,0.1
-Magic Hound,Virtual Private Server,0.221,temporalcti,0.15,0.1
-Malteiro,Mshta,0.449,similarity,0.15,0.1
-Malteiro,Software Discovery,0.449,similarity,0.15,0.1
-Malteiro,Ingress Tool Transfer,0.445,similarity,0.15,0.1
-Malteiro,PowerShell,0.44,similarity,0.15,0.1
-Malteiro,Registry Run Keys / Startup Folder,0.44,similarity,0.15,0.1
-Medusa Group,Process Injection,0.664,similarity,0.15,0.1
-Medusa Group,Archive Collected Data,0.338,similarity,0.15,0.1
-Medusa Group,Deobfuscate/Decode Files or Information,0.338,similarity,0.15,0.1
-Medusa Group,Domain Accounts,0.338,similarity,0.15,0.1
-Medusa Group,Domain Trust Discovery,0.338,similarity,0.15,0.1
-Metador,DNS,0.357,similarity,0.15,0.1
-Metador,Domains,0.222,similarity,0.15,0.1
-Metador,Dynamic Data Exchange,0.222,similarity,0.15,0.1
-Metador,Dynamic Resolution,0.222,similarity,0.15,0.1
-Metador,Encrypted Channel,0.222,similarity,0.15,0.1
-MirrorFace,Clear Command History,0.284,similarity,0.15,0.1
-MirrorFace,Code Signing Certificates,0.267,similarity,0.15,0.1
-MirrorFace,Data Encrypted for Impact,0.267,similarity,0.15,0.1
-MirrorFace,Internet Connection Discovery,0.267,similarity,0.15,0.1
-MirrorFace,Boot or Logon Initialization Scripts,0.26,similarity,0.15,0.1
-Moafee,Disable or Modify Tools,0.084,similarity,0.15,0.1
-Moafee,Account Access Removal,0.059,similarity,0.15,0.1
-Moafee,Archive via Utility,0.059,similarity,0.15,0.1
-Moafee,Data Encrypted for Impact,0.059,similarity,0.15,0.1
-Moafee,Domain Trust Discovery,0.059,similarity,0.15,0.1
-Mofang,Upload Malware,0.244,temporalcti,0.15,0.1
-Mofang,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-Mofang,Domains,0.228,temporalcti,0.15,0.1
-Mofang,Email Accounts,0.227,temporalcti,0.15,0.1
-Mofang,Financial Theft,0.225,temporalcti,0.15,0.1
-Molerats,Upload Malware,0.329,temporalcti,0.15,0.1
-Molerats,Domains,0.304,temporalcti,0.15,0.1
-Molerats,Email Accounts,0.304,temporalcti,0.15,0.1
-Molerats,Match Legitimate Resource Name or Location,0.3,temporalcti,0.15,0.1
-Molerats,Web Services,0.296,temporalcti,0.15,0.1
-Moonstone Sleet,Process Discovery,0.263,similarity,0.15,0.1
-Moonstone Sleet,Security Software Discovery,0.263,similarity,0.15,0.1
-Moonstone Sleet,Software Discovery,0.263,similarity,0.15,0.1
-Moonstone Sleet,Visual Basic,0.263,similarity,0.15,0.1
-Moonstone Sleet,Windows Management Instrumentation,0.263,similarity,0.15,0.1
-Moses Staff,Wordlist Scanning,0.25,similarity,0.15,0.1
-Moses Staff,Code Signing Certificates,0.174,similarity,0.15,0.1
-Moses Staff,Compromise Software Supply Chain,0.174,similarity,0.15,0.1
-Moses Staff,DLL,0.174,similarity,0.15,0.1
-Moses Staff,Drive-by Compromise,0.174,similarity,0.15,0.1
-MoustachedBouncer,Command Obfuscation,0.133,similarity,0.15,0.1
-MoustachedBouncer,Compromise Software Supply Chain,0.133,similarity,0.15,0.1
-MoustachedBouncer,Exploit Public-Facing Application,0.133,similarity,0.15,0.1
-MoustachedBouncer,External Remote Services,0.133,similarity,0.15,0.1
-MoustachedBouncer,Phishing,0.133,similarity,0.15,0.1
-MuddyWater,Upload Malware,0.268,temporalcti,0.15,0.1
-MuddyWater,Email Accounts,0.25,temporalcti,0.15,0.1
-MuddyWater,Financial Theft,0.239,temporalcti,0.15,0.1
-MuddyWater,Compression,0.237,temporalcti,0.15,0.1
-MuddyWater,Social Media Accounts,0.236,temporalcti,0.15,0.1
-Mustang Panda,Local Storage Discovery,0.417,temporalcti,0.15,0.1
-Mustang Panda,Embedded Payloads,0.358,temporalcti,0.15,0.1
-Mustang Panda,Impersonation,0.33,temporalcti,0.15,0.1
-Mustang Panda,Compression,0.303,temporalcti,0.15,0.1
-Mustang Panda,Botnet,0.293,temporalcti,0.15,0.1
-Mustard Tempest,Command Obfuscation,0.285,temporalcti,0.15,0.1
-Mustard Tempest,Exploit Public-Facing Application,0.277,temporalcti,0.15,0.1
-Mustard Tempest,Email Accounts,0.261,temporalcti,0.15,0.1
-Mustard Tempest,Gather Victim Org Information,0.258,temporalcti,0.15,0.1
-Mustard Tempest,Reflective Code Loading,0.256,temporalcti,0.15,0.1
-Naikon,Email Accounts,0.285,temporalcti,0.15,0.1
-Naikon,Upload Malware,0.27,temporalcti,0.15,0.1
-Naikon,Domains,0.257,temporalcti,0.15,0.1
-Naikon,Exfiltration to Cloud Storage,0.256,temporalcti,0.15,0.1
-Naikon,Local Account,0.249,temporalcti,0.15,0.1
-Nomadic Octopus,Windows Management Instrumentation Event Subscription,0.333,similarity,0.15,0.1
-OilRig,Exploit Public-Facing Application,0.23,temporalcti,0.15,0.1
-OilRig,Financial Theft,0.226,temporalcti,0.15,0.1
-OilRig,Impersonation,0.226,temporalcti,0.15,0.1
-OilRig,Exfiltration to Cloud Storage,0.226,temporalcti,0.15,0.1
-OilRig,Virtual Private Server,0.222,temporalcti,0.15,0.1
-Orangeworm,Domain Accounts,0.2,similarity,0.15,0.1
-Orangeworm,Financial Theft,0.2,similarity,0.15,0.1
-Orangeworm,Software Deployment Tools,0.2,similarity,0.15,0.1
-Orangeworm,Windows Command Shell,0.2,similarity,0.15,0.1
-Orangeworm,Asymmetric Cryptography,0.167,similarity,0.15,0.1
-PLATINUM,Upload Malware,0.276,temporalcti,0.15,0.1
-PLATINUM,Domains,0.25,temporalcti,0.15,0.1
-PLATINUM,Email Accounts,0.249,temporalcti,0.15,0.1
-PLATINUM,Web Services,0.242,temporalcti,0.15,0.1
-PLATINUM,Exploit Public-Facing Application,0.24,temporalcti,0.15,0.1
-POLONIUM,Masquerade Task or Service,0.167,similarity,0.15,0.1
-POLONIUM,Establish Accounts,0.143,similarity,0.15,0.1
-PROMETHIUM,DLL,0.2,similarity,0.15,0.1
-PROMETHIUM,Remote Desktop Software,0.2,similarity,0.15,0.1
-PROMETHIUM,Spearphishing Attachment,0.2,similarity,0.15,0.1
-PROMETHIUM,Domain Accounts,0.19,similarity,0.15,0.1
-PROMETHIUM,Network Service Discovery,0.19,similarity,0.15,0.1
-Patchwork,Upload Malware,0.244,temporalcti,0.15,0.1
-Patchwork,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-Patchwork,Impersonation,0.228,temporalcti,0.15,0.1
-Patchwork,Exfiltration to Cloud Storage,0.228,temporalcti,0.15,0.1
-Patchwork,Domains,0.228,temporalcti,0.15,0.1
-PittyTiger,Code Signing,0.2,similarity,0.15,0.1
-PittyTiger,Network Service Discovery,0.2,similarity,0.15,0.1
-PittyTiger,OS Credential Dumping,0.2,similarity,0.15,0.1
-PittyTiger,Windows Command Shell,0.2,similarity,0.15,0.1
-PittyTiger,Bidirectional Communication,0.167,similarity,0.15,0.1
-Play,System Owner/User Discovery,0.578,similarity,0.15,0.1
-Play,Data from Local System,0.552,similarity,0.15,0.1
-Play,Match Legitimate Resource Name or Location,0.552,similarity,0.15,0.1
-Play,Windows Management Instrumentation,0.552,similarity,0.15,0.1
-Play,Account Discovery,0.295,similarity,0.15,0.1
-Poseidon Group,Upload Malware,0.247,temporalcti,0.15,0.1
-Poseidon Group,Exploit Public-Facing Application,0.236,temporalcti,0.15,0.1
-Poseidon Group,Domains,0.231,temporalcti,0.15,0.1
-Poseidon Group,Email Accounts,0.231,temporalcti,0.15,0.1
-Poseidon Group,Financial Theft,0.229,temporalcti,0.15,0.1
-Putter Panda,Screen Capture,0.286,similarity,0.15,0.1
-Putter Panda,Compiled HTML File,0.143,similarity,0.15,0.1
-Putter Panda,DNS,0.143,similarity,0.15,0.1
-Putter Panda,Data from Local System,0.143,similarity,0.15,0.1
-Putter Panda,Drive-by Compromise,0.143,similarity,0.15,0.1
-RTM,Upload Malware,0.278,temporalcti,0.15,0.1
-RTM,Domains,0.273,temporalcti,0.15,0.1
-RTM,Email Accounts,0.273,temporalcti,0.15,0.1
-RTM,Exploit Public-Facing Application,0.249,temporalcti,0.15,0.1
-RTM,Match Legitimate Resource Name or Location,0.246,temporalcti,0.15,0.1
-Rancor,Upload Malware,0.249,temporalcti,0.15,0.1
-Rancor,Email Accounts,0.233,temporalcti,0.15,0.1
-Rancor,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-Rancor,Domains,0.228,temporalcti,0.15,0.1
-Rancor,Virtual Private Server,0.227,temporalcti,0.15,0.1
-RedCurl,DLL,0.317,similarity,0.15,0.1
-RedCurl,Disable or Modify Tools,0.317,similarity,0.15,0.1
-RedCurl,Masquerading,0.317,similarity,0.15,0.1
-RedCurl,Right-to-Left Override,0.317,similarity,0.15,0.1
-RedCurl,Software Discovery,0.317,similarity,0.15,0.1
-RedEcho,Dynamic Data Exchange,0.176,similarity,0.15,0.1
-RedEcho,Encrypted Channel,0.176,similarity,0.15,0.1
-RedEcho,Encrypted/Encoded File,0.176,similarity,0.15,0.1
-RedEcho,Exploitation for Client Execution,0.176,similarity,0.15,0.1
-RedEcho,Exploitation for Privilege Escalation,0.176,similarity,0.15,0.1
-Rocke,Local Storage Discovery,0.507,similarity,0.15,0.1
-Rocke,Container CLI/API,0.338,similarity,0.15,0.1
-Rocke,Code Repositories,0.184,similarity,0.15,0.1
-Rocke,Credentials from Password Stores,0.184,similarity,0.15,0.1
-Rocke,Credentials from Web Browsers,0.184,similarity,0.15,0.1
-Saint Bear,Command Obfuscation,0.316,similarity,0.15,0.1
-Saint Bear,Domains,0.276,similarity,0.15,0.1
-Saint Bear,Ingress Tool Transfer,0.276,similarity,0.15,0.1
-Salt Typhoon,Network Service Discovery,0.178,similarity,0.15,0.1
-Salt Typhoon,Application Layer Protocol,0.091,similarity,0.15,0.1
-Salt Typhoon,Boot or Logon Initialization Scripts,0.091,similarity,0.15,0.1
-Salt Typhoon,Compile After Delivery,0.091,similarity,0.15,0.1
-Salt Typhoon,Compute Hijacking,0.091,similarity,0.15,0.1
-Sandworm Team,Impersonation,0.256,temporalcti,0.15,0.1
-Sandworm Team,Web Services,0.241,temporalcti,0.15,0.1
-Sandworm Team,Internet Connection Discovery,0.24,temporalcti,0.15,0.1
-Sandworm Team,Financial Theft,0.24,temporalcti,0.15,0.1
-Sandworm Team,Exfiltration to Cloud Storage,0.239,temporalcti,0.15,0.1
-Scarlet Mimic,Domains,0.2,similarity,0.15,0.1
-Scarlet Mimic,Malicious File,0.2,similarity,0.15,0.1
-Scarlet Mimic,Match Legitimate Resource Name or Location,0.2,similarity,0.15,0.1
-Scarlet Mimic,Spearphishing Attachment,0.2,similarity,0.15,0.1
-Scarlet Mimic,Code Signing Certificates,0.077,similarity,0.15,0.1
-Scattered Spider,Query Public AI Services,0.707,temporalcti,0.15,0.1
-Scattered Spider,Deobfuscate/Decode Files or Information,0.587,temporalcti,0.15,0.1
-Scattered Spider,Hidden Window,0.407,temporalcti,0.15,0.1
-Scattered Spider,Web Service,0.399,temporalcti,0.15,0.1
-Scattered Spider,Match Legitimate Resource Name or Location,0.395,temporalcti,0.15,0.1
-Sea Turtle,Windows Management Instrumentation Event Subscription,0.337,temporalcti,0.15,0.1
-Sea Turtle,Web Services,0.26,temporalcti,0.15,0.1
-Sea Turtle,Email Accounts,0.257,temporalcti,0.15,0.1
-Sea Turtle,Upload Malware,0.247,temporalcti,0.15,0.1
-Sea Turtle,Compression,0.241,temporalcti,0.15,0.1
-SideCopy,Command Obfuscation,0.634,similarity,0.15,0.1
-SideCopy,Compression,0.613,similarity,0.15,0.1
-SideCopy,Email Accounts,0.29,similarity,0.15,0.1
-SideCopy,Exfiltration Over C2 Channel,0.29,similarity,0.15,0.1
-SideCopy,Impersonation,0.29,similarity,0.15,0.1
-Sidewinder,Upload Malware,0.249,temporalcti,0.15,0.1
-Sidewinder,Exploit Public-Facing Application,0.232,temporalcti,0.15,0.1
-Sidewinder,Domains,0.23,temporalcti,0.15,0.1
-Sidewinder,Exfiltration to Cloud Storage,0.23,temporalcti,0.15,0.1
-Sidewinder,Email Accounts,0.23,temporalcti,0.15,0.1
-Silence,Upload Malware,0.331,temporalcti,0.15,0.1
-Silence,Domains,0.324,temporalcti,0.15,0.1
-Silence,Email Accounts,0.313,temporalcti,0.15,0.1
-Silence,DLL,0.302,temporalcti,0.15,0.1
-Silence,Exploit Public-Facing Application,0.302,temporalcti,0.15,0.1
-Silent Librarian,Malicious File,0.352,similarity,0.15,0.1
-Silent Librarian,Spearphishing Attachment,0.352,similarity,0.15,0.1
-Silent Librarian,Exploitation for Client Execution,0.227,similarity,0.15,0.1
-Silent Librarian,Malicious Link,0.227,similarity,0.15,0.1
-Silent Librarian,Search Closed Sources,0.227,similarity,0.15,0.1
-SilverTerrier,Upload Malware,0.244,temporalcti,0.15,0.1
-SilverTerrier,Domains,0.239,temporalcti,0.15,0.1
-SilverTerrier,Proxy,0.235,temporalcti,0.15,0.1
-SilverTerrier,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-SilverTerrier,Email Accounts,0.227,temporalcti,0.15,0.1
-Sowbug,Exploitation for Client Execution,0.414,similarity,0.15,0.1
-Sowbug,Malicious File,0.235,similarity,0.15,0.1
-Sowbug,Spearphishing Attachment,0.235,similarity,0.15,0.1
-Sowbug,Ingress Tool Transfer,0.179,similarity,0.15,0.1
-Sowbug,Symmetric Cryptography,0.179,similarity,0.15,0.1
-Star Blizzard,Disable or Modify Tools,0.233,temporalcti,0.15,0.1
-Star Blizzard,Proxy,0.231,temporalcti,0.15,0.1
-Star Blizzard,Cloud Accounts,0.23,temporalcti,0.15,0.1
-Star Blizzard,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-Star Blizzard,Inhibit System Recovery,0.227,temporalcti,0.15,0.1
-Stealth Falcon,Virtual Private Server,0.245,temporalcti,0.15,0.1
-Stealth Falcon,Web Services,0.244,temporalcti,0.15,0.1
-Stealth Falcon,Upload Malware,0.244,temporalcti,0.15,0.1
-Stealth Falcon,Domains,0.233,temporalcti,0.15,0.1
-Stealth Falcon,Domain Account,0.233,temporalcti,0.15,0.1
-Storm-0501,Exfiltration Over C2 Channel,0.482,similarity,0.15,0.1
-Storm-0501,Ingress Tool Transfer,0.482,similarity,0.15,0.1
-Storm-0501,Remote Desktop Protocol,0.482,similarity,0.15,0.1
-Storm-0501,Valid Accounts,0.482,similarity,0.15,0.1
-Storm-0501,Account Manipulation,0.341,similarity,0.15,0.1
-Storm-1811,Command Obfuscation,0.458,similarity,0.15,0.1
-Storm-1811,Compression,0.25,similarity,0.15,0.1
-Storm-1811,Email Accounts,0.25,similarity,0.15,0.1
-Storm-1811,Exfiltration Over C2 Channel,0.25,similarity,0.15,0.1
-Storm-1811,Local Email Collection,0.25,similarity,0.15,0.1
-Strider,Upload Malware,0.244,temporalcti,0.15,0.1
-Strider,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-Strider,Domains,0.228,temporalcti,0.15,0.1
-Strider,Email Accounts,0.227,temporalcti,0.15,0.1
-Strider,Financial Theft,0.225,temporalcti,0.15,0.1
-Suckfly,Archive via Utility,0.167,similarity,0.15,0.1
-Suckfly,Data from Network Shared Drive,0.167,similarity,0.15,0.1
-Suckfly,File and Directory Discovery,0.167,similarity,0.15,0.1
-Suckfly,Keylogging,0.167,similarity,0.15,0.1
-Suckfly,Match Legitimate Resource Name or Location,0.167,similarity,0.15,0.1
-TA2541,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-TA2541,Email Accounts,0.227,temporalcti,0.15,0.1
-TA2541,Financial Theft,0.225,temporalcti,0.15,0.1
-TA2541,Impersonation,0.225,temporalcti,0.15,0.1
-TA2541,Exfiltration to Cloud Storage,0.225,temporalcti,0.15,0.1
-TA459,DNS Calculation,0.429,similarity,0.15,0.1
-TA459,Hidden Window,0.375,similarity,0.15,0.1
-TA505,Exploit Public-Facing Application,0.23,temporalcti,0.15,0.1
-TA505,Email Accounts,0.228,temporalcti,0.15,0.1
-TA505,Exfiltration to Cloud Storage,0.227,temporalcti,0.15,0.1
-TA505,Impersonation,0.226,temporalcti,0.15,0.1
-TA505,Financial Theft,0.225,temporalcti,0.15,0.1
-TA551,Domains,0.32,similarity,0.15,0.1
-TA551,Malicious Link,0.32,similarity,0.15,0.1
-TA551,Upload Malware,0.32,similarity,0.15,0.1
-TA551,Web Services,0.32,similarity,0.15,0.1
-TA551,Hidden Window,0.312,similarity,0.15,0.1
-TA577,Search Victim-Owned Websites,0.25,similarity,0.15,0.1
-TA577,Web Services,0.25,similarity,0.15,0.1
-TA577,Bypass User Account Control,0.214,similarity,0.15,0.1
-TA577,Credentials from Password Stores,0.214,similarity,0.15,0.1
-TA577,DLL,0.214,similarity,0.15,0.1
-TA578,Windows Command Shell,0.408,similarity,0.15,0.1
-TA578,Email Accounts,0.25,similarity,0.15,0.1
-TA578,Embedded Payloads,0.25,similarity,0.15,0.1
-TA578,Spearphishing Link,0.25,similarity,0.15,0.1
-TA578,Establish Accounts,0.2,similarity,0.15,0.1
-TeamTNT,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-TeamTNT,Impersonation,0.228,temporalcti,0.15,0.1
-TeamTNT,Exfiltration to Cloud Storage,0.228,temporalcti,0.15,0.1
-TeamTNT,Email Accounts,0.227,temporalcti,0.15,0.1
-TeamTNT,Financial Theft,0.225,temporalcti,0.15,0.1
-The White Company,DNS Calculation,0.333,similarity,0.15,0.1
-The White Company,Malicious Link,0.333,similarity,0.15,0.1
-The White Company,PowerShell,0.333,similarity,0.15,0.1
-The White Company,Visual Basic,0.333,similarity,0.15,0.1
-Threat Group-1314,Web Protocols,0.2,similarity,0.15,0.1
-Threat Group-1314,Proxy,0.158,similarity,0.15,0.1
-Threat Group-1314,Code Signing,0.125,similarity,0.15,0.1
-Threat Group-1314,Network Service Discovery,0.125,similarity,0.15,0.1
-Threat Group-1314,OS Credential Dumping,0.125,similarity,0.15,0.1
-Threat Group-3390,Email Accounts,0.227,temporalcti,0.15,0.1
-Threat Group-3390,Financial Theft,0.225,temporalcti,0.15,0.1
-Threat Group-3390,Impersonation,0.225,temporalcti,0.15,0.1
-Threat Group-3390,Virtual Private Server,0.221,temporalcti,0.15,0.1
-Threat Group-3390,Web Services,0.22,temporalcti,0.15,0.1
-Thrip,Malicious File,0.268,similarity,0.15,0.1
-Thrip,Spearphishing Attachment,0.268,similarity,0.15,0.1
-Thrip,Exploitation for Client Execution,0.143,similarity,0.15,0.1
-Thrip,Visual Basic,0.143,similarity,0.15,0.1
-Thrip,Archive via Utility,0.125,similarity,0.15,0.1
-ToddyCat,Clear Windows Event Logs,0.514,similarity,0.15,0.1
-ToddyCat,File Deletion,0.514,similarity,0.15,0.1
-ToddyCat,System Network Configuration Discovery,0.514,similarity,0.15,0.1
-ToddyCat,Automated Collection,0.258,similarity,0.15,0.1
-ToddyCat,Browser Information Discovery,0.258,similarity,0.15,0.1
-Tonto Team,Visual Basic,0.25,similarity,0.15,0.1
-Tonto Team,Masquerading,0.238,similarity,0.15,0.1
-Tonto Team,Credentials from Web Browsers,0.235,similarity,0.15,0.1
-Tonto Team,Spearphishing via Service,0.235,similarity,0.15,0.1
-Transparent Tribe,Compression,0.357,similarity,0.15,0.1
-Tropic Trooper,Upload Malware,0.244,temporalcti,0.15,0.1
-Tropic Trooper,Impersonation,0.233,temporalcti,0.15,0.1
-Tropic Trooper,Exfiltration to Cloud Storage,0.232,temporalcti,0.15,0.1
-Tropic Trooper,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-Tropic Trooper,Virtual Private Server,0.228,temporalcti,0.15,0.1
-Turla,Upload Malware,0.245,temporalcti,0.15,0.1
-Turla,Email Accounts,0.232,temporalcti,0.15,0.1
-Turla,Exploit Public-Facing Application,0.23,temporalcti,0.15,0.1
-Turla,Domains,0.229,temporalcti,0.15,0.1
-Turla,Financial Theft,0.226,temporalcti,0.15,0.1
-UNC3886,Data Transfer Size Limits,0.323,similarity,0.15,0.1
-UNC3886,Remote System Discovery,0.323,similarity,0.15,0.1
-UNC3886,System Information Discovery,0.323,similarity,0.15,0.1
-UNC3886,Botnet,0.21,similarity,0.15,0.1
-UNC3886,Clear Windows Event Logs,0.167,similarity,0.15,0.1
-VOID MANTICORE,Masquerade Account Name,0.252,similarity,0.15,0.1
-VOID MANTICORE,Acquire Infrastructure,0.241,similarity,0.15,0.1
-VOID MANTICORE,Databases,0.241,similarity,0.15,0.1
-VOID MANTICORE,Masquerading,0.241,similarity,0.15,0.1
-VOID MANTICORE,Native API,0.241,similarity,0.15,0.1
-Velvet Ant,Domain Account,0.459,similarity,0.15,0.1
-Velvet Ant,Archive via Utility,0.326,similarity,0.15,0.1
-Velvet Ant,Domain Groups,0.326,similarity,0.15,0.1
-Velvet Ant,Exploit Public-Facing Application,0.326,similarity,0.15,0.1
-Velvet Ant,Windows Command Shell,0.326,similarity,0.15,0.1
-Volatile Cedar,Upload Malware,0.244,temporalcti,0.15,0.1
-Volatile Cedar,Domains,0.228,temporalcti,0.15,0.1
-Volatile Cedar,Email Accounts,0.227,temporalcti,0.15,0.1
-Volatile Cedar,Financial Theft,0.225,temporalcti,0.15,0.1
-Volatile Cedar,Impersonation,0.225,temporalcti,0.15,0.1
-Volt Typhoon,Upload Malware,0.247,temporalcti,0.15,0.1
-Volt Typhoon,Domains,0.231,temporalcti,0.15,0.1
-Volt Typhoon,Financial Theft,0.229,temporalcti,0.15,0.1
-Volt Typhoon,Email Accounts,0.227,temporalcti,0.15,0.1
-Volt Typhoon,Impersonation,0.225,temporalcti,0.15,0.1
-WIRTE,Local Account,0.309,temporalcti,0.15,0.1
-WIRTE,Hidden Window,0.288,temporalcti,0.15,0.1
-WIRTE,Remote Desktop Protocol,0.285,temporalcti,0.15,0.1
-WIRTE,System Service Discovery,0.284,temporalcti,0.15,0.1
-WIRTE,Exploit Public-Facing Application,0.278,temporalcti,0.15,0.1
-Water Galura,Phishing,0.25,similarity,0.15,0.1
-Water Galura,ARP Cache Poisoning,0.2,similarity,0.15,0.1
-Whitefly,Masquerading,0.267,similarity,0.15,0.1
-Whitefly,Malicious Link,0.214,similarity,0.15,0.1
-Whitefly,Domains,0.211,similarity,0.15,0.1
-Whitefly,Dynamic Data Exchange,0.211,similarity,0.15,0.1
-Whitefly,Dynamic Resolution,0.211,similarity,0.15,0.1
-Windigo,Encrypted/Encoded File,0.354,similarity,0.15,0.1
-Windigo,Malicious File,0.354,similarity,0.15,0.1
-Windigo,Registry Run Keys / Startup Folder,0.354,similarity,0.15,0.1
-Windigo,Web Protocols,0.354,similarity,0.15,0.1
-Windigo,Credentials from Web Browsers,0.317,similarity,0.15,0.1
-Windshift,Upload Malware,0.313,temporalcti,0.15,0.1
-Windshift,Email Accounts,0.299,temporalcti,0.15,0.1
-Windshift,Match Legitimate Resource Name or Location,0.281,temporalcti,0.15,0.1
-Windshift,Domains,0.279,temporalcti,0.15,0.1
-Windshift,File and Directory Discovery,0.271,temporalcti,0.15,0.1
-Winnti Group,Upload Malware,0.26,temporalcti,0.15,0.1
-Winnti Group,Email Accounts,0.245,temporalcti,0.15,0.1
-Winnti Group,Exploit Public-Facing Application,0.243,temporalcti,0.15,0.1
-Winnti Group,Web Services,0.231,temporalcti,0.15,0.1
-Winnti Group,Exfiltration to Cloud Storage,0.231,temporalcti,0.15,0.1
-Winter Vivern,Exfiltration to Cloud Storage,0.278,similarity,0.15,0.1
-Winter Vivern,Mshta,0.278,similarity,0.15,0.1
-Winter Vivern,Visual Basic,0.278,similarity,0.15,0.1
-Winter Vivern,Command Obfuscation,0.25,similarity,0.15,0.1
-Winter Vivern,Hide Infrastructure,0.25,similarity,0.15,0.1
-Wizard Spider,Deobfuscate/Decode Files or Information,0.309,temporalcti,0.15,0.1
-Wizard Spider,Domains,0.294,temporalcti,0.15,0.1
-Wizard Spider,Web Services,0.281,temporalcti,0.15,0.1
-Wizard Spider,Upload Malware,0.278,temporalcti,0.15,0.1
-Wizard Spider,Virtual Private Server,0.275,temporalcti,0.15,0.1
-ZIRCONIUM,Upload Malware,0.244,temporalcti,0.15,0.1
-ZIRCONIUM,Exploit Public-Facing Application,0.229,temporalcti,0.15,0.1
-ZIRCONIUM,Email Accounts,0.227,temporalcti,0.15,0.1
-ZIRCONIUM,Financial Theft,0.225,temporalcti,0.15,0.1
-ZIRCONIUM,Impersonation,0.225,temporalcti,0.15,0.1
-admin@338,Upload Malware,0.263,temporalcti,0.15,0.1
-admin@338,Exploit Public-Facing Application,0.251,temporalcti,0.15,0.1
-admin@338,Domains,0.248,temporalcti,0.15,0.1
-admin@338,Web Services,0.247,temporalcti,0.15,0.1
-admin@338,Email Accounts,0.247,temporalcti,0.15,0.1
-menuPass,Upload Malware,0.244,temporalcti,0.15,0.1
-menuPass,Exfiltration to Cloud Storage,0.229,temporalcti,0.15,0.1
-menuPass,Email Accounts,0.229,temporalcti,0.15,0.1
-menuPass,Financial Theft,0.228,temporalcti,0.15,0.1
-menuPass,Impersonation,0.228,temporalcti,0.15,0.1
+apt_group,predicted_technique,probability,method
+Indrik Spider,Exploit Public-Facing Application,0.247,markov
+Indrik Spider,Upload Malware,0.227,markov
+Indrik Spider,Domains,0.211,markov
+Indrik Spider,Scheduled Task,0.187,markov
+Indrik Spider,Deobfuscate/Decode Files or Information,0.18,markov
+LuminousMoth,Automated Collection,0.462,similarity
+LuminousMoth,PowerShell,0.462,similarity
+LuminousMoth,Spearphishing Attachment,0.462,similarity
+LuminousMoth,Local Storage Discovery,0.257,similarity
+LuminousMoth,Malicious File,0.257,similarity
+Medusa Group,Scheduled Task,0.363,markov
+Medusa Group,Deobfuscate/Decode Files or Information,0.323,markov
+Medusa Group,Match Legitimate Resource Name or Location,0.313,markov
+Medusa Group,Rundll32,0.304,markov
+Medusa Group,Domains,0.3,markov
+Wizard Spider,Domains,0.262,markov
+Wizard Spider,Match Legitimate Resource Name or Location,0.248,markov
+Wizard Spider,Exploit Public-Facing Application,0.227,markov
+Wizard Spider,Web Services,0.202,markov
+Wizard Spider,Upload Malware,0.195,markov
+FIN7,Disable or Modify Tools,0.156,markov
+FIN7,DLL,0.143,markov
+FIN7,Email Accounts,0.136,markov
+FIN7,Web Shell,0.131,markov
+FIN7,System Network Configuration Discovery,0.124,markov
+UNC3886,Match Legitimate Resource Name or Location,0.237,markov
+UNC3886,Spearphishing Link,0.206,markov
+UNC3886,Domains,0.195,markov
+UNC3886,Scheduled Task,0.19,markov
+UNC3886,Ingress Tool Transfer,0.175,markov
+WIRTE,Exploit Public-Facing Application,0.176,markov
+WIRTE,Scheduled Task,0.146,markov
+WIRTE,Disable or Modify Tools,0.14,markov
+WIRTE,Web Services,0.133,markov
+WIRTE,Windows Management Instrumentation,0.133,markov
+Star Blizzard,Match Legitimate Resource Name or Location,0.205,markov
+Star Blizzard,Exploit Public-Facing Application,0.182,markov
+Star Blizzard,Scheduled Task,0.173,markov
+Star Blizzard,Windows Management Instrumentation,0.148,markov
+Star Blizzard,Disable or Modify Tools,0.146,markov
+Dragonfly,Match Legitimate Resource Name or Location,0.193,markov
+Dragonfly,Upload Malware,0.141,markov
+Dragonfly,Disable or Modify Tools,0.137,markov
+Dragonfly,Web Services,0.136,markov
+Dragonfly,Windows Management Instrumentation,0.131,markov
+Equation,Match Legitimate Resource Name or Location,0.18,markov
+Equation,Exploit Public-Facing Application,0.165,markov
+Equation,Scheduled Task,0.16,markov
+Equation,Domains,0.16,markov
+Equation,Disable or Modify Tools,0.141,markov
+OilRig,Exploit Public-Facing Application,0.178,markov
+OilRig,Disable or Modify Tools,0.154,markov
+OilRig,Exfiltration to Cloud Storage,0.141,markov
+OilRig,Web Services,0.135,markov
+OilRig,DLL,0.129,markov
+Fox Kitten,Deobfuscate/Decode Files or Information,0.596,similarity
+Fox Kitten,Local Data Staging,0.596,similarity
+Fox Kitten,Network Share Discovery,0.596,similarity
+Fox Kitten,Visual Basic,0.596,similarity
+Fox Kitten,Web Protocols,0.596,similarity
+Aquatic Panda,Exploit Public-Facing Application,0.261,markov
+Aquatic Panda,Web Protocols,0.229,markov
+Aquatic Panda,File and Directory Discovery,0.224,markov
+Aquatic Panda,Deobfuscate/Decode Files or Information,0.215,markov
+Aquatic Panda,Domains,0.208,markov
+Daggerfly,Match Legitimate Resource Name or Location,0.206,markov
+Daggerfly,Exploit Public-Facing Application,0.198,markov
+Daggerfly,Domains,0.181,markov
+Daggerfly,Disable or Modify Tools,0.167,markov
+Daggerfly,Exfiltration to Cloud Storage,0.155,markov
+TeamTNT,Scheduled Task,0.188,markov
+TeamTNT,Exploit Public-Facing Application,0.182,markov
+TeamTNT,Email Accounts,0.169,markov
+TeamTNT,Windows Management Instrumentation,0.165,markov
+TeamTNT,Modify Registry,0.164,markov
+Inception,Match Legitimate Resource Name or Location,0.183,markov
+Inception,Domains,0.17,markov
+Inception,Exploit Public-Facing Application,0.167,markov
+Inception,Scheduled Task,0.154,markov
+Inception,Disable or Modify Tools,0.144,markov
+BlackTech,Match Legitimate Resource Name or Location,0.17,markov
+BlackTech,Domains,0.162,markov
+BlackTech,Scheduled Task,0.136,markov
+BlackTech,Upload Malware,0.132,markov
+BlackTech,Web Services,0.13,markov
+APT42,Exploit Public-Facing Application,0.165,markov
+APT42,Disable or Modify Tools,0.129,markov
+APT42,Web Services,0.127,markov
+APT42,Web Shell,0.125,markov
+APT42,Exfiltration to Cloud Storage,0.123,markov
+Malteiro,Match Legitimate Resource Name or Location,0.181,markov
+Malteiro,Exploit Public-Facing Application,0.165,markov
+Malteiro,Domains,0.163,markov
+Malteiro,Scheduled Task,0.143,markov
+Malteiro,Upload Malware,0.137,markov
+Earth Lusca,Internal Spearphishing,0.6,similarity
+Earth Lusca,Network Topology,0.342,similarity
+Earth Lusca,Non-Standard Port,0.342,similarity
+Earth Lusca,Botnet,0.259,similarity
+Earth Lusca,Cloud Accounts,0.259,similarity
+Kimsuky,DLL,0.12,markov
+Kimsuky,Windows Management Instrumentation,0.119,markov
+Kimsuky,Virtual Private Server,0.111,markov
+Kimsuky,Domain Account,0.109,markov
+Kimsuky,Proxy,0.101,markov
+Play,System Owner/User Discovery,0.578,similarity
+Play,Data from Local System,0.552,similarity
+Play,Windows Management Instrumentation,0.552,similarity
+Play,Account Discovery,0.295,similarity
+Play,Clear Command History,0.295,similarity
+Sandworm Team,Exfiltration to Cloud Storage,0.139,markov
+Sandworm Team,Disable or Modify Tools,0.134,markov
+Sandworm Team,Web Services,0.132,markov
+Sandworm Team,Virtual Private Server,0.124,markov
+Sandworm Team,DLL,0.122,markov
+Turla,Exploit Public-Facing Application,0.168,markov
+Turla,Domains,0.161,markov
+Turla,Scheduled Task,0.138,markov
+Turla,Upload Malware,0.131,markov
+Turla,Email Accounts,0.126,markov
+Ember Bear,Ingress Tool Transfer,0.377,markov
+Ember Bear,Upload Malware,0.29,markov
+Ember Bear,Domains,0.289,markov
+Ember Bear,Valid Accounts,0.265,markov
+Ember Bear,Web Services,0.261,markov
+Silence,Domains,0.19,markov
+Silence,Exploit Public-Facing Application,0.18,markov
+Silence,Disable or Modify Tools,0.165,markov
+Silence,Exfiltration to Cloud Storage,0.163,markov
+Silence,Upload Malware,0.155,markov
+Patchwork,Domains,0.185,markov
+Patchwork,Exploit Public-Facing Application,0.17,markov
+Patchwork,Web Shell,0.148,markov
+Patchwork,Upload Malware,0.133,markov
+Patchwork,Disable or Modify Tools,0.133,markov
+APT28,Scheduled Task,0.139,markov
+APT28,Upload Malware,0.135,markov
+APT28,Disable or Modify Tools,0.133,markov
+APT28,Exfiltration to Cloud Storage,0.125,markov
+APT28,Windows Management Instrumentation,0.124,markov
+Cinnamon Tempest,Disable or Modify Tools,0.272,markov
+Cinnamon Tempest,Match Legitimate Resource Name or Location,0.249,markov
+Cinnamon Tempest,System Information Discovery,0.232,markov
+Cinnamon Tempest,Domains,0.228,markov
+Cinnamon Tempest,Scheduled Task,0.227,markov
+HEXANE,Web Shell,0.316,markov
+HEXANE,Unix Shell,0.264,markov
+HEXANE,Exploitation for Client Execution,0.215,markov
+HEXANE,Exploit Public-Facing Application,0.185,markov
+HEXANE,Match Legitimate Resource Name or Location,0.175,markov
+Darkhotel,Exploit Public-Facing Application,0.185,markov
+Darkhotel,Domains,0.185,markov
+Darkhotel,Scheduled Task,0.18,markov
+Darkhotel,Disable or Modify Tools,0.162,markov
+Darkhotel,DLL,0.154,markov
+Ke3chang,Domains,0.16,markov
+Ke3chang,Masquerading,0.145,markov
+Ke3chang,Scheduled Task,0.136,markov
+Ke3chang,Acquire Infrastructure,0.134,markov
+Ke3chang,Steal Web Session Cookie,0.134,markov
+Volt Typhoon,Embedded Payloads,0.61,markov
+Volt Typhoon,Domains,0.423,markov
+Volt Typhoon,Disable or Modify Tools,0.41,markov
+Volt Typhoon,System Information Discovery,0.41,markov
+Volt Typhoon,Scheduled Task,0.378,markov
+Magic Hound,Upload Malware,0.155,markov
+Magic Hound,Exfiltration to Cloud Storage,0.136,markov
+Magic Hound,Deobfuscate/Decode Files or Information,0.134,markov
+Magic Hound,DLL,0.13,markov
+Magic Hound,Domain Account,0.127,markov
+Cobalt Group,Exploit Public-Facing Application,0.175,markov
+Cobalt Group,Domains,0.169,markov
+Cobalt Group,Match Legitimate Resource Name or Location,0.168,markov
+Cobalt Group,Upload Malware,0.13,markov
+Cobalt Group,Disable or Modify Tools,0.129,markov
+HAFNIUM,Masquerading,0.242,markov
+HAFNIUM,Match Legitimate Resource Name or Location,0.241,markov
+HAFNIUM,Domains,0.234,markov
+HAFNIUM,Steal Web Session Cookie,0.228,markov
+HAFNIUM,Acquire Infrastructure,0.22,markov
+TA505,Match Legitimate Resource Name or Location,0.195,markov
+TA505,Exploit Public-Facing Application,0.181,markov
+TA505,Scheduled Task,0.164,markov
+TA505,Email Accounts,0.149,markov
+TA505,Exfiltration to Cloud Storage,0.149,markov
+APT39,Indicator Removal from Tools,0.292,markov
+APT39,Domains,0.227,markov
+APT39,Upload Malware,0.181,markov
+APT39,System Information Discovery,0.174,markov
+APT39,Disable or Modify Tools,0.168,markov
+MuddyWater,Upload Malware,0.147,markov
+MuddyWater,Email Accounts,0.128,markov
+MuddyWater,Web Shell,0.125,markov
+MuddyWater,Social Media Accounts,0.115,markov
+MuddyWater,Virtual Private Server,0.113,markov
+APT38,Web Portal Capture,0.291,markov
+APT38,Match Legitimate Resource Name or Location,0.187,markov
+APT38,Exploit Public-Facing Application,0.181,markov
+APT38,Upload Malware,0.176,markov
+APT38,Web Services,0.141,markov
+Transparent Tribe,Exploit Public-Facing Application,0.181,markov
+Transparent Tribe,Scheduled Task,0.157,markov
+Transparent Tribe,Upload Malware,0.142,markov
+Transparent Tribe,Web Shell,0.135,markov
+Transparent Tribe,Web Services,0.134,markov
+Lazarus Group,Exploit Public-Facing Application,0.165,markov
+Lazarus Group,Upload Malware,0.13,markov
+Lazarus Group,Web Shell,0.125,markov
+Lazarus Group,Exfiltration to Cloud Storage,0.123,markov
+Lazarus Group,Archive via Utility,0.115,markov
+BRONZE BUTLER,Exploit Public-Facing Application,0.215,markov
+BRONZE BUTLER,External Remote Services,0.194,markov
+BRONZE BUTLER,Windows Management Instrumentation,0.194,markov
+BRONZE BUTLER,Email Accounts,0.194,markov
+BRONZE BUTLER,Domains,0.194,markov
+APT5,Domains,0.16,markov
+APT5,Masquerading,0.145,markov
+APT5,Scheduled Task,0.136,markov
+APT5,Acquire Infrastructure,0.134,markov
+APT5,Steal Web Session Cookie,0.134,markov
+BackdoorDiplomacy,Remote System Discovery,0.368,similarity
+BackdoorDiplomacy,Scheduled Task,0.368,similarity
+BackdoorDiplomacy,Windows Management Instrumentation,0.368,similarity
+BackdoorDiplomacy,Wordlist Scanning,0.2,similarity
+BackdoorDiplomacy,Archive via Utility,0.194,similarity
+Leviathan,Match Legitimate Resource Name or Location,0.175,markov
+Leviathan,Scheduled Task,0.138,markov
+Leviathan,Disable or Modify Tools,0.136,markov
+Leviathan,Upload Malware,0.131,markov
+Leviathan,Web Services,0.131,markov
+Akira,Exploit Public-Facing Application,0.239,markov
+Akira,Ingress Tool Transfer,0.188,markov
+Akira,Domains,0.18,markov
+Akira,Scheduled Task,0.173,markov
+Akira,System Owner/User Discovery,0.164,markov
+Mustang Panda,Exploit Public-Facing Application,0.174,markov
+Mustang Panda,External Proxy,0.164,markov
+Mustang Panda,Drive-by Compromise,0.141,markov
+Mustang Panda,Disable or Modify Tools,0.131,markov
+Mustang Panda,Social Media Accounts,0.113,markov
+LAPSUS$,Account Manipulation,0.365,similarity
+LAPSUS$,Domains,0.365,similarity
+LAPSUS$,Exfiltration Over C2 Channel,0.365,similarity
+LAPSUS$,Ingress Tool Transfer,0.365,similarity
+LAPSUS$,Inhibit System Recovery,0.365,similarity
+Chimera,Deobfuscate/Decode Files or Information,0.487,markov
+Chimera,Domains,0.44,markov
+Chimera,Spearphishing Link,0.416,markov
+Chimera,Exploit Public-Facing Application,0.407,markov
+Chimera,Disable or Modify Tools,0.376,markov
+TA2541,Exploit Public-Facing Application,0.201,markov
+TA2541,Email Accounts,0.189,markov
+TA2541,Exfiltration to Cloud Storage,0.17,markov
+TA2541,File and Directory Discovery,0.168,markov
+TA2541,DLL,0.167,markov
+BITTER,Match Legitimate Resource Name or Location,0.19,markov
+BITTER,Exploit Public-Facing Application,0.181,markov
+BITTER,Disable or Modify Tools,0.146,markov
+BITTER,Web Services,0.143,markov
+BITTER,DLL,0.135,markov
+RTM,Match Legitimate Resource Name or Location,0.215,markov
+RTM,Domains,0.195,markov
+RTM,Exploit Public-Facing Application,0.191,markov
+RTM,Scheduled Task,0.168,markov
+RTM,System Information Discovery,0.152,markov
+menuPass,Disable or Modify Tools,0.134,markov
+menuPass,Upload Malware,0.134,markov
+menuPass,Web Services,0.129,markov
+menuPass,Web Shell,0.129,markov
+menuPass,Exfiltration to Cloud Storage,0.129,markov
+Tropic Trooper,Spearphishing Link,0.399,markov
+Tropic Trooper,Windows Management Instrumentation,0.221,markov
+Tropic Trooper,Exploit Public-Facing Application,0.211,markov
+Tropic Trooper,Domains,0.192,markov
+Tropic Trooper,Disable or Modify Tools,0.179,markov
+Mustard Tempest,Spearphishing Attachment,0.475,similarity
+Mustard Tempest,Email Accounts,0.24,similarity
+Mustard Tempest,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,0.24,similarity
+Mustard Tempest,Exfiltration Over C2 Channel,0.24,similarity
+Mustard Tempest,System Time Discovery,0.24,similarity
+APT19,Match Legitimate Resource Name or Location,0.233,markov
+APT19,Exploit Public-Facing Application,0.198,markov
+APT19,Domains,0.19,markov
+APT19,Scheduled Task,0.188,markov
+APT19,Windows Command Shell,0.176,markov
+Moses Staff,Wordlist Scanning,0.25,similarity
+Moses Staff,Code Signing Certificates,0.174,similarity
+Moses Staff,Drive-by Compromise,0.174,similarity
+Moses Staff,Malicious Link,0.174,similarity
+Moses Staff,Scheduled Task,0.174,similarity
+Stealth Falcon,Mshta,0.233,similarity
+Stealth Falcon,Python,0.216,similarity
+Stealth Falcon,Command Obfuscation,0.2,similarity
+Stealth Falcon,Encrypted/Encoded File,0.2,similarity
+Stealth Falcon,Hidden Window,0.2,similarity
+MirrorFace,Match Legitimate Resource Name or Location,0.176,markov
+MirrorFace,Domains,0.163,markov
+MirrorFace,Scheduled Task,0.148,markov
+MirrorFace,Upload Malware,0.137,markov
+MirrorFace,Web Services,0.132,markov
+DarkVishnya,Bidirectional Communication,0.133,similarity
+DarkVishnya,Command Obfuscation,0.125,similarity
+DarkVishnya,Screen Capture,0.125,similarity
+DarkVishnya,Archive via Utility,0.107,similarity
+DarkVishnya,Automated Collection,0.107,similarity
+APT37,Match Legitimate Resource Name or Location,0.184,markov
+APT37,Exploit Public-Facing Application,0.176,markov
+APT37,Domains,0.164,markov
+APT37,Web Services,0.135,markov
+APT37,Upload Malware,0.134,markov
+VOID MANTICORE,Additional Local or Domain Groups,0.252,similarity
+VOID MANTICORE,Clear Command History,0.252,similarity
+VOID MANTICORE,Disable or Modify Tools,0.252,similarity
+VOID MANTICORE,Email Account,0.252,similarity
+VOID MANTICORE,Modify Registry,0.252,similarity
+Threat Group-1314,Valid Accounts,0.283,similarity
+Threat Group-1314,Web Protocols,0.2,similarity
+Threat Group-1314,DLL,0.158,similarity
+Threat Group-1314,Deobfuscate/Decode Files or Information,0.158,similarity
+Threat Group-1314,Exfiltration to Cloud Storage,0.158,similarity
+APT41,Domains,0.166,markov
+APT41,Upload Malware,0.135,markov
+APT41,Email Accounts,0.128,markov
+APT41,Web Services,0.127,markov
+APT41,Exfiltration to Cloud Storage,0.125,markov
+Storm-1811,Exfiltration Over C2 Channel,0.25,similarity
+Storm-1811,Local Email Collection,0.25,similarity
+Storm-1811,System Checks,0.25,similarity
+Storm-1811,Upload Malware,0.25,similarity
+Storm-1811,Clear Command History,0.21,similarity
+PLATINUM,Match Legitimate Resource Name or Location,0.184,markov
+PLATINUM,Domains,0.168,markov
+PLATINUM,Exploit Public-Facing Application,0.165,markov
+PLATINUM,Scheduled Task,0.144,markov
+PLATINUM,Email Accounts,0.14,markov
+FIN10,Code Signing,0.233,similarity
+FIN10,Command Obfuscation,0.233,similarity
+FIN10,JavaScript,0.233,similarity
+FIN10,Visual Basic,0.233,similarity
+FIN10,External Remote Services,0.222,similarity
+INC Ransom,Symmetric Cryptography,0.617,markov
+INC Ransom,Domains,0.185,markov
+INC Ransom,Exfiltration to Cloud Storage,0.163,markov
+INC Ransom,Scheduled Task,0.153,markov
+INC Ransom,Web Shell,0.149,markov
+Winnti Group,Email Accounts,0.2,similarity
+Winnti Group,Malicious File,0.2,similarity
+Winnti Group,Spearphishing Attachment,0.2,similarity
+Winnti Group,Web Services,0.2,similarity
+Winnti Group,Msiexec,0.158,similarity
+FIN8,Exploit Public-Facing Application,0.184,markov
+FIN8,Match Legitimate Resource Name or Location,0.179,markov
+FIN8,Domains,0.171,markov
+FIN8,Disable or Modify Tools,0.154,markov
+FIN8,Upload Malware,0.143,markov
+Rocke,Masquerade Task or Service,0.412,markov
+Rocke,Data from Local System,0.406,markov
+Rocke,Local Data Staging,0.292,markov
+Rocke,Domains,0.281,markov
+Rocke,File and Directory Discovery,0.268,markov
+RedEcho,Dynamic Data Exchange,0.176,similarity
+RedEcho,Masquerade Task or Service,0.176,similarity
+RedEcho,Scheduled Task,0.176,similarity
+RedEcho,SMB/Windows Admin Shares,0.167,similarity
+RedEcho,File Transfer Protocols,0.125,similarity
+Saint Bear,Domains,0.176,markov
+Saint Bear,Match Legitimate Resource Name or Location,0.173,markov
+Saint Bear,Exploit Public-Facing Application,0.171,markov
+Saint Bear,Scheduled Task,0.142,markov
+Saint Bear,Email Accounts,0.134,markov
+Scattered Spider,Query Public AI Services,0.615,markov
+Scattered Spider,Deobfuscate/Decode Files or Information,0.316,markov
+Scattered Spider,Match Legitimate Resource Name or Location,0.312,markov
+Scattered Spider,Upload Malware,0.279,markov
+Scattered Spider,Exploit Public-Facing Application,0.267,markov
+CURIUM,Match Legitimate Resource Name or Location,0.259,markov
+CURIUM,Scheduled Task,0.228,markov
+CURIUM,Exploit Public-Facing Application,0.207,markov
+CURIUM,Ingress Tool Transfer,0.184,markov
+CURIUM,Disable or Modify Tools,0.181,markov
+Windigo,Exploit Public-Facing Application,0.192,markov
+Windigo,Match Legitimate Resource Name or Location,0.192,markov
+Windigo,Domains,0.178,markov
+Windigo,Scheduled Task,0.155,markov
+Windigo,Disable or Modify Tools,0.152,markov
+Blue Mockingbird,Domain Accounts,0.475,similarity
+Blue Mockingbird,System Owner/User Discovery,0.473,similarity
+Blue Mockingbird,Account Discovery,0.256,similarity
+Blue Mockingbird,Clear Command History,0.256,similarity
+Blue Mockingbird,Clear Windows Event Logs,0.256,similarity
+RedCurl,Embedded Payloads,0.294,markov
+RedCurl,Exploit Public-Facing Application,0.175,markov
+RedCurl,Domains,0.165,markov
+RedCurl,Upload Malware,0.134,markov
+RedCurl,Disable or Modify Tools,0.134,markov
+FIN4,Compression,0.286,similarity
+FIN4,Encrypted/Encoded File,0.286,similarity
+FIN4,Match Legitimate Resource Name or Location,0.278,similarity
+FIN4,Msiexec,0.278,similarity
+FIN4,Scheduled Task,0.278,similarity
+APT32,Exploit Public-Facing Application,0.165,markov
+APT32,Disable or Modify Tools,0.141,markov
+APT32,Email Accounts,0.133,markov
+APT32,Exfiltration to Cloud Storage,0.132,markov
+APT32,Archive via Utility,0.115,markov
+ToddyCat,Ingress Tool Transfer,0.268,markov
+ToddyCat,Spearphishing Link,0.26,markov
+ToddyCat,Domains,0.258,markov
+ToddyCat,Web Protocols,0.256,markov
+ToddyCat,Disable or Modify Tools,0.237,markov
+Contagious Interview,Match Legitimate Resource Name or Location,0.376,markov
+Contagious Interview,Ingress Tool Transfer,0.359,markov
+Contagious Interview,Local Data Staging,0.247,markov
+Contagious Interview,Web Shell,0.241,markov
+Contagious Interview,Scheduled Task,0.237,markov
+Gorgon Group,Scheduled Task,0.564,similarity
+Gorgon Group,Masquerading,0.375,similarity
+Gorgon Group,Msiexec,0.292,similarity
+Gorgon Group,Code Signing,0.273,similarity
+Gorgon Group,Command Obfuscation,0.273,similarity
+Sidewinder,Windows Management Instrumentation,0.295,markov
+Sidewinder,Domains,0.237,markov
+Sidewinder,Scheduled Task,0.223,markov
+Sidewinder,Exploit Public-Facing Application,0.22,markov
+Sidewinder,Botnet,0.199,markov
+Higaisa,File and Directory Discovery,0.602,similarity
+Higaisa,PowerShell,0.565,similarity
+Higaisa,Automated Collection,0.302,similarity
+Higaisa,Automated Exfiltration,0.302,similarity
+Higaisa,Local Data Staging,0.302,similarity
+Windshift,Match Legitimate Resource Name or Location,0.26,markov
+Windshift,Domains,0.207,markov
+Windshift,Exploit Public-Facing Application,0.202,markov
+Windshift,Scheduled Task,0.198,markov
+Windshift,PowerShell,0.195,markov
+Confucius,Match Legitimate Resource Name or Location,0.263,markov
+Confucius,Windows Management Instrumentation,0.252,markov
+Confucius,Exploit Public-Facing Application,0.229,markov
+Confucius,Domains,0.221,markov
+Confucius,Data from Local System,0.209,markov
+BlackByte,Domains,0.193,markov
+BlackByte,Match Legitimate Resource Name or Location,0.176,markov
+BlackByte,DLL,0.15,markov
+BlackByte,Email Accounts,0.148,markov
+BlackByte,Exfiltration to Cloud Storage,0.139,markov
+Threat Group-3390,Match Legitimate Resource Name or Location,0.172,markov
+Threat Group-3390,Scheduled Task,0.146,markov
+Threat Group-3390,Web Services,0.132,markov
+Threat Group-3390,Disable or Modify Tools,0.132,markov
+Threat Group-3390,Email Accounts,0.131,markov
+Salt Typhoon,Boot or Logon Initialization Scripts,0.091,similarity
+Salt Typhoon,Compile After Delivery,0.091,similarity
+Salt Typhoon,Dead Drop Resolver,0.091,similarity
+Salt Typhoon,Dynamic Linker Hijacking,0.091,similarity
+Salt Typhoon,File Deletion,0.091,similarity
+Tonto Team,Match Legitimate Resource Name or Location,0.2,markov
+Tonto Team,Exploit Public-Facing Application,0.181,markov
+Tonto Team,Domains,0.176,markov
+Tonto Team,Scheduled Task,0.168,markov
+Tonto Team,Windows Management Instrumentation,0.15,markov
+Gamaredon Group,Exploit Public-Facing Application,0.183,markov
+Gamaredon Group,Web Shell,0.171,markov
+Gamaredon Group,Domain Account,0.163,markov
+Gamaredon Group,Exfiltration to Cloud Storage,0.16,markov
+Gamaredon Group,Email Accounts,0.144,markov
+Sea Turtle,Upload Malware,0.287,markov
+Sea Turtle,Scheduled Task,0.27,markov
+Sea Turtle,Windows Management Instrumentation,0.238,markov
+Sea Turtle,Python,0.225,markov
+Sea Turtle,Disable or Modify Tools,0.217,markov
+Rancor,Match Legitimate Resource Name or Location,0.179,markov
+Rancor,Exploit Public-Facing Application,0.177,markov
+Rancor,Domains,0.171,markov
+Rancor,Web Services,0.138,markov
+Rancor,Web Shell,0.136,markov
+TA551,Exploit Public-Facing Application,0.245,markov
+TA551,Match Legitimate Resource Name or Location,0.228,markov
+TA551,Scheduled Task,0.2,markov
+TA551,Windows Management Instrumentation,0.194,markov
+TA551,Domains,0.193,markov
+FIN13,Clear Command History,0.315,similarity
+FIN13,Code Signing,0.315,similarity
+FIN13,Boot or Logon Initialization Scripts,0.31,similarity
+FIN13,Group Policy Modification,0.31,similarity
+FIN13,Impersonation,0.31,similarity
+Moonstone Sleet,Process Discovery,0.263,similarity
+Moonstone Sleet,Security Software Discovery,0.263,similarity
+Moonstone Sleet,Software Discovery,0.263,similarity
+Moonstone Sleet,Visual Basic,0.263,similarity
+Moonstone Sleet,Windows Management Instrumentation,0.263,similarity
+Axiom,Web Shell,0.21,markov
+Axiom,Match Legitimate Resource Name or Location,0.175,markov
+Axiom,Domains,0.172,markov
+Axiom,Unix Shell,0.16,markov
+Axiom,Upload Malware,0.149,markov
+Dark Caracal,External Remote Services,0.263,similarity
+Dark Caracal,Valid Accounts,0.263,similarity
+Dark Caracal,Exploitation for Client Execution,0.235,similarity
+Dark Caracal,Ingress Tool Transfer,0.235,similarity
+Dark Caracal,Malicious Link,0.235,similarity
+FIN6,Upload Malware,0.328,markov
+FIN6,Ingress Tool Transfer,0.274,markov
+FIN6,Match Legitimate Resource Name or Location,0.258,markov
+FIN6,Domains,0.245,markov
+FIN6,Exfiltration to Cloud Storage,0.236,markov
+Elderwood,Compression,0.5,similarity
+Elderwood,Process Discovery,0.333,similarity
+Elderwood,Steganography,0.333,similarity
+Elderwood,System Network Connections Discovery,0.333,similarity
+APT12,Match Legitimate Resource Name or Location,0.175,markov
+APT12,Exploit Public-Facing Application,0.172,markov
+APT12,Domains,0.16,markov
+APT12,Scheduled Task,0.136,markov
+APT12,Disable or Modify Tools,0.136,markov
+APT3,Match Legitimate Resource Name or Location,0.168,markov
+APT3,Exploit Public-Facing Application,0.165,markov
+APT3,Domains,0.16,markov
+APT3,Web Shell,0.131,markov
+APT3,Upload Malware,0.13,markov
+APT29,Domains,0.163,markov
+APT29,Upload Malware,0.13,markov
+APT29,Disable or Modify Tools,0.129,markov
+APT29,DLL,0.124,markov
+APT29,Exfiltration to Cloud Storage,0.123,markov
+Metador,External Remote Services,0.357,similarity
+Metador,Valid Accounts,0.357,similarity
+Metador,Dynamic Data Exchange,0.222,similarity
+Metador,Masquerade Task or Service,0.222,similarity
+Metador,Scheduled Task,0.222,similarity
+Velvet Ant,Domain Account,0.326,similarity
+Velvet Ant,Exploit Public-Facing Application,0.179,similarity
+Velvet Ant,File Deletion,0.179,similarity
+Velvet Ant,Network Service Discovery,0.179,similarity
+Velvet Ant,Phishing,0.179,similarity
+Molerats,Domains,0.177,markov
+Molerats,Match Legitimate Resource Name or Location,0.173,markov
+Molerats,Exploit Public-Facing Application,0.167,markov
+Molerats,Upload Malware,0.147,markov
+Molerats,Disable or Modify Tools,0.147,markov
+ZIRCONIUM,Exploit Public-Facing Application,0.185,markov
+ZIRCONIUM,Match Legitimate Resource Name or Location,0.178,markov
+ZIRCONIUM,Scheduled Task,0.136,markov
+ZIRCONIUM,Web Shell,0.135,markov
+ZIRCONIUM,Email Accounts,0.133,markov
+Storm-0501,Symmetric Cryptography,0.607,markov
+Storm-0501,Ingress Tool Transfer,0.294,markov
+Storm-0501,Domains,0.284,markov
+Storm-0501,Valid Accounts,0.281,markov
+Storm-0501,Disable or Modify Tools,0.277,markov
+Leafminer,Malicious File,0.325,similarity
+Leafminer,Spearphishing Attachment,0.325,similarity
+Leafminer,Masquerade Task or Service,0.289,similarity
+Leafminer,Web Service,0.289,similarity
+Leafminer,Windows Command Shell,0.289,similarity
+Sowbug,Exploitation for Client Execution,0.414,similarity
+Sowbug,Local Account,0.235,similarity
+Sowbug,Local Groups,0.235,similarity
+Sowbug,Malicious File,0.235,similarity
+Sowbug,Spearphishing Attachment,0.235,similarity
+Mofang,Drive-by Compromise,0.5,similarity
+Mofang,Exploitation for Client Execution,0.5,similarity
+Mofang,Ingress Tool Transfer,0.5,similarity
+Mofang,Software Packing,0.5,similarity
+Machete,Domains,0.214,markov
+Machete,Disable or Modify Tools,0.195,markov
+Machete,Deobfuscate/Decode Files or Information,0.189,markov
+Machete,Exploit Public-Facing Application,0.181,markov
+Machete,Upload Malware,0.181,markov
+FIN5,Match Legitimate Resource Name or Location,0.226,markov
+FIN5,Exploit Public-Facing Application,0.198,markov
+FIN5,Domains,0.195,markov
+FIN5,Scheduled Task,0.174,markov
+FIN5,Windows Management Instrumentation,0.166,markov
+Winter Vivern,Windows Management Instrumentation,0.326,markov
+Winter Vivern,Match Legitimate Resource Name or Location,0.268,markov
+Winter Vivern,Disable or Modify Tools,0.222,markov
+Winter Vivern,Spearphishing Link,0.221,markov
+Winter Vivern,Modify Registry,0.212,markov
+SideCopy,PowerShell,0.666,similarity
+SideCopy,Local Data Staging,0.634,similarity
+SideCopy,Automated Collection,0.344,similarity
+SideCopy,Automated Exfiltration,0.344,similarity
+SideCopy,File and Directory Discovery,0.344,similarity
+Suckfly,Archive via Utility,0.167,similarity
+Suckfly,Data from Network Shared Drive,0.167,similarity
+Suckfly,File and Directory Discovery,0.167,similarity
+Suckfly,Keylogging,0.167,similarity
+Suckfly,Match Legitimate Resource Name or Location,0.167,similarity
+APT-C-36,Steal Web Session Cookie,0.32,markov
+APT-C-36,Acquire Infrastructure,0.318,markov
+APT-C-36,Web Shell,0.229,markov
+APT-C-36,Masquerading,0.224,markov
+APT-C-36,Exploit Public-Facing Application,0.21,markov
+GOLD SOUTHFIELD,Match Legitimate Resource Name or Location,0.196,markov
+GOLD SOUTHFIELD,Domains,0.165,markov
+GOLD SOUTHFIELD,Scheduled Task,0.163,markov
+GOLD SOUTHFIELD,Disable or Modify Tools,0.155,markov
+GOLD SOUTHFIELD,Exfiltration to Cloud Storage,0.144,markov
+GALLIUM,Clear Command History,0.339,similarity
+GALLIUM,Password Cracking,0.327,similarity
+GALLIUM,Account Discovery,0.286,similarity
+GALLIUM,Additional Local or Domain Groups,0.286,similarity
+GALLIUM,Credentials In Files,0.286,similarity
+Volatile Cedar,Impersonation,0.285,markov
+Volatile Cedar,Boot or Logon Initialization Scripts,0.246,markov
+Volatile Cedar,Group Policy Modification,0.242,markov
+Volatile Cedar,Match Legitimate Resource Name or Location,0.176,markov
+Volatile Cedar,Domains,0.162,markov
+Evilnum,Email Accounts,0.214,similarity
+Evilnum,Embedded Payloads,0.214,similarity
+Evilnum,Windows Command Shell,0.214,similarity
+Evilnum,Drive-by Compromise,0.176,similarity
+Evilnum,Encrypted/Encoded File,0.176,similarity
+APT33,Match Legitimate Resource Name or Location,0.192,markov
+APT33,Exploit Public-Facing Application,0.175,markov
+APT33,Domains,0.174,markov
+APT33,Web Services,0.148,markov
+APT33,Disable or Modify Tools,0.137,markov
+Whitefly,Masquerading,0.267,similarity
+Whitefly,Drive-by Compromise,0.214,similarity
+Whitefly,Exploitation for Client Execution,0.214,similarity
+Whitefly,Malicious Link,0.214,similarity
+Whitefly,Software Packing,0.214,similarity
+Silent Librarian,Match Legitimate Resource Name or Location,0.168,markov
+Silent Librarian,Exploit Public-Facing Application,0.165,markov
+Silent Librarian,Scheduled Task,0.136,markov
+Silent Librarian,Upload Malware,0.13,markov
+Silent Librarian,Disable or Modify Tools,0.129,markov
+admin@338,Ingress Tool Transfer,0.286,similarity
+admin@338,Symmetric Cryptography,0.286,similarity
+admin@338,Domains,0.28,similarity
+admin@338,Email Accounts,0.28,similarity
+admin@338,Remote Email Collection,0.28,similarity
+APT18,Match Legitimate Resource Name or Location,0.174,markov
+APT18,Exploit Public-Facing Application,0.173,markov
+APT18,Domains,0.163,markov
+APT18,Scheduled Task,0.139,markov
+APT18,Upload Malware,0.134,markov
+Aoqin Dragon,Spearphishing Attachment,0.503,similarity
+Aoqin Dragon,File Deletion,0.273,similarity
+Aoqin Dragon,Security Software Discovery,0.273,similarity
+Aoqin Dragon,System Time Discovery,0.273,similarity
+Aoqin Dragon,Drive-by Compromise,0.231,similarity
+Cleaver,Exploit Public-Facing Application,0.172,markov
+Cleaver,Match Legitimate Resource Name or Location,0.171,markov
+Cleaver,Domains,0.169,markov
+Cleaver,Scheduled Task,0.139,markov
+Cleaver,Disable or Modify Tools,0.135,markov
+Orangeworm,Domain Accounts,0.2,similarity
+Orangeworm,File Transfer Protocols,0.2,similarity
+Orangeworm,Financial Theft,0.2,similarity
+Orangeworm,Mail Protocols,0.2,similarity
+Orangeworm,Software Deployment Tools,0.2,similarity
+Ajax Security Team,Match Legitimate Resource Name or Location,0.194,markov
+Ajax Security Team,Scheduled Task,0.186,markov
+Ajax Security Team,Exploit Public-Facing Application,0.184,markov
+Ajax Security Team,Domains,0.174,markov
+Ajax Security Team,PowerShell,0.155,markov
+Deep Panda,Match Legitimate Resource Name or Location,0.168,markov
+Deep Panda,Exploit Public-Facing Application,0.165,markov
+Deep Panda,Scheduled Task,0.163,markov
+Deep Panda,Domains,0.16,markov
+Deep Panda,Spearphishing Link,0.156,markov
+Lotus Blossom,Spearphishing Link,0.262,markov
+Lotus Blossom,Match Legitimate Resource Name or Location,0.244,markov
+Lotus Blossom,Domains,0.234,markov
+Lotus Blossom,Exploit Public-Facing Application,0.232,markov
+Lotus Blossom,Ingress Tool Transfer,0.222,markov
+Naikon,Exploit Public-Facing Application,0.197,markov
+Naikon,Disable or Modify Tools,0.19,markov
+Naikon,Domains,0.182,markov
+Naikon,System Information Discovery,0.166,markov
+Naikon,Web Services,0.164,markov
+The White Company,Bidirectional Communication,0.333,similarity
+The White Company,DNS Calculation,0.333,similarity
+The White Company,Drive-by Compromise,0.333,similarity
+The White Company,Encrypted/Encoded File,0.333,similarity
+The White Company,Ingress Tool Transfer,0.333,similarity
+Poseidon Group,Spearphishing Attachment,0.467,similarity
+Poseidon Group,File and Directory Discovery,0.429,similarity
+Poseidon Group,Windows Command Shell,0.429,similarity
+Poseidon Group,Exploitation for Client Execution,0.25,similarity
+Poseidon Group,Local Groups,0.25,similarity
+Agrius,Match Legitimate Resource Name or Location,0.264,markov
+Agrius,Ingress Tool Transfer,0.233,markov
+Agrius,Windows Management Instrumentation,0.226,markov
+Agrius,Domains,0.222,markov
+Agrius,Scheduled Task,0.211,markov
+EXOTIC LILY,Drive-by Compromise,0.263,similarity
+EXOTIC LILY,Encrypted/Encoded File,0.263,similarity
+EXOTIC LILY,Ingress Tool Transfer,0.263,similarity
+EXOTIC LILY,Software Packing,0.263,similarity
+Gallmaker,Exploitation for Client Execution,0.375,similarity
+Gallmaker,Visual Basic,0.375,similarity
+Gallmaker,Forced Authentication,0.333,similarity
+Gallmaker,Hidden Window,0.333,similarity
+Gallmaker,Template Injection,0.333,similarity
+MoustachedBouncer,Command Obfuscation,0.133,similarity
+MoustachedBouncer,Remote Access Tools,0.133,similarity
+MoustachedBouncer,Impersonation,0.13,similarity
+Carbanak,Exploit Public-Facing Application,0.172,markov
+Carbanak,Domains,0.16,markov
+Carbanak,Scheduled Task,0.136,markov
+Carbanak,Disable or Modify Tools,0.136,markov
+Carbanak,Archive via Utility,0.135,markov
+APT1,Exploit Public-Facing Application,0.181,markov
+APT1,Scheduled Task,0.156,markov
+APT1,Upload Malware,0.147,markov
+APT1,Disable or Modify Tools,0.141,markov
+APT1,Web Services,0.141,markov
+CopyKittens,Exploit Public-Facing Application,0.17,markov
+CopyKittens,Match Legitimate Resource Name or Location,0.168,markov
+CopyKittens,Domains,0.164,markov
+CopyKittens,Web Services,0.14,markov
+CopyKittens,Disable or Modify Tools,0.137,markov
+DarkHydrus,Compromise Software Supply Chain,0.675,markov
+DarkHydrus,Exploit Public-Facing Application,0.172,markov
+DarkHydrus,Windows Management Instrumentation,0.169,markov
+DarkHydrus,Match Legitimate Resource Name or Location,0.168,markov
+DarkHydrus,Spearphishing Link,0.16,markov
+Andariel,Exploit Public-Facing Application,0.195,markov
+Andariel,Match Legitimate Resource Name or Location,0.178,markov
+Andariel,Domains,0.175,markov
+Andariel,Email Accounts,0.157,markov
+Andariel,Virtual Private Server,0.154,markov
+LazyScripter,Scheduled Task,1.067,similarity
+LazyScripter,Disable or Modify Tools,0.364,similarity
+LazyScripter,Dynamic Resolution,0.364,similarity
+LazyScripter,Match Legitimate Resource Name or Location,0.364,similarity
+LazyScripter,Security Software Discovery,0.364,similarity
+POLONIUM,Establish Accounts,0.143,similarity
+Thrip,Malicious File,0.268,similarity
+Thrip,Spearphishing Attachment,0.268,similarity
+Thrip,Exploitation for Client Execution,0.143,similarity
+Thrip,Visual Basic,0.143,similarity
+Thrip,Archive via Utility,0.125,similarity
+Nomadic Octopus,Forced Authentication,0.444,similarity
+Nomadic Octopus,Template Injection,0.444,similarity
+Nomadic Octopus,Deobfuscate/Decode Files or Information,0.375,similarity
+Nomadic Octopus,Disable or Modify Tools,0.375,similarity
+Nomadic Octopus,Modify Registry,0.375,similarity
+GCMAN,Exploit Public-Facing Application,0.127,similarity
+GCMAN,Protocol Tunneling,0.127,similarity
+GCMAN,Clear Linux or Mac System Logs,0.077,similarity
+GCMAN,Create Account,0.077,similarity
+GCMAN,Disable or Modify System Firewall,0.077,similarity
+APT17,JavaScript,0.2,similarity
+APT17,Malicious Link,0.2,similarity
+APT17,Search Victim-Owned Websites,0.2,similarity
+APT17,Bidirectional Communication,0.143,similarity
+APT17,Domains,0.143,similarity
+Water Galura,Phishing,0.25,similarity
+Water Galura,File Transfer Protocols,0.167,similarity
+Water Galura,Mail Protocols,0.167,similarity
+Water Galura,Web Protocols,0.167,similarity
+Ferocious Kitten,Email Accounts,0.375,similarity
+Ferocious Kitten,Ingress Tool Transfer,0.375,similarity
+Ferocious Kitten,Web Services,0.375,similarity
+Ferocious Kitten,Malicious Link,0.286,similarity
+Ferocious Kitten,Spearphishing Link,0.286,similarity
+PROMETHIUM,DLL,0.2,similarity
+PROMETHIUM,Remote Desktop Software,0.2,similarity
+PROMETHIUM,Spearphishing Attachment,0.2,similarity
+PROMETHIUM,Domain Accounts,0.19,similarity
+PROMETHIUM,Network Service Discovery,0.19,similarity
+BlackOasis,Archive via Utility,0.167,similarity
+BlackOasis,Dynamic Data Exchange,0.167,similarity
+BlackOasis,Malicious File,0.167,similarity
+BlackOasis,PowerShell,0.167,similarity
+BlackOasis,Spearphishing Attachment,0.167,similarity
+IndigoZebra,Match Legitimate Resource Name or Location,0.375,similarity
+IndigoZebra,Right-to-Left Override,0.375,similarity
+IndigoZebra,Credentials from Web Browsers,0.333,similarity
+IndigoZebra,Keylogging,0.333,similarity
+Putter Panda,Screen Capture,0.286,similarity
+Putter Panda,Compiled HTML File,0.143,similarity
+Putter Panda,Data from Local System,0.143,similarity
+Putter Panda,Drive-by Compromise,0.143,similarity
+Putter Panda,External Remote Services,0.143,similarity
+TA577,Search Victim-Owned Websites,0.25,similarity
+TA577,Web Services,0.25,similarity
+TA577,Bypass User Account Control,0.214,similarity
+TA577,Credentials from Password Stores,0.214,similarity
+TA577,DLL,0.214,similarity
+SilverTerrier,Phishing,0.2,similarity
+SilverTerrier,SMB/Windows Admin Shares,0.2,similarity
+SilverTerrier,Data Encrypted for Impact,0.167,similarity
+SilverTerrier,Social Media Accounts,0.167,similarity
+Strider,Component Firmware,0.167,similarity
+Strider,Peripheral Device Discovery,0.167,similarity
+Strider,File and Directory Discovery,0.087,similarity
+Strider,System Network Connections Discovery,0.087,similarity
+Strider,Windows Management Instrumentation,0.087,similarity
+TA459,Bidirectional Communication,0.429,similarity
+TA459,DNS Calculation,0.429,similarity
+TA459,Forced Authentication,0.375,similarity
+TA459,Hidden Window,0.375,similarity
+TA459,Template Injection,0.375,similarity
+AppleJeus,Match Legitimate Resource Name or Location,0.168,markov
+AppleJeus,Exploit Public-Facing Application,0.165,markov
+AppleJeus,Domains,0.16,markov
+AppleJeus,Web Shell,0.138,markov
+AppleJeus,Exfiltration to Cloud Storage,0.136,markov
+APT16,Drive-by Compromise,0.195,similarity
+APT16,Malicious Link,0.142,similarity
+APT16,System Information Discovery,0.142,similarity
+APT16,Domains,0.136,similarity
+APT16,Drive-by Target,0.136,similarity
+Moafee,Disable or Modify Tools,0.084,similarity
+Moafee,DLL,0.061,similarity
+Moafee,Account Access Removal,0.059,similarity
+Moafee,Archive via Utility,0.059,similarity
+Moafee,Exfiltration to Cloud Storage,0.059,similarity
+Group5,Web Protocols,0.365,similarity
+Group5,Windows Command Shell,0.365,similarity
+Group5,Ingress Tool Transfer,0.222,similarity
+Group5,Non-Application Layer Protocol,0.222,similarity
+Group5,Windows Management Instrumentation Event Subscription,0.222,similarity
+APT30,Bidirectional Communication,0.4,similarity
+APT30,DNS Calculation,0.4,similarity
+APT30,Domains,0.4,similarity
+APT30,Exploitation for Client Execution,0.4,similarity
+APT30,Match Legitimate Resource Name or Location,0.4,similarity
+TA578,Email Accounts,0.25,similarity
+TA578,Embedded Payloads,0.25,similarity
+TA578,Spearphishing Link,0.25,similarity
+TA578,Windows Command Shell,0.25,similarity
+TA578,Establish Accounts,0.2,similarity
+PittyTiger,Bidirectional Communication,0.292,similarity
+PittyTiger,Code Signing,0.2,similarity
+PittyTiger,Network Service Discovery,0.2,similarity
+PittyTiger,OS Credential Dumping,0.2,similarity
+PittyTiger,Windows Command Shell,0.2,similarity
+Scarlet Mimic,Domains,0.2,similarity
+Scarlet Mimic,Malicious File,0.2,similarity
+Scarlet Mimic,Match Legitimate Resource Name or Location,0.2,similarity
+Scarlet Mimic,Spearphishing Attachment,0.2,similarity
+Scarlet Mimic,Native API,0.077,similarity

@@ -1,0 +1,851 @@
+apt_group,predicted_technique,probability,method,gamma,delta
+APT-C-36,System Information Discovery,0.773,temporalcti_plus_hybrid,0.15,0.75
+APT-C-36,Exfiltration to Cloud Storage,0.755,temporalcti_plus_hybrid,0.15,0.75
+APT-C-36,Exfiltration Over C2 Channel,0.746,temporalcti_plus_hybrid,0.15,0.75
+APT-C-36,Remote Desktop Protocol,0.744,temporalcti_plus_hybrid,0.15,0.75
+APT-C-36,Valid Accounts,0.743,temporalcti_plus_hybrid,0.15,0.75
+APT1,System Information Discovery,0.754,temporalcti_plus_hybrid,0.15,0.75
+APT1,Web Services,0.748,temporalcti_plus_hybrid,0.15,0.75
+APT1,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT1,Cloud Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT1,Windows Management Instrumentation,0.746,temporalcti_plus_hybrid,0.15,0.75
+APT12,Domains,0.753,temporalcti_plus_hybrid,0.15,0.75
+APT12,System Information Discovery,0.752,temporalcti_plus_hybrid,0.15,0.75
+APT12,Web Services,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT12,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT12,Exfiltration to Cloud Storage,0.746,temporalcti_plus_hybrid,0.15,0.75
+APT16,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+APT16,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+APT16,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+APT16,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+APT16,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+APT17,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+APT17,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+APT17,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+APT17,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+APT17,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+APT18,Domains,0.754,temporalcti_plus_hybrid,0.15,0.75
+APT18,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT18,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+APT18,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+APT18,Exfiltration to Cloud Storage,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT19,Domains,0.761,temporalcti_plus_hybrid,0.15,0.75
+APT19,Ingress Tool Transfer,0.757,temporalcti_plus_hybrid,0.15,0.75
+APT19,Windows Management Instrumentation,0.755,temporalcti_plus_hybrid,0.15,0.75
+APT19,Impersonation,0.751,temporalcti_plus_hybrid,0.15,0.75
+APT19,Web Services,0.751,temporalcti_plus_hybrid,0.15,0.75
+APT28,System Information Discovery,0.752,temporalcti_plus_hybrid,0.15,0.75
+APT28,Exfiltration to Cloud Storage,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT28,Windows Management Instrumentation,0.744,temporalcti_plus_hybrid,0.15,0.75
+APT28,Exfiltration Over C2 Channel,0.737,temporalcti_plus_hybrid,0.15,0.75
+APT28,Remote Desktop Protocol,0.736,temporalcti_plus_hybrid,0.15,0.75
+APT29,Domains,0.754,temporalcti_plus_hybrid,0.15,0.75
+APT29,System Information Discovery,0.754,temporalcti_plus_hybrid,0.15,0.75
+APT29,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT29,Exfiltration to Cloud Storage,0.744,temporalcti_plus_hybrid,0.15,0.75
+APT29,Exfiltration Over C2 Channel,0.736,temporalcti_plus_hybrid,0.15,0.75
+APT3,Domains,0.753,temporalcti_plus_hybrid,0.15,0.75
+APT3,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT3,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT3,Email Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+APT3,Exfiltration to Cloud Storage,0.744,temporalcti_plus_hybrid,0.15,0.75
+APT30,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+APT30,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+APT30,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+APT30,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+APT30,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+APT32,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+APT32,Email Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT32,Exfiltration to Cloud Storage,0.746,temporalcti_plus_hybrid,0.15,0.75
+APT32,Cloud Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT32,Valid Accounts,0.736,temporalcti_plus_hybrid,0.15,0.75
+APT33,Domains,0.757,temporalcti_plus_hybrid,0.15,0.75
+APT33,System Information Discovery,0.756,temporalcti_plus_hybrid,0.15,0.75
+APT33,Web Services,0.75,temporalcti_plus_hybrid,0.15,0.75
+APT33,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+APT33,Email Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT37,Domains,0.754,temporalcti_plus_hybrid,0.15,0.75
+APT37,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+APT37,Web Services,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT37,Exfiltration to Cloud Storage,0.746,temporalcti_plus_hybrid,0.15,0.75
+APT37,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+APT38,Web Services,0.748,temporalcti_plus_hybrid,0.15,0.75
+APT38,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+APT38,Exfiltration to Cloud Storage,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT38,Windows Management Instrumentation,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT38,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+APT39,Domains,0.77,temporalcti_plus_hybrid,0.15,0.75
+APT39,System Information Discovery,0.767,temporalcti_plus_hybrid,0.15,0.75
+APT39,Windows Management Instrumentation,0.754,temporalcti_plus_hybrid,0.15,0.75
+APT39,Email Accounts,0.754,temporalcti_plus_hybrid,0.15,0.75
+APT39,Web Services,0.751,temporalcti_plus_hybrid,0.15,0.75
+APT41,Domains,0.755,temporalcti_plus_hybrid,0.15,0.75
+APT41,Email Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT41,Cloud Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT41,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT41,Exfiltration to Cloud Storage,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT42,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT42,Exfiltration to Cloud Storage,0.744,temporalcti_plus_hybrid,0.15,0.75
+APT42,Cloud Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+APT42,Ingress Tool Transfer,0.74,temporalcti_plus_hybrid,0.15,0.75
+APT42,Exfiltration Over C2 Channel,0.736,temporalcti_plus_hybrid,0.15,0.75
+APT5,Domains,0.753,temporalcti_plus_hybrid,0.15,0.75
+APT5,System Information Discovery,0.75,temporalcti_plus_hybrid,0.15,0.75
+APT5,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+APT5,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+APT5,Email Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+Agrius,System Information Discovery,0.773,temporalcti_plus_hybrid,0.15,0.75
+Agrius,Ingress Tool Transfer,0.772,temporalcti_plus_hybrid,0.15,0.75
+Agrius,Windows Management Instrumentation,0.77,temporalcti_plus_hybrid,0.15,0.75
+Agrius,Domains,0.769,temporalcti_plus_hybrid,0.15,0.75
+Agrius,Email Accounts,0.761,temporalcti_plus_hybrid,0.15,0.75
+Ajax Security Team,System Information Discovery,0.759,temporalcti_plus_hybrid,0.15,0.75
+Ajax Security Team,Domains,0.757,temporalcti_plus_hybrid,0.15,0.75
+Ajax Security Team,PowerShell,0.752,temporalcti_plus_hybrid,0.15,0.75
+Ajax Security Team,Impersonation,0.749,temporalcti_plus_hybrid,0.15,0.75
+Ajax Security Team,Windows Management Instrumentation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Akira,Cloud Accounts,0.761,temporalcti_plus_hybrid,0.15,0.75
+Akira,Ingress Tool Transfer,0.76,temporalcti_plus_hybrid,0.15,0.75
+Akira,System Information Discovery,0.76,temporalcti_plus_hybrid,0.15,0.75
+Akira,Domains,0.758,temporalcti_plus_hybrid,0.15,0.75
+Akira,Web Services,0.753,temporalcti_plus_hybrid,0.15,0.75
+Andariel,Domains,0.757,temporalcti_plus_hybrid,0.15,0.75
+Andariel,System Information Discovery,0.753,temporalcti_plus_hybrid,0.15,0.75
+Andariel,Email Accounts,0.753,temporalcti_plus_hybrid,0.15,0.75
+Andariel,Windows Management Instrumentation,0.75,temporalcti_plus_hybrid,0.15,0.75
+Andariel,Cloud Accounts,0.749,temporalcti_plus_hybrid,0.15,0.75
+Aoqin Dragon,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Aoqin Dragon,Cloud Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+Aoqin Dragon,Impersonation,0.962,temporalcti_plus_v2,0.15,0.75
+Aoqin Dragon,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+Aoqin Dragon,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+AppleJeus,Domains,0.753,temporalcti_plus_hybrid,0.15,0.75
+AppleJeus,System Information Discovery,0.75,temporalcti_plus_hybrid,0.15,0.75
+AppleJeus,Impersonation,0.75,temporalcti_plus_hybrid,0.15,0.75
+AppleJeus,Exfiltration to Cloud Storage,0.747,temporalcti_plus_hybrid,0.15,0.75
+AppleJeus,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+Aquatic Panda,Domains,0.765,temporalcti_plus_hybrid,0.15,0.75
+Aquatic Panda,Exfiltration to Cloud Storage,0.764,temporalcti_plus_hybrid,0.15,0.75
+Aquatic Panda,Web Services,0.76,temporalcti_plus_hybrid,0.15,0.75
+Aquatic Panda,Email Accounts,0.76,temporalcti_plus_hybrid,0.15,0.75
+Aquatic Panda,Valid Accounts,0.754,temporalcti_plus_hybrid,0.15,0.75
+Axiom,Domains,0.756,temporalcti_plus_hybrid,0.15,0.75
+Axiom,System Information Discovery,0.752,temporalcti_plus_hybrid,0.15,0.75
+Axiom,Web Services,0.748,temporalcti_plus_hybrid,0.15,0.75
+Axiom,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Axiom,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+BITTER,System Information Discovery,0.756,temporalcti_plus_hybrid,0.15,0.75
+BITTER,Web Services,0.749,temporalcti_plus_hybrid,0.15,0.75
+BITTER,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+BITTER,Email Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+BITTER,Exfiltration to Cloud Storage,0.746,temporalcti_plus_hybrid,0.15,0.75
+BRONZE BUTLER,Windows Management Instrumentation,0.762,temporalcti_plus_hybrid,0.15,0.75
+BRONZE BUTLER,Email Accounts,0.762,temporalcti_plus_hybrid,0.15,0.75
+BRONZE BUTLER,Domains,0.762,temporalcti_plus_hybrid,0.15,0.75
+BRONZE BUTLER,System Information Discovery,0.761,temporalcti_plus_hybrid,0.15,0.75
+BRONZE BUTLER,Exfiltration to Cloud Storage,0.753,temporalcti_plus_hybrid,0.15,0.75
+BackdoorDiplomacy,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+BackdoorDiplomacy,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+BackdoorDiplomacy,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+BackdoorDiplomacy,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+BackdoorDiplomacy,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+BlackByte,Domains,0.762,temporalcti_plus_hybrid,0.15,0.75
+BlackByte,Email Accounts,0.75,temporalcti_plus_hybrid,0.15,0.75
+BlackByte,Exfiltration to Cloud Storage,0.748,temporalcti_plus_hybrid,0.15,0.75
+BlackByte,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+BlackByte,Cloud Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+BlackOasis,System Information Discovery,0.964,temporalcti_plus_v2,0.15,0.75
+BlackOasis,Cloud Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+BlackOasis,Impersonation,0.962,temporalcti_plus_v2,0.15,0.75
+BlackOasis,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+BlackOasis,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+BlackTech,Domains,0.754,temporalcti_plus_hybrid,0.15,0.75
+BlackTech,System Information Discovery,0.751,temporalcti_plus_hybrid,0.15,0.75
+BlackTech,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+BlackTech,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+BlackTech,Exfiltration to Cloud Storage,0.745,temporalcti_plus_hybrid,0.15,0.75
+Blue Mockingbird,Cloud Accounts,0.966,temporalcti_plus_v2,0.15,0.75
+Blue Mockingbird,Impersonation,0.966,temporalcti_plus_v2,0.15,0.75
+Blue Mockingbird,Compression,0.957,temporalcti_plus_v2,0.15,0.75
+Blue Mockingbird,Domains,0.957,temporalcti_plus_v2,0.15,0.75
+Blue Mockingbird,Email Accounts,0.957,temporalcti_plus_v2,0.15,0.75
+CURIUM,Ingress Tool Transfer,0.759,temporalcti_plus_hybrid,0.15,0.75
+CURIUM,Windows Management Instrumentation,0.754,temporalcti_plus_hybrid,0.15,0.75
+CURIUM,Exfiltration to Cloud Storage,0.751,temporalcti_plus_hybrid,0.15,0.75
+CURIUM,Match Legitimate Resource Name or Location,0.751,temporalcti_plus_hybrid,0.15,0.75
+CURIUM,Cloud Accounts,0.749,temporalcti_plus_hybrid,0.15,0.75
+Carbanak,Domains,0.753,temporalcti_plus_hybrid,0.15,0.75
+Carbanak,System Information Discovery,0.752,temporalcti_plus_hybrid,0.15,0.75
+Carbanak,Web Services,0.747,temporalcti_plus_hybrid,0.15,0.75
+Carbanak,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Carbanak,Exfiltration to Cloud Storage,0.746,temporalcti_plus_hybrid,0.15,0.75
+Chimera,Domains,0.823,temporalcti_plus_hybrid,0.15,0.75
+Chimera,System Information Discovery,0.808,temporalcti_plus_hybrid,0.15,0.75
+Chimera,Email Accounts,0.805,temporalcti_plus_hybrid,0.15,0.75
+Chimera,Exploit Public-Facing Application,0.788,temporalcti_plus_hybrid,0.15,0.75
+Chimera,Cloud Accounts,0.782,temporalcti_plus_hybrid,0.15,0.75
+Cinnamon Tempest,System Information Discovery,0.781,temporalcti_plus_hybrid,0.15,0.75
+Cinnamon Tempest,Domains,0.77,temporalcti_plus_hybrid,0.15,0.75
+Cinnamon Tempest,Remote Desktop Protocol,0.76,temporalcti_plus_hybrid,0.15,0.75
+Cinnamon Tempest,Email Accounts,0.76,temporalcti_plus_hybrid,0.15,0.75
+Cinnamon Tempest,Web Services,0.76,temporalcti_plus_hybrid,0.15,0.75
+Cleaver,Domains,0.756,temporalcti_plus_hybrid,0.15,0.75
+Cleaver,System Information Discovery,0.753,temporalcti_plus_hybrid,0.15,0.75
+Cleaver,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Cleaver,Web Services,0.747,temporalcti_plus_hybrid,0.15,0.75
+Cleaver,Exfiltration to Cloud Storage,0.746,temporalcti_plus_hybrid,0.15,0.75
+Cobalt Group,Domains,0.756,temporalcti_plus_hybrid,0.15,0.75
+Cobalt Group,System Information Discovery,0.753,temporalcti_plus_hybrid,0.15,0.75
+Cobalt Group,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Cobalt Group,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+Cobalt Group,Windows Management Instrumentation,0.744,temporalcti_plus_hybrid,0.15,0.75
+Confucius,Windows Management Instrumentation,0.776,temporalcti_plus_hybrid,0.15,0.75
+Confucius,System Information Discovery,0.774,temporalcti_plus_hybrid,0.15,0.75
+Confucius,Domains,0.769,temporalcti_plus_hybrid,0.15,0.75
+Confucius,Email Accounts,0.755,temporalcti_plus_hybrid,0.15,0.75
+Confucius,Match Legitimate Resource Name or Location,0.752,temporalcti_plus_hybrid,0.15,0.75
+Contagious Interview,Ingress Tool Transfer,0.803,temporalcti_plus_hybrid,0.15,0.75
+Contagious Interview,Match Legitimate Resource Name or Location,0.78,temporalcti_plus_hybrid,0.15,0.75
+Contagious Interview,Windows Management Instrumentation,0.77,temporalcti_plus_hybrid,0.15,0.75
+Contagious Interview,PowerShell,0.766,temporalcti_plus_hybrid,0.15,0.75
+Contagious Interview,Cloud Accounts,0.765,temporalcti_plus_hybrid,0.15,0.75
+CopyKittens,Domains,0.754,temporalcti_plus_hybrid,0.15,0.75
+CopyKittens,System Information Discovery,0.754,temporalcti_plus_hybrid,0.15,0.75
+CopyKittens,Web Services,0.748,temporalcti_plus_hybrid,0.15,0.75
+CopyKittens,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+CopyKittens,Cloud Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+Daggerfly,Domains,0.759,temporalcti_plus_hybrid,0.15,0.75
+Daggerfly,Exfiltration to Cloud Storage,0.752,temporalcti_plus_hybrid,0.15,0.75
+Daggerfly,Impersonation,0.752,temporalcti_plus_hybrid,0.15,0.75
+Daggerfly,Windows Management Instrumentation,0.751,temporalcti_plus_hybrid,0.15,0.75
+Daggerfly,Email Accounts,0.751,temporalcti_plus_hybrid,0.15,0.75
+Dark Caracal,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+Dark Caracal,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+Dark Caracal,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+Dark Caracal,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+Dark Caracal,Domains,0.953,temporalcti_plus_v2,0.15,0.75
+DarkHydrus,Windows Management Instrumentation,0.756,temporalcti_plus_hybrid,0.15,0.75
+DarkHydrus,System Information Discovery,0.755,temporalcti_plus_hybrid,0.15,0.75
+DarkHydrus,Domains,0.753,temporalcti_plus_hybrid,0.15,0.75
+DarkHydrus,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+DarkHydrus,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+DarkVishnya,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+DarkVishnya,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+DarkVishnya,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+DarkVishnya,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+DarkVishnya,Domains,0.953,temporalcti_plus_v2,0.15,0.75
+Darkhotel,Domains,0.759,temporalcti_plus_hybrid,0.15,0.75
+Darkhotel,Web Services,0.75,temporalcti_plus_hybrid,0.15,0.75
+Darkhotel,Impersonation,0.75,temporalcti_plus_hybrid,0.15,0.75
+Darkhotel,Windows Management Instrumentation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Darkhotel,PowerShell,0.748,temporalcti_plus_hybrid,0.15,0.75
+Deep Panda,Domains,0.753,temporalcti_plus_hybrid,0.15,0.75
+Deep Panda,System Information Discovery,0.75,temporalcti_plus_hybrid,0.15,0.75
+Deep Panda,Ingress Tool Transfer,0.747,temporalcti_plus_hybrid,0.15,0.75
+Deep Panda,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Deep Panda,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+Dragonfly,System Information Discovery,0.756,temporalcti_plus_hybrid,0.15,0.75
+Dragonfly,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Dragonfly,Web Services,0.747,temporalcti_plus_hybrid,0.15,0.75
+Dragonfly,Windows Management Instrumentation,0.746,temporalcti_plus_hybrid,0.15,0.75
+Dragonfly,Email Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+EXOTIC LILY,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+EXOTIC LILY,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+EXOTIC LILY,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+EXOTIC LILY,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+EXOTIC LILY,Exfiltration Over C2 Channel,0.953,temporalcti_plus_v2,0.15,0.75
+Earth Lusca,System Information Discovery,0.969,temporalcti_plus_v2,0.15,0.75
+Earth Lusca,Cloud Accounts,0.968,temporalcti_plus_v2,0.15,0.75
+Earth Lusca,Impersonation,0.968,temporalcti_plus_v2,0.15,0.75
+Earth Lusca,Compression,0.959,temporalcti_plus_v2,0.15,0.75
+Earth Lusca,Email Accounts,0.959,temporalcti_plus_v2,0.15,0.75
+Elderwood,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Elderwood,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Elderwood,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Elderwood,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+Elderwood,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+Ember Bear,Ingress Tool Transfer,0.808,temporalcti_plus_hybrid,0.15,0.75
+Ember Bear,Domains,0.786,temporalcti_plus_hybrid,0.15,0.75
+Ember Bear,System Information Discovery,0.782,temporalcti_plus_hybrid,0.15,0.75
+Ember Bear,Valid Accounts,0.78,temporalcti_plus_hybrid,0.15,0.75
+Ember Bear,Web Services,0.779,temporalcti_plus_hybrid,0.15,0.75
+Equation,Domains,0.753,temporalcti_plus_hybrid,0.15,0.75
+Equation,System Information Discovery,0.75,temporalcti_plus_hybrid,0.15,0.75
+Equation,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Equation,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+Equation,Email Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+Evilnum,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Evilnum,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Evilnum,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Evilnum,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+Evilnum,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+FIN10,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+FIN10,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+FIN10,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+FIN10,Compression,0.954,temporalcti_plus_v2,0.15,0.75
+FIN10,Domains,0.954,temporalcti_plus_v2,0.15,0.75
+FIN13,Cloud Accounts,0.971,temporalcti_plus_v2,0.15,0.75
+FIN13,Impersonation,0.971,temporalcti_plus_v2,0.15,0.75
+FIN13,Compression,0.962,temporalcti_plus_v2,0.15,0.75
+FIN13,Domains,0.962,temporalcti_plus_v2,0.15,0.75
+FIN13,Email Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+FIN4,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+FIN4,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+FIN4,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+FIN4,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+FIN4,Domains,0.953,temporalcti_plus_v2,0.15,0.75
+FIN5,System Information Discovery,0.762,temporalcti_plus_hybrid,0.15,0.75
+FIN5,Domains,0.762,temporalcti_plus_hybrid,0.15,0.75
+FIN5,Windows Management Instrumentation,0.755,temporalcti_plus_hybrid,0.15,0.75
+FIN5,Ingress Tool Transfer,0.753,temporalcti_plus_hybrid,0.15,0.75
+FIN5,Exfiltration to Cloud Storage,0.753,temporalcti_plus_hybrid,0.15,0.75
+FIN6,Ingress Tool Transfer,0.782,temporalcti_plus_hybrid,0.15,0.75
+FIN6,System Information Discovery,0.782,temporalcti_plus_hybrid,0.15,0.75
+FIN6,Domains,0.774,temporalcti_plus_hybrid,0.15,0.75
+FIN6,Exfiltration to Cloud Storage,0.772,temporalcti_plus_hybrid,0.15,0.75
+FIN6,Email Accounts,0.764,temporalcti_plus_hybrid,0.15,0.75
+FIN7,Email Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+FIN7,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+FIN7,Cloud Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+FIN7,Exfiltration Over C2 Channel,0.739,temporalcti_plus_hybrid,0.15,0.75
+FIN7,Inhibit System Recovery,0.734,temporalcti_plus_hybrid,0.15,0.75
+FIN8,Domains,0.756,temporalcti_plus_hybrid,0.15,0.75
+FIN8,Exfiltration to Cloud Storage,0.748,temporalcti_plus_hybrid,0.15,0.75
+FIN8,Web Services,0.747,temporalcti_plus_hybrid,0.15,0.75
+FIN8,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+FIN8,Email Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+Ferocious Kitten,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+Ferocious Kitten,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+Ferocious Kitten,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+Ferocious Kitten,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+Ferocious Kitten,Email Accounts,0.953,temporalcti_plus_v2,0.15,0.75
+Fox Kitten,System Information Discovery,0.971,temporalcti_plus_v2,0.15,0.75
+Fox Kitten,Cloud Accounts,0.968,temporalcti_plus_v2,0.15,0.75
+Fox Kitten,Impersonation,0.968,temporalcti_plus_v2,0.15,0.75
+Fox Kitten,Compression,0.959,temporalcti_plus_v2,0.15,0.75
+Fox Kitten,Domains,0.959,temporalcti_plus_v2,0.15,0.75
+GALLIUM,System Information Discovery,0.969,temporalcti_plus_v2,0.15,0.75
+GALLIUM,Cloud Accounts,0.967,temporalcti_plus_v2,0.15,0.75
+GALLIUM,Impersonation,0.967,temporalcti_plus_v2,0.15,0.75
+GALLIUM,Compression,0.959,temporalcti_plus_v2,0.15,0.75
+GALLIUM,Domains,0.959,temporalcti_plus_v2,0.15,0.75
+GCMAN,System Information Discovery,0.964,temporalcti_plus_v2,0.15,0.75
+GCMAN,Cloud Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+GCMAN,Impersonation,0.962,temporalcti_plus_v2,0.15,0.75
+GCMAN,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+GCMAN,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+GOLD SOUTHFIELD,System Information Discovery,0.758,temporalcti_plus_hybrid,0.15,0.75
+GOLD SOUTHFIELD,Domains,0.755,temporalcti_plus_hybrid,0.15,0.75
+GOLD SOUTHFIELD,Exfiltration to Cloud Storage,0.749,temporalcti_plus_hybrid,0.15,0.75
+GOLD SOUTHFIELD,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+GOLD SOUTHFIELD,Ingress Tool Transfer,0.748,temporalcti_plus_hybrid,0.15,0.75
+Gallmaker,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+Gallmaker,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+Gallmaker,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+Gallmaker,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+Gallmaker,Domains,0.953,temporalcti_plus_v2,0.15,0.75
+Gamaredon Group,Exfiltration to Cloud Storage,0.753,temporalcti_plus_hybrid,0.15,0.75
+Gamaredon Group,Impersonation,0.752,temporalcti_plus_hybrid,0.15,0.75
+Gamaredon Group,Email Accounts,0.749,temporalcti_plus_hybrid,0.15,0.75
+Gamaredon Group,Cloud Accounts,0.749,temporalcti_plus_hybrid,0.15,0.75
+Gamaredon Group,Remote Desktop Protocol,0.74,temporalcti_plus_hybrid,0.15,0.75
+Gorgon Group,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+Gorgon Group,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+Gorgon Group,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+Gorgon Group,Compression,0.954,temporalcti_plus_v2,0.15,0.75
+Gorgon Group,Domains,0.954,temporalcti_plus_v2,0.15,0.75
+Group5,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Group5,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Group5,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Group5,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+Group5,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+HAFNIUM,Domains,0.772,temporalcti_plus_hybrid,0.15,0.75
+HAFNIUM,System Information Discovery,0.772,temporalcti_plus_hybrid,0.15,0.75
+HAFNIUM,Valid Accounts,0.762,temporalcti_plus_hybrid,0.15,0.75
+HAFNIUM,Email Accounts,0.756,temporalcti_plus_hybrid,0.15,0.75
+HAFNIUM,Impersonation,0.751,temporalcti_plus_hybrid,0.15,0.75
+HEXANE,Web Services,0.749,temporalcti_plus_hybrid,0.15,0.75
+HEXANE,Cloud Accounts,0.749,temporalcti_plus_hybrid,0.15,0.75
+HEXANE,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+HEXANE,Windows Management Instrumentation,0.743,temporalcti_plus_hybrid,0.15,0.75
+HEXANE,Exfiltration Over C2 Channel,0.738,temporalcti_plus_hybrid,0.15,0.75
+Higaisa,Cloud Accounts,0.966,temporalcti_plus_v2,0.15,0.75
+Higaisa,Impersonation,0.966,temporalcti_plus_v2,0.15,0.75
+Higaisa,Domains,0.956,temporalcti_plus_v2,0.15,0.75
+Higaisa,Email Accounts,0.956,temporalcti_plus_v2,0.15,0.75
+Higaisa,Exfiltration to Cloud Storage,0.956,temporalcti_plus_v2,0.15,0.75
+INC Ransom,System Information Discovery,0.76,temporalcti_plus_hybrid,0.15,0.75
+INC Ransom,Domains,0.76,temporalcti_plus_hybrid,0.15,0.75
+INC Ransom,Exfiltration to Cloud Storage,0.754,temporalcti_plus_hybrid,0.15,0.75
+INC Ransom,Impersonation,0.753,temporalcti_plus_hybrid,0.15,0.75
+INC Ransom,Email Accounts,0.75,temporalcti_plus_hybrid,0.15,0.75
+Inception,Domains,0.756,temporalcti_plus_hybrid,0.15,0.75
+Inception,Web Services,0.748,temporalcti_plus_hybrid,0.15,0.75
+Inception,Windows Management Instrumentation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Inception,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Inception,Ingress Tool Transfer,0.747,temporalcti_plus_hybrid,0.15,0.75
+IndigoZebra,System Information Discovery,0.967,temporalcti_plus_v2,0.15,0.75
+IndigoZebra,Cloud Accounts,0.965,temporalcti_plus_v2,0.15,0.75
+IndigoZebra,Impersonation,0.965,temporalcti_plus_v2,0.15,0.75
+IndigoZebra,Compression,0.955,temporalcti_plus_v2,0.15,0.75
+IndigoZebra,Exfiltration Over C2 Channel,0.955,temporalcti_plus_v2,0.15,0.75
+Indrik Spider,Domains,0.766,temporalcti_plus_hybrid,0.15,0.75
+Indrik Spider,System Information Discovery,0.763,temporalcti_plus_hybrid,0.15,0.75
+Indrik Spider,Cloud Accounts,0.76,temporalcti_plus_hybrid,0.15,0.75
+Indrik Spider,Web Services,0.758,temporalcti_plus_hybrid,0.15,0.75
+Indrik Spider,Impersonation,0.751,temporalcti_plus_hybrid,0.15,0.75
+Ke3chang,Domains,0.753,temporalcti_plus_hybrid,0.15,0.75
+Ke3chang,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Ke3chang,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+Ke3chang,Email Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+Ke3chang,Exfiltration to Cloud Storage,0.744,temporalcti_plus_hybrid,0.15,0.75
+Kimsuky,Cloud Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+Kimsuky,Windows Management Instrumentation,0.743,temporalcti_plus_hybrid,0.15,0.75
+Kimsuky,Valid Accounts,0.736,temporalcti_plus_hybrid,0.15,0.75
+Kimsuky,Inhibit System Recovery,0.731,temporalcti_plus_hybrid,0.15,0.75
+Kimsuky,Non-Standard Port,0.73,temporalcti_plus_hybrid,0.15,0.75
+LAPSUS$,System Information Discovery,0.969,temporalcti_plus_v2,0.15,0.75
+LAPSUS$,Compression,0.958,temporalcti_plus_v2,0.15,0.75
+LAPSUS$,Domains,0.958,temporalcti_plus_v2,0.15,0.75
+LAPSUS$,Exfiltration Over C2 Channel,0.958,temporalcti_plus_v2,0.15,0.75
+LAPSUS$,Exfiltration to Cloud Storage,0.958,temporalcti_plus_v2,0.15,0.75
+Lazarus Group,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Lazarus Group,Exfiltration to Cloud Storage,0.744,temporalcti_plus_hybrid,0.15,0.75
+Lazarus Group,Cloud Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+Lazarus Group,Inhibit System Recovery,0.731,temporalcti_plus_hybrid,0.15,0.75
+Lazarus Group,Phishing,0.73,temporalcti_plus_hybrid,0.15,0.75
+LazyScripter,System Information Discovery,0.967,temporalcti_plus_v2,0.15,0.75
+LazyScripter,Cloud Accounts,0.965,temporalcti_plus_v2,0.15,0.75
+LazyScripter,Impersonation,0.965,temporalcti_plus_v2,0.15,0.75
+LazyScripter,Compression,0.955,temporalcti_plus_v2,0.15,0.75
+LazyScripter,Email Accounts,0.955,temporalcti_plus_v2,0.15,0.75
+Leafminer,System Information Discovery,0.964,temporalcti_plus_v2,0.15,0.75
+Leafminer,Cloud Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+Leafminer,Impersonation,0.962,temporalcti_plus_v2,0.15,0.75
+Leafminer,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+Leafminer,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+Leviathan,System Information Discovery,0.751,temporalcti_plus_hybrid,0.15,0.75
+Leviathan,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Leviathan,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+Leviathan,Cloud Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+Leviathan,Phishing,0.731,temporalcti_plus_hybrid,0.15,0.75
+Lotus Blossom,System Information Discovery,0.775,temporalcti_plus_hybrid,0.15,0.75
+Lotus Blossom,Domains,0.772,temporalcti_plus_hybrid,0.15,0.75
+Lotus Blossom,Ingress Tool Transfer,0.769,temporalcti_plus_hybrid,0.15,0.75
+Lotus Blossom,PowerShell,0.766,temporalcti_plus_hybrid,0.15,0.75
+Lotus Blossom,Remote Desktop Protocol,0.763,temporalcti_plus_hybrid,0.15,0.75
+LuminousMoth,System Information Discovery,0.967,temporalcti_plus_v2,0.15,0.75
+LuminousMoth,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+LuminousMoth,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+LuminousMoth,Compression,0.955,temporalcti_plus_v2,0.15,0.75
+LuminousMoth,Domains,0.955,temporalcti_plus_v2,0.15,0.75
+Machete,Domains,0.767,temporalcti_plus_hybrid,0.15,0.75
+Machete,System Information Discovery,0.757,temporalcti_plus_hybrid,0.15,0.75
+Machete,Web Services,0.75,temporalcti_plus_hybrid,0.15,0.75
+Machete,Windows Management Instrumentation,0.75,temporalcti_plus_hybrid,0.15,0.75
+Machete,Impersonation,0.749,temporalcti_plus_hybrid,0.15,0.75
+Magic Hound,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Magic Hound,Exfiltration to Cloud Storage,0.747,temporalcti_plus_hybrid,0.15,0.75
+Magic Hound,Cloud Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+Magic Hound,Exfiltration Over C2 Channel,0.739,temporalcti_plus_hybrid,0.15,0.75
+Magic Hound,Valid Accounts,0.738,temporalcti_plus_hybrid,0.15,0.75
+Malteiro,Domains,0.754,temporalcti_plus_hybrid,0.15,0.75
+Malteiro,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Malteiro,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+Malteiro,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+Malteiro,Windows Management Instrumentation,0.746,temporalcti_plus_hybrid,0.15,0.75
+Medusa Group,Domains,0.788,temporalcti_plus_hybrid,0.15,0.75
+Medusa Group,Match Legitimate Resource Name or Location,0.765,temporalcti_plus_hybrid,0.15,0.75
+Medusa Group,Exfiltration Over C2 Channel,0.758,temporalcti_plus_hybrid,0.15,0.75
+Medusa Group,Cloud Accounts,0.758,temporalcti_plus_hybrid,0.15,0.75
+Medusa Group,Impersonation,0.753,temporalcti_plus_hybrid,0.15,0.75
+Metador,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Metador,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Metador,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Metador,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+Metador,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+MirrorFace,Domains,0.754,temporalcti_plus_hybrid,0.15,0.75
+MirrorFace,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+MirrorFace,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+MirrorFace,Exfiltration to Cloud Storage,0.745,temporalcti_plus_hybrid,0.15,0.75
+MirrorFace,Cloud Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+Moafee,System Information Discovery,0.964,temporalcti_plus_v2,0.15,0.75
+Moafee,Cloud Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+Moafee,Impersonation,0.962,temporalcti_plus_v2,0.15,0.75
+Moafee,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+Moafee,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+Mofang,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Mofang,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Mofang,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Mofang,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+Mofang,Email Accounts,0.952,temporalcti_plus_v2,0.15,0.75
+Molerats,Domains,0.758,temporalcti_plus_hybrid,0.15,0.75
+Molerats,System Information Discovery,0.751,temporalcti_plus_hybrid,0.15,0.75
+Molerats,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Molerats,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+Molerats,Exfiltration to Cloud Storage,0.745,temporalcti_plus_hybrid,0.15,0.75
+Moonstone Sleet,Cloud Accounts,0.968,temporalcti_plus_v2,0.15,0.75
+Moonstone Sleet,Impersonation,0.968,temporalcti_plus_v2,0.15,0.75
+Moonstone Sleet,Compression,0.958,temporalcti_plus_v2,0.15,0.75
+Moonstone Sleet,Exfiltration Over C2 Channel,0.958,temporalcti_plus_v2,0.15,0.75
+Moonstone Sleet,Exfiltration to Cloud Storage,0.958,temporalcti_plus_v2,0.15,0.75
+Moses Staff,Cloud Accounts,0.965,temporalcti_plus_v2,0.15,0.75
+Moses Staff,Impersonation,0.965,temporalcti_plus_v2,0.15,0.75
+Moses Staff,Compression,0.956,temporalcti_plus_v2,0.15,0.75
+Moses Staff,Domains,0.956,temporalcti_plus_v2,0.15,0.75
+Moses Staff,Email Accounts,0.956,temporalcti_plus_v2,0.15,0.75
+MoustachedBouncer,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+MoustachedBouncer,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+MoustachedBouncer,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+MoustachedBouncer,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+MoustachedBouncer,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+MuddyWater,Cloud Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+MuddyWater,Email Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+MuddyWater,Valid Accounts,0.737,temporalcti_plus_hybrid,0.15,0.75
+MuddyWater,Remote Desktop Protocol,0.737,temporalcti_plus_hybrid,0.15,0.75
+MuddyWater,Inhibit System Recovery,0.732,temporalcti_plus_hybrid,0.15,0.75
+Mustang Panda,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Mustang Panda,Cloud Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+Mustang Panda,Valid Accounts,0.737,temporalcti_plus_hybrid,0.15,0.75
+Mustang Panda,Remote Desktop Protocol,0.735,temporalcti_plus_hybrid,0.15,0.75
+Mustang Panda,Inhibit System Recovery,0.732,temporalcti_plus_hybrid,0.15,0.75
+Mustard Tempest,Cloud Accounts,0.965,temporalcti_plus_v2,0.15,0.75
+Mustard Tempest,Impersonation,0.965,temporalcti_plus_v2,0.15,0.75
+Mustard Tempest,Compression,0.955,temporalcti_plus_v2,0.15,0.75
+Mustard Tempest,Email Accounts,0.955,temporalcti_plus_v2,0.15,0.75
+Mustard Tempest,Exfiltration Over C2 Channel,0.955,temporalcti_plus_v2,0.15,0.75
+Naikon,System Information Discovery,0.765,temporalcti_plus_hybrid,0.15,0.75
+Naikon,Domains,0.759,temporalcti_plus_hybrid,0.15,0.75
+Naikon,Web Services,0.754,temporalcti_plus_hybrid,0.15,0.75
+Naikon,Ingress Tool Transfer,0.753,temporalcti_plus_hybrid,0.15,0.75
+Naikon,Exfiltration to Cloud Storage,0.753,temporalcti_plus_hybrid,0.15,0.75
+Nomadic Octopus,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+Nomadic Octopus,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+Nomadic Octopus,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+Nomadic Octopus,Compression,0.954,temporalcti_plus_v2,0.15,0.75
+Nomadic Octopus,Domains,0.954,temporalcti_plus_v2,0.15,0.75
+OilRig,Exfiltration to Cloud Storage,0.749,temporalcti_plus_hybrid,0.15,0.75
+OilRig,Web Services,0.747,temporalcti_plus_hybrid,0.15,0.75
+OilRig,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+OilRig,Cloud Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+OilRig,Exfiltration Over C2 Channel,0.738,temporalcti_plus_hybrid,0.15,0.75
+Orangeworm,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Orangeworm,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Orangeworm,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Orangeworm,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+Orangeworm,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+PLATINUM,Domains,0.755,temporalcti_plus_hybrid,0.15,0.75
+PLATINUM,System Information Discovery,0.754,temporalcti_plus_hybrid,0.15,0.75
+PLATINUM,Email Accounts,0.748,temporalcti_plus_hybrid,0.15,0.75
+PLATINUM,Web Services,0.747,temporalcti_plus_hybrid,0.15,0.75
+PLATINUM,Windows Management Instrumentation,0.747,temporalcti_plus_hybrid,0.15,0.75
+POLONIUM,System Information Discovery,0.967,temporalcti_plus_v2,0.15,0.75
+POLONIUM,Cloud Accounts,0.965,temporalcti_plus_v2,0.15,0.75
+POLONIUM,Impersonation,0.965,temporalcti_plus_v2,0.15,0.75
+POLONIUM,Compression,0.955,temporalcti_plus_v2,0.15,0.75
+POLONIUM,Domains,0.955,temporalcti_plus_v2,0.15,0.75
+PROMETHIUM,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+PROMETHIUM,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+PROMETHIUM,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+PROMETHIUM,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+PROMETHIUM,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+Patchwork,Domains,0.76,temporalcti_plus_hybrid,0.15,0.75
+Patchwork,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Patchwork,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+Patchwork,Exfiltration to Cloud Storage,0.746,temporalcti_plus_hybrid,0.15,0.75
+Patchwork,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+PittyTiger,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+PittyTiger,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+PittyTiger,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+PittyTiger,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+PittyTiger,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+Play,Cloud Accounts,0.968,temporalcti_plus_v2,0.15,0.75
+Play,Impersonation,0.968,temporalcti_plus_v2,0.15,0.75
+Play,Compression,0.958,temporalcti_plus_v2,0.15,0.75
+Play,Domains,0.958,temporalcti_plus_v2,0.15,0.75
+Play,Email Accounts,0.958,temporalcti_plus_v2,0.15,0.75
+Poseidon Group,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+Poseidon Group,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Poseidon Group,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Poseidon Group,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+Poseidon Group,Domains,0.953,temporalcti_plus_v2,0.15,0.75
+Putter Panda,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Putter Panda,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Putter Panda,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Putter Panda,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+Putter Panda,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+RTM,Domains,0.762,temporalcti_plus_hybrid,0.15,0.75
+RTM,System Information Discovery,0.761,temporalcti_plus_hybrid,0.15,0.75
+RTM,Windows Management Instrumentation,0.751,temporalcti_plus_hybrid,0.15,0.75
+RTM,Ingress Tool Transfer,0.751,temporalcti_plus_hybrid,0.15,0.75
+RTM,Impersonation,0.749,temporalcti_plus_hybrid,0.15,0.75
+Rancor,System Information Discovery,0.756,temporalcti_plus_hybrid,0.15,0.75
+Rancor,Domains,0.756,temporalcti_plus_hybrid,0.15,0.75
+Rancor,Web Services,0.748,temporalcti_plus_hybrid,0.15,0.75
+Rancor,Exfiltration to Cloud Storage,0.747,temporalcti_plus_hybrid,0.15,0.75
+Rancor,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+RedCurl,Domains,0.755,temporalcti_plus_hybrid,0.15,0.75
+RedCurl,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+RedCurl,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+RedCurl,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+RedCurl,Windows Management Instrumentation,0.745,temporalcti_plus_hybrid,0.15,0.75
+RedEcho,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+RedEcho,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+RedEcho,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+RedEcho,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+RedEcho,Email Accounts,0.953,temporalcti_plus_v2,0.15,0.75
+Rocke,Domains,0.784,temporalcti_plus_hybrid,0.15,0.75
+Rocke,Windows Management Instrumentation,0.772,temporalcti_plus_hybrid,0.15,0.75
+Rocke,PowerShell,0.768,temporalcti_plus_hybrid,0.15,0.75
+Rocke,Web Services,0.766,temporalcti_plus_hybrid,0.15,0.75
+Rocke,Valid Accounts,0.761,temporalcti_plus_hybrid,0.15,0.75
+Saint Bear,Domains,0.757,temporalcti_plus_hybrid,0.15,0.75
+Saint Bear,System Information Discovery,0.754,temporalcti_plus_hybrid,0.15,0.75
+Saint Bear,Email Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+Saint Bear,Cloud Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+Saint Bear,Windows Management Instrumentation,0.746,temporalcti_plus_hybrid,0.15,0.75
+Salt Typhoon,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Salt Typhoon,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Salt Typhoon,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Salt Typhoon,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+Salt Typhoon,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+Sandworm Team,Exfiltration to Cloud Storage,0.748,temporalcti_plus_hybrid,0.15,0.75
+Sandworm Team,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Sandworm Team,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+Sandworm Team,Cloud Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+Sandworm Team,Remote Desktop Protocol,0.735,temporalcti_plus_hybrid,0.15,0.75
+Scarlet Mimic,System Information Discovery,0.964,temporalcti_plus_v2,0.15,0.75
+Scarlet Mimic,Cloud Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+Scarlet Mimic,Impersonation,0.962,temporalcti_plus_v2,0.15,0.75
+Scarlet Mimic,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+Scarlet Mimic,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+Scattered Spider,Email Accounts,0.776,temporalcti_plus_hybrid,0.15,0.75
+Scattered Spider,Query Public AI Services,0.772,temporalcti_plus_hybrid,0.15,0.75
+Scattered Spider,Web Services,0.769,temporalcti_plus_hybrid,0.15,0.75
+Scattered Spider,Match Legitimate Resource Name or Location,0.764,temporalcti_plus_hybrid,0.15,0.75
+Scattered Spider,Windows Management Instrumentation,0.763,temporalcti_plus_hybrid,0.15,0.75
+Sea Turtle,Windows Management Instrumentation,0.773,temporalcti_plus_hybrid,0.15,0.75
+Sea Turtle,System Information Discovery,0.772,temporalcti_plus_hybrid,0.15,0.75
+Sea Turtle,Email Accounts,0.758,temporalcti_plus_hybrid,0.15,0.75
+Sea Turtle,PowerShell,0.756,temporalcti_plus_hybrid,0.15,0.75
+Sea Turtle,Cloud Accounts,0.751,temporalcti_plus_hybrid,0.15,0.75
+SideCopy,Cloud Accounts,0.966,temporalcti_plus_v2,0.15,0.75
+SideCopy,Impersonation,0.966,temporalcti_plus_v2,0.15,0.75
+SideCopy,Compression,0.956,temporalcti_plus_v2,0.15,0.75
+SideCopy,Email Accounts,0.956,temporalcti_plus_v2,0.15,0.75
+SideCopy,Exfiltration Over C2 Channel,0.956,temporalcti_plus_v2,0.15,0.75
+Sidewinder,Windows Management Instrumentation,0.787,temporalcti_plus_hybrid,0.15,0.75
+Sidewinder,Domains,0.772,temporalcti_plus_hybrid,0.15,0.75
+Sidewinder,Email Accounts,0.758,temporalcti_plus_hybrid,0.15,0.75
+Sidewinder,Exfiltration to Cloud Storage,0.754,temporalcti_plus_hybrid,0.15,0.75
+Sidewinder,Web Services,0.751,temporalcti_plus_hybrid,0.15,0.75
+Silence,System Information Discovery,0.762,temporalcti_plus_hybrid,0.15,0.75
+Silence,Domains,0.761,temporalcti_plus_hybrid,0.15,0.75
+Silence,Exfiltration to Cloud Storage,0.754,temporalcti_plus_hybrid,0.15,0.75
+Silence,Web Services,0.75,temporalcti_plus_hybrid,0.15,0.75
+Silence,Impersonation,0.75,temporalcti_plus_hybrid,0.15,0.75
+Silent Librarian,System Information Discovery,0.75,temporalcti_plus_hybrid,0.15,0.75
+Silent Librarian,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Silent Librarian,Web Services,0.745,temporalcti_plus_hybrid,0.15,0.75
+Silent Librarian,Exfiltration to Cloud Storage,0.744,temporalcti_plus_hybrid,0.15,0.75
+Silent Librarian,Cloud Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+SilverTerrier,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+SilverTerrier,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+SilverTerrier,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+SilverTerrier,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+SilverTerrier,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+Sowbug,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+Sowbug,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+Sowbug,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+Sowbug,Domains,0.953,temporalcti_plus_v2,0.15,0.75
+Sowbug,Email Accounts,0.953,temporalcti_plus_v2,0.15,0.75
+Star Blizzard,System Information Discovery,0.758,temporalcti_plus_hybrid,0.15,0.75
+Star Blizzard,Windows Management Instrumentation,0.75,temporalcti_plus_hybrid,0.15,0.75
+Star Blizzard,Web Services,0.749,temporalcti_plus_hybrid,0.15,0.75
+Star Blizzard,Exfiltration to Cloud Storage,0.748,temporalcti_plus_hybrid,0.15,0.75
+Star Blizzard,Ingress Tool Transfer,0.747,temporalcti_plus_hybrid,0.15,0.75
+Stealth Falcon,Cloud Accounts,0.966,temporalcti_plus_v2,0.15,0.75
+Stealth Falcon,Impersonation,0.966,temporalcti_plus_v2,0.15,0.75
+Stealth Falcon,Compression,0.957,temporalcti_plus_v2,0.15,0.75
+Stealth Falcon,Domains,0.957,temporalcti_plus_v2,0.15,0.75
+Stealth Falcon,Email Accounts,0.957,temporalcti_plus_v2,0.15,0.75
+Storm-0501,Ingress Tool Transfer,0.787,temporalcti_plus_hybrid,0.15,0.75
+Storm-0501,Domains,0.784,temporalcti_plus_hybrid,0.15,0.75
+Storm-0501,Valid Accounts,0.784,temporalcti_plus_hybrid,0.15,0.75
+Storm-0501,Remote Desktop Protocol,0.775,temporalcti_plus_hybrid,0.15,0.75
+Storm-0501,Exfiltration Over C2 Channel,0.77,temporalcti_plus_hybrid,0.15,0.75
+Storm-1811,System Information Discovery,0.968,temporalcti_plus_v2,0.15,0.75
+Storm-1811,Compression,0.958,temporalcti_plus_v2,0.15,0.75
+Storm-1811,Email Accounts,0.958,temporalcti_plus_v2,0.15,0.75
+Storm-1811,Exfiltration Over C2 Channel,0.958,temporalcti_plus_v2,0.15,0.75
+Storm-1811,Exfiltration to Cloud Storage,0.958,temporalcti_plus_v2,0.15,0.75
+Strider,System Information Discovery,0.964,temporalcti_plus_v2,0.15,0.75
+Strider,Cloud Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+Strider,Impersonation,0.962,temporalcti_plus_v2,0.15,0.75
+Strider,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+Strider,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+Suckfly,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Suckfly,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Suckfly,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Suckfly,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+Suckfly,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+TA2541,Email Accounts,0.761,temporalcti_plus_hybrid,0.15,0.75
+TA2541,Cloud Accounts,0.756,temporalcti_plus_hybrid,0.15,0.75
+TA2541,Exfiltration to Cloud Storage,0.756,temporalcti_plus_hybrid,0.15,0.75
+TA2541,Impersonation,0.751,temporalcti_plus_hybrid,0.15,0.75
+TA2541,Remote Desktop Protocol,0.748,temporalcti_plus_hybrid,0.15,0.75
+TA459,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+TA459,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+TA459,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+TA459,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+TA459,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+TA505,System Information Discovery,0.759,temporalcti_plus_hybrid,0.15,0.75
+TA505,Email Accounts,0.751,temporalcti_plus_hybrid,0.15,0.75
+TA505,Exfiltration to Cloud Storage,0.751,temporalcti_plus_hybrid,0.15,0.75
+TA505,Web Services,0.75,temporalcti_plus_hybrid,0.15,0.75
+TA505,Impersonation,0.749,temporalcti_plus_hybrid,0.15,0.75
+TA551,System Information Discovery,0.77,temporalcti_plus_hybrid,0.15,0.75
+TA551,Windows Management Instrumentation,0.762,temporalcti_plus_hybrid,0.15,0.75
+TA551,Domains,0.761,temporalcti_plus_hybrid,0.15,0.75
+TA551,Email Accounts,0.754,temporalcti_plus_hybrid,0.15,0.75
+TA551,Web Services,0.753,temporalcti_plus_hybrid,0.15,0.75
+TA577,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+TA577,Cloud Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+TA577,Impersonation,0.962,temporalcti_plus_v2,0.15,0.75
+TA577,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+TA577,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+TA578,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+TA578,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+TA578,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+TA578,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+TA578,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+TeamTNT,Email Accounts,0.755,temporalcti_plus_hybrid,0.15,0.75
+TeamTNT,Windows Management Instrumentation,0.754,temporalcti_plus_hybrid,0.15,0.75
+TeamTNT,Cloud Accounts,0.752,temporalcti_plus_hybrid,0.15,0.75
+TeamTNT,Web Services,0.751,temporalcti_plus_hybrid,0.15,0.75
+TeamTNT,Exfiltration to Cloud Storage,0.751,temporalcti_plus_hybrid,0.15,0.75
+The White Company,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+The White Company,Cloud Accounts,0.962,temporalcti_plus_v2,0.15,0.75
+The White Company,Impersonation,0.962,temporalcti_plus_v2,0.15,0.75
+The White Company,Compression,0.951,temporalcti_plus_v2,0.15,0.75
+The White Company,Domains,0.951,temporalcti_plus_v2,0.15,0.75
+Threat Group-1314,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Threat Group-1314,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Threat Group-1314,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Threat Group-1314,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+Threat Group-1314,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+Threat Group-3390,System Information Discovery,0.753,temporalcti_plus_hybrid,0.15,0.75
+Threat Group-3390,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Threat Group-3390,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+Threat Group-3390,Email Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+Threat Group-3390,Cloud Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+Thrip,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Thrip,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Thrip,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Thrip,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+Thrip,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+ToddyCat,System Information Discovery,0.78,temporalcti_plus_hybrid,0.15,0.75
+ToddyCat,Ingress Tool Transfer,0.78,temporalcti_plus_hybrid,0.15,0.75
+ToddyCat,Domains,0.778,temporalcti_plus_hybrid,0.15,0.75
+ToddyCat,Remote Desktop Protocol,0.768,temporalcti_plus_hybrid,0.15,0.75
+ToddyCat,Email Accounts,0.768,temporalcti_plus_hybrid,0.15,0.75
+Tonto Team,Domains,0.757,temporalcti_plus_hybrid,0.15,0.75
+Tonto Team,System Information Discovery,0.757,temporalcti_plus_hybrid,0.15,0.75
+Tonto Team,Windows Management Instrumentation,0.751,temporalcti_plus_hybrid,0.15,0.75
+Tonto Team,Email Accounts,0.748,temporalcti_plus_hybrid,0.15,0.75
+Tonto Team,Impersonation,0.748,temporalcti_plus_hybrid,0.15,0.75
+Transparent Tribe,System Information Discovery,0.754,temporalcti_plus_hybrid,0.15,0.75
+Transparent Tribe,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Transparent Tribe,Web Services,0.747,temporalcti_plus_hybrid,0.15,0.75
+Transparent Tribe,Email Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+Transparent Tribe,Exfiltration to Cloud Storage,0.746,temporalcti_plus_hybrid,0.15,0.75
+Tropic Trooper,Windows Management Instrumentation,0.769,temporalcti_plus_hybrid,0.15,0.75
+Tropic Trooper,Domains,0.761,temporalcti_plus_hybrid,0.15,0.75
+Tropic Trooper,Email Accounts,0.756,temporalcti_plus_hybrid,0.15,0.75
+Tropic Trooper,PowerShell,0.754,temporalcti_plus_hybrid,0.15,0.75
+Tropic Trooper,Web Services,0.754,temporalcti_plus_hybrid,0.15,0.75
+Turla,Domains,0.754,temporalcti_plus_hybrid,0.15,0.75
+Turla,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+Turla,Email Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+Turla,Cloud Accounts,0.744,temporalcti_plus_hybrid,0.15,0.75
+Turla,Windows Management Instrumentation,0.744,temporalcti_plus_hybrid,0.15,0.75
+UNC3886,Domains,0.762,temporalcti_plus_hybrid,0.15,0.75
+UNC3886,System Information Discovery,0.761,temporalcti_plus_hybrid,0.15,0.75
+UNC3886,Ingress Tool Transfer,0.757,temporalcti_plus_hybrid,0.15,0.75
+UNC3886,Email Accounts,0.754,temporalcti_plus_hybrid,0.15,0.75
+UNC3886,Cloud Accounts,0.753,temporalcti_plus_hybrid,0.15,0.75
+VOID MANTICORE,Exfiltration to Cloud Storage,0.992,temporalcti_plus_v2,0.15,0.75
+VOID MANTICORE,Non-Standard Port,0.992,temporalcti_plus_v2,0.15,0.75
+VOID MANTICORE,Internal Spearphishing,0.969,temporalcti_plus_v2,0.15,0.75
+VOID MANTICORE,Network Topology,0.969,temporalcti_plus_v2,0.15,0.75
+VOID MANTICORE,Proxy,0.969,temporalcti_plus_v2,0.15,0.75
+Velvet Ant,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Velvet Ant,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Velvet Ant,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Velvet Ant,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+Velvet Ant,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+Volatile Cedar,Impersonation,0.793,temporalcti_plus_hybrid,0.15,0.75
+Volatile Cedar,Domains,0.754,temporalcti_plus_hybrid,0.15,0.75
+Volatile Cedar,System Information Discovery,0.752,temporalcti_plus_hybrid,0.15,0.75
+Volatile Cedar,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+Volatile Cedar,Exfiltration to Cloud Storage,0.745,temporalcti_plus_hybrid,0.15,0.75
+Volt Typhoon,System Information Discovery,0.826,temporalcti_plus_hybrid,0.15,0.75
+Volt Typhoon,Domains,0.819,temporalcti_plus_hybrid,0.15,0.75
+Volt Typhoon,Impersonation,0.812,temporalcti_plus_hybrid,0.15,0.75
+Volt Typhoon,Cloud Accounts,0.784,temporalcti_plus_hybrid,0.15,0.75
+Volt Typhoon,Web Services,0.771,temporalcti_plus_hybrid,0.15,0.75
+WIRTE,System Information Discovery,0.754,temporalcti_plus_hybrid,0.15,0.75
+WIRTE,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+WIRTE,Windows Management Instrumentation,0.746,temporalcti_plus_hybrid,0.15,0.75
+WIRTE,Exfiltration to Cloud Storage,0.746,temporalcti_plus_hybrid,0.15,0.75
+WIRTE,Cloud Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75
+Water Galura,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+Water Galura,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+Water Galura,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+Water Galura,Compression,0.952,temporalcti_plus_v2,0.15,0.75
+Water Galura,Domains,0.952,temporalcti_plus_v2,0.15,0.75
+Whitefly,System Information Discovery,0.966,temporalcti_plus_v2,0.15,0.75
+Whitefly,Cloud Accounts,0.964,temporalcti_plus_v2,0.15,0.75
+Whitefly,Impersonation,0.964,temporalcti_plus_v2,0.15,0.75
+Whitefly,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+Whitefly,Domains,0.953,temporalcti_plus_v2,0.15,0.75
+Windigo,Domains,0.758,temporalcti_plus_hybrid,0.15,0.75
+Windigo,Web Services,0.75,temporalcti_plus_hybrid,0.15,0.75
+Windigo,Exfiltration to Cloud Storage,0.75,temporalcti_plus_hybrid,0.15,0.75
+Windigo,Impersonation,0.749,temporalcti_plus_hybrid,0.15,0.75
+Windigo,Ingress Tool Transfer,0.748,temporalcti_plus_hybrid,0.15,0.75
+Windshift,Domains,0.765,temporalcti_plus_hybrid,0.15,0.75
+Windshift,PowerShell,0.762,temporalcti_plus_hybrid,0.15,0.75
+Windshift,Exfiltration to Cloud Storage,0.755,temporalcti_plus_hybrid,0.15,0.75
+Windshift,Web Services,0.752,temporalcti_plus_hybrid,0.15,0.75
+Windshift,Email Accounts,0.751,temporalcti_plus_hybrid,0.15,0.75
+Winnti Group,System Information Discovery,0.965,temporalcti_plus_v2,0.15,0.75
+Winnti Group,Cloud Accounts,0.963,temporalcti_plus_v2,0.15,0.75
+Winnti Group,Impersonation,0.963,temporalcti_plus_v2,0.15,0.75
+Winnti Group,Compression,0.953,temporalcti_plus_v2,0.15,0.75
+Winnti Group,Email Accounts,0.953,temporalcti_plus_v2,0.15,0.75
+Winter Vivern,Windows Management Instrumentation,0.795,temporalcti_plus_hybrid,0.15,0.75
+Winter Vivern,Email Accounts,0.765,temporalcti_plus_hybrid,0.15,0.75
+Winter Vivern,Exfiltration to Cloud Storage,0.761,temporalcti_plus_hybrid,0.15,0.75
+Winter Vivern,Remote Desktop Protocol,0.759,temporalcti_plus_hybrid,0.15,0.75
+Winter Vivern,Cloud Accounts,0.754,temporalcti_plus_hybrid,0.15,0.75
+Wizard Spider,Domains,0.779,temporalcti_plus_hybrid,0.15,0.75
+Wizard Spider,Web Services,0.764,temporalcti_plus_hybrid,0.15,0.75
+Wizard Spider,Non-Standard Port,0.752,temporalcti_plus_hybrid,0.15,0.75
+Wizard Spider,Cloud Accounts,0.752,temporalcti_plus_hybrid,0.15,0.75
+Wizard Spider,Impersonation,0.752,temporalcti_plus_hybrid,0.15,0.75
+ZIRCONIUM,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+ZIRCONIUM,Email Accounts,0.747,temporalcti_plus_hybrid,0.15,0.75
+ZIRCONIUM,Cloud Accounts,0.746,temporalcti_plus_hybrid,0.15,0.75
+ZIRCONIUM,Windows Management Instrumentation,0.743,temporalcti_plus_hybrid,0.15,0.75
+ZIRCONIUM,PowerShell,0.739,temporalcti_plus_hybrid,0.15,0.75
+admin@338,Cloud Accounts,0.965,temporalcti_plus_v2,0.15,0.75
+admin@338,Impersonation,0.965,temporalcti_plus_v2,0.15,0.75
+admin@338,Compression,0.954,temporalcti_plus_v2,0.15,0.75
+admin@338,Domains,0.954,temporalcti_plus_v2,0.15,0.75
+admin@338,Email Accounts,0.954,temporalcti_plus_v2,0.15,0.75
+menuPass,System Information Discovery,0.752,temporalcti_plus_hybrid,0.15,0.75
+menuPass,Impersonation,0.747,temporalcti_plus_hybrid,0.15,0.75
+menuPass,Web Services,0.746,temporalcti_plus_hybrid,0.15,0.75
+menuPass,Exfiltration to Cloud Storage,0.745,temporalcti_plus_hybrid,0.15,0.75
+menuPass,Email Accounts,0.745,temporalcti_plus_hybrid,0.15,0.75

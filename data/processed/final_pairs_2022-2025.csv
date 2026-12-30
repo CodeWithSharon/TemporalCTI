@@ -1,0 +1,31 @@
+subset,ref,vs,metric,N,groups,diff,ci_lo,ci_hi,perm_p,noninferior,margin,only_ref,only_other,holm_p
+2022-2025,TemporalCTI+ (tiered),Random,hit@1,88,56,0.125,0.0494,0.2069,0.006,True,0.05,12.0,1.0,0.0605
+2022-2025,TemporalCTI+ (tiered),Frequency,hit@1,88,56,0.0455,-0.0345,0.1304,0.4261,True,0.05,8.0,4.0,1.0
+2022-2025,TemporalCTI+ (tiered),Recency,hit@1,88,56,0.0,-0.0714,0.0714,1.0,False,0.05,6.0,6.0,1.0
+2022-2025,TemporalCTI+ (tiered),First-order Markov,hit@1,88,56,0.0682,-0.0123,0.1566,0.2144,True,0.05,10.0,4.0,1.0
+2022-2025,TemporalCTI+ (tiered),ItemCF,hit@1,88,56,-0.0114,-0.1122,0.0909,1.0,False,0.05,9.0,10.0,1.0
+2022-2025,TemporalCTI+ (tiered),UserKNN (tuned),hit@1,88,56,0.0114,-0.0808,0.1031,1.0,False,0.05,8.0,7.0,1.0
+2022-2025,TemporalCTI+ (tiered),EASE (tuned),hit@1,88,56,0.0114,-0.0811,0.1034,1.0,False,0.05,8.0,7.0,1.0
+2022-2025,TemporalCTI+ (tiered),TemporalCTI (original),hit@1,88,56,-0.0114,-0.0952,0.0761,1.0,False,0.05,7.0,8.0,1.0
+2022-2025,TemporalCTI+ (tiered),Original + v2 signal (simple blend),hit@1,88,56,0.0114,-0.0361,0.0625,1.0,True,0.05,3.0,2.0,1.0
+2022-2025,TemporalCTI+ (tiered),v2 alone (ablation),hit@1,88,56,-0.0227,-0.0759,0.0337,0.6851,False,0.05,2.0,4.0,1.0
+2022-2025,TemporalCTI+ (tiered),Random,hit@5,88,56,0.2841,0.1852,0.3804,0.0,True,0.05,29.0,4.0,0.0005
+2022-2025,TemporalCTI+ (tiered),Frequency,hit@5,88,56,0.0341,-0.0476,0.1136,0.5829,True,0.05,8.0,5.0,1.0
+2022-2025,TemporalCTI+ (tiered),Recency,hit@5,88,56,0.0114,-0.0375,0.0602,1.0,True,0.05,3.0,2.0,1.0
+2022-2025,TemporalCTI+ (tiered),First-order Markov,hit@5,88,56,0.0568,-0.0353,0.1461,0.335,True,0.05,12.0,7.0,1.0
+2022-2025,TemporalCTI+ (tiered),ItemCF,hit@5,88,56,0.0,-0.0667,0.0632,1.0,False,0.05,5.0,5.0,1.0
+2022-2025,TemporalCTI+ (tiered),UserKNN (tuned),hit@5,88,56,0.0114,-0.0698,0.092,1.0,False,0.05,7.0,6.0,1.0
+2022-2025,TemporalCTI+ (tiered),EASE (tuned),hit@5,88,56,0.0341,-0.046,0.1176,0.5762,True,0.05,8.0,5.0,1.0
+2022-2025,TemporalCTI+ (tiered),TemporalCTI (original),hit@5,88,56,0.0,-0.0824,0.0843,1.0,False,0.05,7.0,7.0,1.0
+2022-2025,TemporalCTI+ (tiered),Original + v2 signal (simple blend),hit@5,88,56,0.0227,-0.0412,0.0897,0.7246,True,0.05,5.0,3.0,1.0
+2022-2025,TemporalCTI+ (tiered),v2 alone (ablation),hit@5,88,56,-0.0114,-0.0533,0.0233,1.0,False,0.05,1.0,2.0,1.0
+2022-2025,TemporalCTI+ (tiered),Random,mrr@10,88,56,0.1817,0.1075,0.2582,0.0,True,0.04,,,0.0005
+2022-2025,TemporalCTI+ (tiered),Frequency,mrr@10,88,56,0.045,-0.0163,0.1079,0.1639,True,0.04,,,1.0
+2022-2025,TemporalCTI+ (tiered),Recency,mrr@10,88,56,0.0014,-0.0463,0.0483,0.9528,False,0.04,,,1.0
+2022-2025,TemporalCTI+ (tiered),First-order Markov,mrr@10,88,56,0.0717,-0.0019,0.1464,0.0641,True,0.04,,,0.5769
+2022-2025,TemporalCTI+ (tiered),ItemCF,mrr@10,88,56,-0.0027,-0.0819,0.0741,0.9471,False,0.04,,,1.0
+2022-2025,TemporalCTI+ (tiered),UserKNN (tuned),mrr@10,88,56,0.0148,-0.0596,0.0898,0.7068,False,0.04,,,1.0
+2022-2025,TemporalCTI+ (tiered),EASE (tuned),mrr@10,88,56,0.0132,-0.0596,0.0863,0.7284,False,0.04,,,1.0
+2022-2025,TemporalCTI+ (tiered),TemporalCTI (original),mrr@10,88,56,-0.0023,-0.0702,0.0679,0.9498,False,0.04,,,1.0
+2022-2025,TemporalCTI+ (tiered),Original + v2 signal (simple blend),mrr@10,88,56,0.0131,-0.0298,0.0587,0.5691,True,0.04,,,1.0
+2022-2025,TemporalCTI+ (tiered),v2 alone (ablation),mrr@10,88,56,-0.016,-0.0486,0.0147,0.3536,False,0.04,,,1.0
