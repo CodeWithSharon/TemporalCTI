@@ -39,10 +39,21 @@ def get_mitigation(technique):
         'Prioritise detection/monitoring controls instead'
     ]
 
+def _prediction_source():
+    # Prefer the TemporalCTI+ predictions (temporalcti_plus.py) when they exist;
+    # otherwise fall back to the original TemporalCTI predictions.
+    for path in ('data/processed/ttp_predictions_plus.csv',
+                 'data/processed/ttp_predictions.csv'):
+        if os.path.exists(path):
+            return path
+    return 'data/processed/ttp_predictions.csv'
+
 def generate_report():
+    pred_path = _prediction_source()
+    print(f"Prediction source: {pred_path}")
     sources = [
         ('data/processed/emerging_ttps.csv', 'EMERGING'),
-        ('data/processed/ttp_predictions.csv', 'PREDICTED')
+        (pred_path, 'PREDICTED')
     ]
     all_recommendations = []
     for path, source_type in sources:
@@ -65,6 +76,11 @@ def generate_report():
         # emerging TTPs tied at growth_rate=2.0), so without a tie-breaker
         # which ones land in the top-10 cutoff was environment-dependent.
         df = df.sort_values([score_col, tech_col], ascending=[False, True])
+
+        # One row per technique (its highest score). Predictions are per group,
+        # so several groups often share the same top technique; without this the
+        # "top 10" collapses into one technique repeated for different groups.
+        df = df.drop_duplicates(subset=[tech_col], keep='first')
 
         # FIX: growth_rate (emerging TTPs, ~1-7x) and probability
         # (predictions, ~0.01-1.6, mean ~0.17) live on different scales.
